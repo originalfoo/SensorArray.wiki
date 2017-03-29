@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Wake on PIR](http://hackaday.com/2017/03/05/wake-up-the-cat-came-back/)
 * [Save ESP8266 RAM with PROGMEM](http://hackaday.com/2017/03/10/save-esp8266-ram-with-progmem/)
 * [Diode temperature sensor](http://hackaday.com/2017/03/08/magnetic-stir-plate-is-a-hack/)
 * [3G antenna to WiFi](http://hackaday.com/2017/03/28/3g-to-wifi-bridge-brings-the-internet/)
