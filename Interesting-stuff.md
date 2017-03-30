@@ -1,5 +1,11 @@
 Just random interesting stuff found along the way...
 
+* [I2C over long wires!](http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/)
+* [Laser scanning microscope](http://hackaday.com/2017/02/15/speakers-make-a-laser-scanning-microscope/)
+* [I2C address changer](http://hackaday.com/2017/02/17/ltc4316-is-the-i2c-babelfish/)
+* [Backscatter radio soil sensor network](http://hackaday.com/2017/03/03/using-backscatter-radio-for-a-soil-sensor-network/)
+* [Water-saving irrigation system](http://hackaday.com/2015/12/11/vinduino-full-irrigation-with-25-less-water/)
+* [Nice wall-mounted weather display](http://hackaday.com/2017/03/04/see-the-weather-at-a-glance-with-this-wifi-wall-mounted-display/)
 * [Wake on PIR](http://hackaday.com/2017/03/05/wake-up-the-cat-came-back/)
 * [Save ESP8266 RAM with PROGMEM](http://hackaday.com/2017/03/10/save-esp8266-ram-with-progmem/)
 * [Diode temperature sensor](http://hackaday.com/2017/03/08/magnetic-stir-plate-is-a-hack/)
