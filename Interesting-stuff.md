@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [MEMS microphones](http://www.st.com/content/st_com/en/product-selector.html) - select MEMS & Sensors on left
 * [I2C over long wires!](http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/)
 * [Laser scanning microscope](http://hackaday.com/2017/02/15/speakers-make-a-laser-scanning-microscope/)
 * [I2C address changer](http://hackaday.com/2017/02/17/ltc4316-is-the-i2c-babelfish/)
