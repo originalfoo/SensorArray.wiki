@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Sound compass](http://www.mdpi.com/1424-8220/14/2/1918/htm)
 * [Audio triangulation](http://ruralhacker.blogspot.co.uk/p/micloc.html) ([see also](https://shaneormonde.wordpress.com/2013/11/10/sound-triangulation-using-cheap-microphones/), and [also](https://pdfs.semanticscholar.org/0f79/3447da28f5fbc694a71212a0a9f864345aa4.pdf))
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
 * [Raindrop measurement techniques](http://www.mdpi.com/2073-4441/8/1/29/htm#B82-water-08-00029)
