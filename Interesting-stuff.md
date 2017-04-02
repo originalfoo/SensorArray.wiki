@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Ultrasonic MEMS microphone](http://www.knowles.com/eng/Newsroom/New-product-Ultrasonic-MEMS-Microphone)
 * [Sound compass](http://www.mdpi.com/1424-8220/14/2/1918/htm)
 * [Audio triangulation](http://ruralhacker.blogspot.co.uk/p/micloc.html) ([see also](https://shaneormonde.wordpress.com/2013/11/10/sound-triangulation-using-cheap-microphones/), and [also](https://pdfs.semanticscholar.org/0f79/3447da28f5fbc694a71212a0a9f864345aa4.pdf))
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
