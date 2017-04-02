@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Raindrop measurement techniques](http://www.mdpi.com/2073-4441/8/1/29/htm#B82-water-08-00029)
 * [Open Sensor Hub](https://opensensorhub.org/)
 * [Python Disdrometer lib](https://github.com/josephhardinee/PyDisdrometer)
 * [MEMS microphones](http://www.st.com/content/st_com/en/product-selector.html) - select MEMS & Sensors on left
