@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Audio triangulation](http://ruralhacker.blogspot.co.uk/p/micloc.html)
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
 * [Raindrop measurement techniques](http://www.mdpi.com/2073-4441/8/1/29/htm#B82-water-08-00029)
 * [Open Sensor Hub](https://opensensorhub.org/)
