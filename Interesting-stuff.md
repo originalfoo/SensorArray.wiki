@@ -8,7 +8,7 @@ Just random interesting stuff found along the way...
 * [Open Sensor Hub](https://opensensorhub.org/)
 * [Python Disdrometer lib](https://github.com/josephhardinee/PyDisdrometer)
 * [MEMS microphones](http://www.st.com/content/st_com/en/product-selector.html) - select MEMS & Sensors on left
-* [I2C over long wires!](http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/)
+* [I2C over long wires](http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/) using [differential](https://hackaday.com/2017/03/31/an-introduction-to-differential-i%C2%B2c/)
 * [Laser scanning microscope](http://hackaday.com/2017/02/15/speakers-make-a-laser-scanning-microscope/)
 * [I2C address changer](http://hackaday.com/2017/02/17/ltc4316-is-the-i2c-babelfish/)
 * [Backscatter radio soil sensor network](http://hackaday.com/2017/03/03/using-backscatter-radio-for-a-soil-sensor-network/)
