@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Airborne VSWIR forest spectrometry](http://physicscentral.com/explore/action/imaging-forests.cfm)
 * [A MEMS spectrometer](https://groupgets.com/manufacturers/hamamatsu-photonics/products/c12880ma-micro-spectrometer)
 * [Opensource Tricorder](http://www.tricorderproject.org/)
 * [Ultrasonic MEMS microphone](http://www.knowles.com/eng/Newsroom/New-product-Ultrasonic-MEMS-Microphone)
