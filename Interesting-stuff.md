@@ -1,5 +1,9 @@
 Just random interesting stuff found along the way...
 
+* [Grid-EYE](http://www.mouser.co.uk/new/panasonic/panasonic-grid-eye-infrared-array-sensors/) - IR grid camera
+* [Calibrating sensors](https://learn.adafruit.com/calibrating-sensors)
+* [CMUcam](http://www.cmucam.org/) - open source programmable cameras
+* [Infragrams](http://infragram.org/) - track plant photosyntesis
 * [Airborne VSWIR forest spectrometry](http://physicscentral.com/explore/action/imaging-forests.cfm)
 * [A MEMS spectrometer](https://groupgets.com/manufacturers/hamamatsu-photonics/products/c12880ma-micro-spectrometer)
 * [Opensource Tricorder](http://www.tricorderproject.org/)
