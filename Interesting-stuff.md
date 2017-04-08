@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
 * [Grid-EYE](http://www.mouser.co.uk/new/panasonic/panasonic-grid-eye-infrared-array-sensors/) - IR grid camera
 * [Calibrating sensors](https://learn.adafruit.com/calibrating-sensors)
 * [CMUcam](http://www.cmucam.org/) - open source programmable cameras
