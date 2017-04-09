@@ -1,5 +1,10 @@
 Just random interesting stuff found along the way...
 
+* [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
+* [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
+* [DustDuino](https://publiclab.org/wiki/dustduino) - air particulate
+* [Air column monitor](https://publiclab.org/wiki/air-column-monitor) - wind speed, particulate, VOCs etc
+* [Heated-wire anemometer](https://moderndevice.com/product/wind-sensor-rev-p/) ([update](https://moderndevice.com/product/wind-sensor-rev-p/))
 * [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
 * [PCB printing & assembly](https://www.pcbway.com/) - large scale & prototypes
 * [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
