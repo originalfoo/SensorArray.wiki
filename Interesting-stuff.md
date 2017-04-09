@@ -1,5 +1,7 @@
 Just random interesting stuff found along the way...
 
+* [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
+* [PCB printing & assembly](https://www.pcbway.com/) - large scale & prototypes
 * [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
 * [Grid-EYE](http://www.mouser.co.uk/new/panasonic/panasonic-grid-eye-infrared-array-sensors/) - IR grid camera
 * [Calibrating sensors](https://learn.adafruit.com/calibrating-sensors)
