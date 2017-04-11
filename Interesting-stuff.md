@@ -2,7 +2,7 @@ Just random interesting stuff found along the way...
 
 * [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
 * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
-* [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](file:///Users/guyfraser/Downloads/sustainability-09-00482.pdf)
+* [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
 * [Atmospheric moisture content via GPS](http://journals.ametsoc.org/doi/abs/10.1175/1520-0450%281996%29035%3C0830%3AGMDEOT%3E2.0.CO%3B2)
 * [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
 * [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
