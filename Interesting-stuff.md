@@ -1,6 +1,6 @@
 Just random interesting stuff found along the way...
 
-* [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf)
+* [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf)
 * [Atmospheric moisture content via GPS](http://journals.ametsoc.org/doi/abs/10.1175/1520-0450%281996%29035%3C0830%3AGMDEOT%3E2.0.CO%3B2)
 * [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
 * [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
