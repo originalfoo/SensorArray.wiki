@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Plot.ly](https://plot.ly/) - a nice-looking wrapper for D3 charts
 * [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
 * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
 * [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
