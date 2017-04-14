@@ -1,3 +1,5 @@
+> Note: Info below is outdated; the list is now being compiled in a google spreadsheet - will post link at later date.
+
 * [Ultrasonic Anemometer]() -- wind speed and direction
 * [UV Index]()
 * [RGB]()
