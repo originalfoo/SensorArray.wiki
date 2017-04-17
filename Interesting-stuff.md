@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Bubble and ball spirit level vials](https://www.leveldevelopments.com/products/vials/) (also [circular](https://www.leveldevelopments.com/products/circular-levels/plastic-circular-vials/))
 * [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
 * [eInk FPGA controller](https://hackaday.io/project/21168-fpga-eink-controller)
 * [Using Google Soli for Object Classification](http://sachi.cs.st-andrews.ac.uk/research/interaction/radarcat-exploits-googles-soli-radar-sensor-for-object-and-material-recognition/) - could it be used as a disdrometer?
