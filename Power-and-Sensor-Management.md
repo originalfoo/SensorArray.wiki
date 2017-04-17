@@ -1,6 +1,6 @@
 Jotting down random ideas.
 
-When sensors (and other applicable components, such as neopixels) are idle, try and harvest energy from them.
+When sensors (and other applicable components, such as neopixels) are idle, try and [harvest energy](Energy-Harvesting) from them.
 
 Only transmit data if value has changed within specific threshold. For example, temperature readings would only be transmitted if temp has changed by 0.1℃ or more.
 
