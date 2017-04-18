@@ -5,7 +5,8 @@ Just random interesting stuff found along the way...
 * [SRD on Mac](https://blog.squix.org/2015/03/rtl-sdr-quick-guide-to-software-defined.html)
 * [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
 * [Bubble and ball spirit level vials](https://www.leveldevelopments.com/products/vials/) (also [circular](https://www.leveldevelopments.com/products/circular-levels/plastic-circular-vials/))
-* [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html) - including [ionising radiation sensors](https://www.first-sensor.com/en/products/radiation-sensors/series-x-detectors-for-ionizing-radiation/) ([gamma detector](http://einstlab.web.fc2.com/Xdetector/detector.html) -> [gamma spectroscopy](http://einstlab.web.fc2.com/Gamma/spectroscopy.html))
+* [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
+    * including [ionising radiation sensors](https://www.first-sensor.com/en/products/radiation-sensors/series-x-detectors-for-ionizing-radiation/) ([gamma detector](http://einstlab.web.fc2.com/Xdetector/detector.html) -> [gamma spectroscopy](http://einstlab.web.fc2.com/Gamma/spectroscopy.html))
 * [eInk FPGA controller](https://hackaday.io/project/21168-fpga-eink-controller)
 * [Using Google Soli for Object Classification](http://sachi.cs.st-andrews.ac.uk/research/interaction/radarcat-exploits-googles-soli-radar-sensor-for-object-and-material-recognition/) - could it be used as a disdrometer?
 * [Plot.ly](https://plot.ly/) - a nice-looking wrapper for D3 charts
