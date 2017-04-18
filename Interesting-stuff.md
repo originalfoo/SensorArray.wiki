@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Open plane tracking db](https://www.adsbexchange.com/)
 * [Plane spotter](https://blog.squix.org/2016/07/esp8266-based-plane-spotter-how-to.html) ([more](https://blog.squix.org/2017/01/esp8266-planespotter-color.html) - useful stuff about wifi-based geoloc)
 * [SRD on Mac](https://blog.squix.org/2015/03/rtl-sdr-quick-guide-to-software-defined.html)
 * [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
