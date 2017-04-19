@@ -1,5 +1,7 @@
 Just random interesting stuff found along the way...
 
+* [Radiation dosimeter IC](http://www.eenewsanalog.com/news/radiation-dosimeter-ic-uses-floating-gate-0)
+* [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
 * [Signal conditioning circuit](http://www.instructables.com/id/Analog-Sensor-Signal-Conditioning-Circuit/)
 * [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
 * [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
