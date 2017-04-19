@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
 * [Berkeley RadWatch](http://radwatch.berkeley.edu/)
 * [Radiation dosimeter IC](http://www.eenewsanalog.com/news/radiation-dosimeter-ic-uses-floating-gate-0)
 * [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
