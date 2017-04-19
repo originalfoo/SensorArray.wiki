@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Physical web address](https://google.github.io/physical-web/) - like URLs, but for physical things and places
 * [Wirepas](http://www.wirepas.com/connectivity/) - decentralised radio connectivity for devices (mesh network)
 * [Ruuvitag](https://ruuvitag.com/) - open source beacon
 * [Wallabot](https://walabot.com/) - radar that can see through walls
