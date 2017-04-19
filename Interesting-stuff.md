@@ -1,5 +1,7 @@
 Just random interesting stuff found along the way...
 
+* [Wirepas](http://www.wirepas.com/connectivity/) - decentralised radio connectivity for devices (mesh network)
+* [Ruuvitag](https://ruuvitag.com/) - open source beacon
 * [Wallabot](https://walabot.com/) - radar that can see through walls
 * [Open plane tracking db](https://www.adsbexchange.com/)
 * [Plane spotter](https://blog.squix.org/2016/07/esp8266-based-plane-spotter-how-to.html) ([more](https://blog.squix.org/2017/01/esp8266-planespotter-color.html) - useful stuff about wifi-based geoloc)
