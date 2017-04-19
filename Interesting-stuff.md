@@ -1,5 +1,14 @@
 Just random interesting stuff found along the way...
 
+* [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
+* [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
+* [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
+* [How to build test chamber for particle sensors](http://www.instructables.com/id/How-to-Build-a-Test-Chamber-for-Air-Particle-Senso/)
+* [Cheap open source PM sensor](http://www.instructables.com/id/How-to-Build-a-Portable-Accurate-Low-Cost-Open-Sou/)
+* [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
+* [Environmental water monitoring](http://makezine.com/2012/03/29/environmental-monitoring-with-arduino-goes-to-the-gowanus-canal/)
+* [Detect illegal logging with cellphones](http://makezine.com/2014/07/25/turn-your-old-cell-phones-into-diy-environmental-listening-devices-to-stop-illegal-logging/)
+* [Twilight photometer](http://makezine.com/projects/twilight-photometer/) ([instructible](http://www.instructables.com/id/How-to-build-a-simple-Twilight-Photometer/))
 * [Physical web address](https://google.github.io/physical-web/)
 * [Wirepas](http://www.wirepas.com/connectivity/) - decentralised radio connectivity for devices (mesh network)
 * [Ruuvitag](https://ruuvitag.com/) - open source beacon
