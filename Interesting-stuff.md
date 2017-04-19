@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Signal conditioning circuit](http://www.instructables.com/id/Analog-Sensor-Signal-Conditioning-Circuit/)
 * [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
 * [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
 * [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
