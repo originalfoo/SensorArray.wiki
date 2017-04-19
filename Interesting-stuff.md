@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
 * [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
 * [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
 * [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
