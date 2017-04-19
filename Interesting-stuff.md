@@ -7,6 +7,7 @@ Just random interesting stuff found along the way...
 * [Bubble and ball spirit level vials](https://www.leveldevelopments.com/products/vials/) (also [circular](https://www.leveldevelopments.com/products/circular-levels/plastic-circular-vials/))
 * [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
     * including [ionising radiation sensors](https://www.first-sensor.com/en/products/radiation-sensors/series-x-detectors-for-ionizing-radiation/) ([gamma detector](http://einstlab.web.fc2.com/Xdetector/detector.html) -> [gamma spectroscopy](http://einstlab.web.fc2.com/Gamma/spectroscopy.html))
+    * [instructible](http://www.instructables.com/id/RadSense-An-Open-Rad-SolidState-Gamma-Detector/) ([alternate diode](http://www.instructables.com/id/Pocket-Photodiode-Geiger-Counter/))
 * [eInk FPGA controller](https://hackaday.io/project/21168-fpga-eink-controller)
 * [Using Google Soli for Object Classification](http://sachi.cs.st-andrews.ac.uk/research/interaction/radarcat-exploits-googles-soli-radar-sensor-for-object-and-material-recognition/) - could it be used as a disdrometer?
 * [Plot.ly](https://plot.ly/) - a nice-looking wrapper for D3 charts
