@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
 * [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
 * [Berkeley RadWatch](http://radwatch.berkeley.edu/)
 * [Radiation dosimeter IC](http://www.eenewsanalog.com/news/radiation-dosimeter-ic-uses-floating-gate-0)
