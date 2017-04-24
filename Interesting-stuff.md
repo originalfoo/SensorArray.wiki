@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
 * [Decent 3V3 regulator](https://www.pololu.com/product/2122)
 * [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
 * [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
