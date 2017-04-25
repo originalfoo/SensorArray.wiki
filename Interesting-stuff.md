@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
 * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
 * [Decent 3V3 regulator](https://www.pololu.com/product/2122)
 * [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
