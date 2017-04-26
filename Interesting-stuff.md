@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Board-mounted tiny antenna for LoRa](http://www.proant.se/en/catalogue/embedded-antennas/--onboard-smd-antenna/onboard-smd-868915-antenna-pid55.htm) (via [this forum post](https://forum.pycom.io/post/6738))
 * [Puck.js](https://www.puck-js.com/), [RuvviTag](https://ruuvitag.com/) - beacons
 * [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
 * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
