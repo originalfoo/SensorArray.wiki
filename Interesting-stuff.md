@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Puck.js](https://www.puck-js.com/), [RuvviTag](https://ruuvitag.com/) - beacons
 * [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
 * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
 * [Decent 3V3 regulator](https://www.pololu.com/product/2122)
