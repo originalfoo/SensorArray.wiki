@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
 * [Loads of SMD antennas](http://www.antenova-m2m.com/products/)
 * [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
