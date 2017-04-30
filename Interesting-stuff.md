@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
 * [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
 * D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
 * Panasonic Grid-EYE - 64-pixel thermal imaging
