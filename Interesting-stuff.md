@@ -1,5 +1,14 @@
 Just random interesting stuff found along the way...
 
+* D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
+* Panasonic Grid-EYE - 64-pixel thermal imaging
+* [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
+* MEMS spectrometers:
+    * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
+    * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
+    * [SPM64](https://www.espros.com/portfolio_item/spm64/) - 387 – 903 nm, 776 – 1064 nm
+    * [AS7262](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7262) - 430 to 670 nm (<£7)
+    * [AS7263](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7263) - 600 to 870 nm (<£7)
 * [Board-mounted tiny antenna for LoRa](http://www.proant.se/en/catalogue/embedded-antennas/--onboard-smd-antenna/onboard-smd-868915-antenna-pid55.htm) (via [this forum post](https://forum.pycom.io/post/6738))
 * [Puck.js](https://www.puck-js.com/), [RuvviTag](https://ruuvitag.com/) - beacons
 * [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
