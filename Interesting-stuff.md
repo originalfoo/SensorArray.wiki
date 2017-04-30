@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Loads of SMD antennas](http://www.antenova-m2m.com/products/)
 * [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
 * [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
 * [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
