@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
 * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
 * [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
