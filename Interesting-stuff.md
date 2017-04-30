@@ -1,5 +1,12 @@
 Just random interesting stuff found along the way...
 
+* [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
+* [Backup power capacitors](http://www.eenewsanalog.com/news/conductive-polymer-caps-store-388mj)
+* [Near Field Comms](https://www.melexis.com/en/products/communicate/nfc-sensors)
+* [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip)
+* [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
+* [FIR sensor array](https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array)
+* [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
 * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
 * [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
@@ -17,6 +24,7 @@ Just random interesting stuff found along the way...
     * [SPM64](https://www.espros.com/portfolio_item/spm64/) - 387 – 903 nm, 776 – 1064 nm
     * [AS7262](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7262) - 430 to 670 nm (<£7)
     * [AS7263](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7263) - 600 to 870 nm (<£7)
+    * [Pyroelectric spectrometer](http://www.pyreos.com/line-array-components)
 * [Board-mounted tiny antenna for LoRa](http://www.proant.se/en/catalogue/embedded-antennas/--onboard-smd-antenna/onboard-smd-868915-antenna-pid55.htm) (via [this forum post](https://forum.pycom.io/post/6738))
 * [Puck.js](https://www.puck-js.com/), [RuvviTag](https://ruuvitag.com/) - beacons
 * [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
