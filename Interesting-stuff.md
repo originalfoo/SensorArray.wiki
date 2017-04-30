@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
 * [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
 * [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
 * D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
