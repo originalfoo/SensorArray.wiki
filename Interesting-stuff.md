@@ -1,5 +1,6 @@
 Just random interesting stuff found along the way...
 
+* [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
 * [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
 * [Backup power capacitors](http://www.eenewsanalog.com/news/conductive-polymer-caps-store-388mj)
 * [Near Field Comms](https://www.melexis.com/en/products/communicate/nfc-sensors)
