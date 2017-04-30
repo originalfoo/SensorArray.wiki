@@ -1,7 +1,6 @@
 Just random interesting stuff found along the way...
 
 * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
-* [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
 * [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
 * [Loads of SMD antennas](http://www.antenova-m2m.com/products/)
@@ -12,6 +11,7 @@ Just random interesting stuff found along the way...
 * Panasonic Grid-EYE - 64-pixel thermal imaging
 * [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
 * MEMS spectrometers:
+    * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
     * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
     * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
     * [SPM64](https://www.espros.com/portfolio_item/spm64/) - 387 – 903 nm, 776 – 1064 nm
