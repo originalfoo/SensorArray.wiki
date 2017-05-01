@@ -1,23 +1,36 @@
 Just random interesting stuff found along the way...
 
-* [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
-* [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
-* [Backup power capacitors](http://www.eenewsanalog.com/news/conductive-polymer-caps-store-388mj)
-* [Near Field Comms](https://www.melexis.com/en/products/communicate/nfc-sensors)
-* [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip)
-* [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
-* [FIR sensor array](https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array)
-* [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
-* [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
-* [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
-* [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
-* [Loads of SMD antennas](http://www.antenova-m2m.com/products/)
-* [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
-* [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
-* [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
-* D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
-* Panasonic Grid-EYE - 64-pixel thermal imaging
-* [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
+* PCB & Fabrication
+    * [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
+    * [PCB printing & assembly](https://www.pcbway.com/) - large scale & prototypes
+* Speakers & Microphones
+    * [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
+    * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
+    * [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
+* Energy harvesting and storage
+    * [Decent 3V3 regulator](https://www.pololu.com/product/2122)
+    * [Backup power capacitors](http://www.eenewsanalog.com/news/conductive-polymer-caps-store-388mj)
+    * [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
+    * [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
+    * [Power a motor from an LED!](http://hackaday.com/2017/03/21/tiny-electric-motor-runs-on-power-from-an-led/)
+* Communications
+    * [3G antenna to WiFi](http://hackaday.com/2017/03/28/3g-to-wifi-bridge-brings-the-internet/)
+    * [SDR on Mac](https://blog.squix.org/2015/03/rtl-sdr-quick-guide-to-software-defined.html)
+    * [Physical web address](https://google.github.io/physical-web/)
+    * [Wirepas](http://www.wirepas.com/connectivity/) - decentralised radio connectivity for devices (mesh network)
+    * [Puck.js](https://www.puck-js.com/)
+    * [RuvviTag](https://ruuvitag.com/)
+    * [Board-mounted tiny antenna for LoRa](http://www.proant.se/en/catalogue/embedded-antennas/--onboard-smd-antenna/onboard-smd-868915-antenna-pid55.htm) (via [this forum post](https://forum.pycom.io/post/6738))
+    * [Loads of SMD antennas](http://www.antenova-m2m.com/products/)
+    * [Near Field Comms](https://www.melexis.com/en/products/communicate/nfc-sensors)
+* Distance & Mapping
+    * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
+    * [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
+    * [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip)
+* Cameras & Imaging
+    * [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
+    * [FIR sensor array](https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array)
+    * [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
 * MEMS spectrometers:
     * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
     * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
@@ -26,34 +39,33 @@ Just random interesting stuff found along the way...
     * [AS7262](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7262) - 430 to 670 nm (<£7)
     * [AS7263](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7263) - 600 to 870 nm (<£7)
     * [Pyroelectric spectrometer](http://www.pyreos.com/line-array-components)
-* [Board-mounted tiny antenna for LoRa](http://www.proant.se/en/catalogue/embedded-antennas/--onboard-smd-antenna/onboard-smd-868915-antenna-pid55.htm) (via [this forum post](https://forum.pycom.io/post/6738))
-* [Puck.js](https://www.puck-js.com/), [RuvviTag](https://ruuvitag.com/) - beacons
-* [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
-* [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
-* [Decent 3V3 regulator](https://www.pololu.com/product/2122)
-* [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
-* [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
-* [Berkeley RadWatch](http://radwatch.berkeley.edu/)
-* [Radiation dosimeter IC](http://www.eenewsanalog.com/news/radiation-dosimeter-ic-uses-floating-gate-0)
+* Ionising Radiation Sensors
+    * D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
+    * [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
+    * [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
+    * [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
+    * [Berkeley RadWatch](http://radwatch.berkeley.edu/)
+    * [Radiation dosimeter IC](http://www.eenewsanalog.com/news/radiation-dosimeter-ic-uses-floating-gate-0)
+* Atmosphere & Particulate
+    * [How to build test chamber for particle sensors](http://www.instructables.com/id/How-to-Build-a-Test-Chamber-for-Air-Particle-Senso/)
+    * [Cheap open source PM sensor](http://www.instructables.com/id/How-to-Build-a-Portable-Accurate-Low-Cost-Open-Sou/)
+
+* [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
+* [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
+* [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
+* [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
 * [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
 * [Signal conditioning circuit](http://www.instructables.com/id/Analog-Sensor-Signal-Conditioning-Circuit/)
 * [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
 * [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
 * [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
 * [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
-* [How to build test chamber for particle sensors](http://www.instructables.com/id/How-to-Build-a-Test-Chamber-for-Air-Particle-Senso/)
-* [Cheap open source PM sensor](http://www.instructables.com/id/How-to-Build-a-Portable-Accurate-Low-Cost-Open-Sou/)
-* [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
 * [Environmental water monitoring](http://makezine.com/2012/03/29/environmental-monitoring-with-arduino-goes-to-the-gowanus-canal/)
 * [Detect illegal logging with cellphones](http://makezine.com/2014/07/25/turn-your-old-cell-phones-into-diy-environmental-listening-devices-to-stop-illegal-logging/)
 * [Twilight photometer](http://makezine.com/projects/twilight-photometer/) ([instructible](http://www.instructables.com/id/How-to-build-a-simple-Twilight-Photometer/))
-* [Physical web address](https://google.github.io/physical-web/)
-* [Wirepas](http://www.wirepas.com/connectivity/) - decentralised radio connectivity for devices (mesh network)
-* [Ruuvitag](https://ruuvitag.com/) - open source beacon
 * [Wallabot](https://walabot.com/) - radar that can see through walls
 * [Open plane tracking db](https://www.adsbexchange.com/)
 * [Plane spotter](https://blog.squix.org/2016/07/esp8266-based-plane-spotter-how-to.html) ([more](https://blog.squix.org/2017/01/esp8266-planespotter-color.html) - useful stuff about wifi-based geoloc)
-* [SRD on Mac](https://blog.squix.org/2015/03/rtl-sdr-quick-guide-to-software-defined.html)
 * [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
 * [Bubble and ball spirit level vials](https://www.leveldevelopments.com/products/vials/) (also [circular](https://www.leveldevelopments.com/products/circular-levels/plastic-circular-vials/))
 * [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
@@ -71,8 +83,6 @@ Just random interesting stuff found along the way...
 * [DustDuino](https://publiclab.org/wiki/dustduino) - air particulate
 * [Air column monitor](https://publiclab.org/wiki/air-column-monitor) - wind speed, particulate, VOCs etc
 * [Heated-wire anemometer](https://moderndevice.com/product/wind-sensor-rev-p/) ([update](https://moderndevice.com/product/wind-sensor-rev-p/))
-* [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
-* [PCB printing & assembly](https://www.pcbway.com/) - large scale & prototypes
 * [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
 * [Grid-EYE](http://www.mouser.co.uk/new/panasonic/panasonic-grid-eye-infrared-array-sensors/) - IR grid camera
 * [Calibrating sensors](https://learn.adafruit.com/calibrating-sensors)
@@ -98,11 +108,9 @@ Just random interesting stuff found along the way...
 * [Wake on PIR](http://hackaday.com/2017/03/05/wake-up-the-cat-came-back/)
 * [Save ESP8266 RAM with PROGMEM](http://hackaday.com/2017/03/10/save-esp8266-ram-with-progmem/)
 * [Diode temperature sensor](http://hackaday.com/2017/03/08/magnetic-stir-plate-is-a-hack/)
-* [3G antenna to WiFi](http://hackaday.com/2017/03/28/3g-to-wifi-bridge-brings-the-internet/)
 * [TaoBao](http://hackaday.com/2017/03/28/source-parts-on-taobao-an-insiders-guide/)
 * [Alternate to voltage boosters](http://hackaday.com/2017/03/27/boost-converter-functionality-at-rock-bottom-prices/)
 * [Aliasing sensor signals](http://hackaday.com/2017/03/23/say-it-with-me-aliasing/)
-* [Power a motor from an LED!](http://hackaday.com/2017/03/21/tiny-electric-motor-runs-on-power-from-an-led/)
 * [Negative resistance Tunnel diodes](http://hackaday.com/2017/03/21/negative-resistance-it-shouldnt-make-sense/)
 * [Photo tachometer](http://hackaday.com/2017/03/17/how-to-use-a-photo-tachometer/)
 * [Solar MPPT](http://hackaday.com/2017/03/17/are-you-down-with-mppt-yeah-you-know-me/)
