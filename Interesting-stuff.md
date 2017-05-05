@@ -31,7 +31,8 @@ Just random interesting stuff found along the way...
     * [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
     * [FIR sensor array](https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array)
     * [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
-* MEMS spectrometers:
+* Spectrometer stuff:
+    * [Mobile phone based spectrometer](http://www.sciencedirect.com/science/article/pii/S0925400516311911) - Hue values FTW
     * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
     * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
     * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
