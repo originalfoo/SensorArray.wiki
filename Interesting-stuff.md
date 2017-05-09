@@ -117,3 +117,4 @@ Just random interesting stuff found along the way...
 * [Photo tachometer](http://hackaday.com/2017/03/17/how-to-use-a-photo-tachometer/)
 * [Solar MPPT](http://hackaday.com/2017/03/17/are-you-down-with-mppt-yeah-you-know-me/)
 * [Pulse Oximeter](http://hackaday.com/2017/03/11/pulse-oximeter-is-a-lot-of-work/)
+* [Parallel port / USB converter](http://hackaday.com/2017/05/05/converting-parallel-port-cncs-to-usb/)
