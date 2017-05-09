@@ -60,6 +60,7 @@ Just random interesting stuff found along the way...
     * [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
     * [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
     * [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
+    * [Atmospheric moisture content via GPS](http://journals.ametsoc.org/doi/abs/10.1175/1520-0450%281996%29035%3C0830%3AGMDEOT%3E2.0.CO%3B2), [another](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/upper-air-humidity-observations-using-gps)
 
 * [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
@@ -80,7 +81,6 @@ Just random interesting stuff found along the way...
 * [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
 * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
 * [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
-* [Atmospheric moisture content via GPS](http://journals.ametsoc.org/doi/abs/10.1175/1520-0450%281996%29035%3C0830%3AGMDEOT%3E2.0.CO%3B2), [another](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/upper-air-humidity-observations-using-gps)
 * [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
 * [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
 * [DustDuino](https://publiclab.org/wiki/dustduino) - air particulate
