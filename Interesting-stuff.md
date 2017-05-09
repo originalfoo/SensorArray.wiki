@@ -40,6 +40,8 @@ Just random interesting stuff found along the way...
     * [AS7262](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7262) - 430 to 670 nm (<£7)
     * [AS7263](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7263) - 600 to 870 nm (<£7)
     * [Pyroelectric spectrometer](http://www.pyreos.com/line-array-components)
+    * [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
+    * [Twilight photometer](http://makezine.com/projects/twilight-photometer/) ([instructible](http://www.instructables.com/id/How-to-build-a-simple-Twilight-Photometer/))
 * Ionising Radiation Sensors
     * D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
     * [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
@@ -54,7 +56,6 @@ Just random interesting stuff found along the way...
 * [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
 * [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
-* [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
 * [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
 * [Signal conditioning circuit](http://www.instructables.com/id/Analog-Sensor-Signal-Conditioning-Circuit/)
 * [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
@@ -63,7 +64,6 @@ Just random interesting stuff found along the way...
 * [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
 * [Environmental water monitoring](http://makezine.com/2012/03/29/environmental-monitoring-with-arduino-goes-to-the-gowanus-canal/)
 * [Detect illegal logging with cellphones](http://makezine.com/2014/07/25/turn-your-old-cell-phones-into-diy-environmental-listening-devices-to-stop-illegal-logging/)
-* [Twilight photometer](http://makezine.com/projects/twilight-photometer/) ([instructible](http://www.instructables.com/id/How-to-build-a-simple-Twilight-Photometer/))
 * [Wallabot](https://walabot.com/) - radar that can see through walls
 * [Open plane tracking db](https://www.adsbexchange.com/)
 * [Plane spotter](https://blog.squix.org/2016/07/esp8266-based-plane-spotter-how-to.html) ([more](https://blog.squix.org/2017/01/esp8266-planespotter-color.html) - useful stuff about wifi-based geoloc)
