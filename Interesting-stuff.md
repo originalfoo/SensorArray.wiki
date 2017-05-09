@@ -72,6 +72,7 @@ Just random interesting stuff found along the way...
     * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
     * [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
 
+* [Biodegradable polymorph mouldable thermoplastic](https://www.coolcomponents.co.uk/en/polymorph-mouldable-plastic-250g.html?gclid=CLGi5avL49MCFQW3GwodD6EDcA)
 * [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
 * [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
