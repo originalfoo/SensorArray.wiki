@@ -48,6 +48,7 @@ Just random interesting stuff found along the way...
     * [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
     * [Twilight photometer](http://makezine.com/projects/twilight-photometer/) ([instructible](http://www.instructables.com/id/How-to-build-a-simple-Twilight-Photometer/))
 * Ionising Radiation Sensors
+    * [SMD radiation sensor](http://www.teviso.com/en/products/radiation-sensor-rd3024.htm)
     * D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
     * [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
     * [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
