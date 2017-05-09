@@ -108,6 +108,7 @@ Just random interesting stuff found along the way...
 * [Nice wall-mounted weather display](http://hackaday.com/2017/03/04/see-the-weather-at-a-glance-with-this-wifi-wall-mounted-display/)
 * [Wake on PIR](http://hackaday.com/2017/03/05/wake-up-the-cat-came-back/)
 * [Save ESP8266 RAM with PROGMEM](http://hackaday.com/2017/03/10/save-esp8266-ram-with-progmem/)
+* [Modern C stuff for Arduino](http://hackaday.com/2017/05/05/using-modern-c-techniques-with-arduino/)
 * [Diode temperature sensor](http://hackaday.com/2017/03/08/magnetic-stir-plate-is-a-hack/)
 * [TaoBao](http://hackaday.com/2017/03/28/source-parts-on-taobao-an-insiders-guide/)
 * [Alternate to voltage boosters](http://hackaday.com/2017/03/27/boost-converter-functionality-at-rock-bottom-prices/)
