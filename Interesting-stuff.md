@@ -7,6 +7,10 @@ Just random interesting stuff found along the way...
     * [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
     * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
     * [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
+    * [Ultrasonic MEMS microphone](http://www.knowles.com/eng/Newsroom/New-product-Ultrasonic-MEMS-Microphone)
+    * [Sound compass](http://www.mdpi.com/1424-8220/14/2/1918/htm)
+    * [Audio triangulation](http://ruralhacker.blogspot.co.uk/p/micloc.html) ([see also](https://shaneormonde.wordpress.com/2013/11/10/sound-triangulation-using-cheap-microphones/), and [also](https://pdfs.semanticscholar.org/0f79/3447da28f5fbc694a71212a0a9f864345aa4.pdf))
+    * [MEMS microphones](http://www.st.com/content/st_com/en/product-selector.html) - select MEMS & Sensors on left
 * Energy harvesting and storage
     * [Decent 3V3 regulator](https://www.pololu.com/product/2122)
     * [Backup power capacitors](http://www.eenewsanalog.com/news/conductive-polymer-caps-store-388mj)
@@ -61,6 +65,9 @@ Just random interesting stuff found along the way...
     * [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
     * [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
     * [Atmospheric moisture content via GPS](http://journals.ametsoc.org/doi/abs/10.1175/1520-0450%281996%29035%3C0830%3AGMDEOT%3E2.0.CO%3B2), [another](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/upper-air-humidity-observations-using-gps)
+    * [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
+    * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
+    * [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
 
 * [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
@@ -78,9 +85,6 @@ Just random interesting stuff found along the way...
 * [eInk FPGA controller](https://hackaday.io/project/21168-fpga-eink-controller)
 * [Using Google Soli for Object Classification](http://sachi.cs.st-andrews.ac.uk/research/interaction/radarcat-exploits-googles-soli-radar-sensor-for-object-and-material-recognition/) - could it be used as a disdrometer?
 * [Plot.ly](https://plot.ly/) - a nice-looking wrapper for D3 charts
-* [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
-* [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
-* [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
 * [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
 * [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
 * [DustDuino](https://publiclab.org/wiki/dustduino) - air particulate
@@ -92,14 +96,9 @@ Just random interesting stuff found along the way...
 * [CMUcam](http://www.cmucam.org/) - open source programmable cameras
 * [Infragrams](http://infragram.org/) - track plant photosyntesis
 * [Airborne VSWIR forest spectrometry](http://physicscentral.com/explore/action/imaging-forests.cfm)
-* [A MEMS spectrometer](https://groupgets.com/manufacturers/hamamatsu-photonics/products/c12880ma-micro-spectrometer)
 * [Opensource Tricorder](http://www.tricorderproject.org/)
-* [Ultrasonic MEMS microphone](http://www.knowles.com/eng/Newsroom/New-product-Ultrasonic-MEMS-Microphone)
-* [Sound compass](http://www.mdpi.com/1424-8220/14/2/1918/htm)
-* [Audio triangulation](http://ruralhacker.blogspot.co.uk/p/micloc.html) ([see also](https://shaneormonde.wordpress.com/2013/11/10/sound-triangulation-using-cheap-microphones/), and [also](https://pdfs.semanticscholar.org/0f79/3447da28f5fbc694a71212a0a9f864345aa4.pdf))
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
 * [Open Sensor Hub](https://opensensorhub.org/)
-* [MEMS microphones](http://www.st.com/content/st_com/en/product-selector.html) - select MEMS & Sensors on left
 * [I2C over long wires](http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/) using [differential](https://hackaday.com/2017/03/31/an-introduction-to-differential-i%C2%B2c/)
 * [Laser scanning microscope](http://hackaday.com/2017/02/15/speakers-make-a-laser-scanning-microscope/)
 * [I2C address changer](http://hackaday.com/2017/02/17/ltc4316-is-the-i2c-babelfish/)
