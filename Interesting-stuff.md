@@ -49,29 +49,31 @@ Just random interesting stuff found along the way...
     * [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
     * [Berkeley RadWatch](http://radwatch.berkeley.edu/)
     * [Radiation dosimeter IC](http://www.eenewsanalog.com/news/radiation-dosimeter-ic-uses-floating-gate-0)
+    * [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
+        * including [ionising radiation sensors](https://www.first-sensor.com/en/products/radiation-sensors/series-x-detectors-for-ionizing-radiation/) ([gamma detector](http://einstlab.web.fc2.com/Xdetector/detector.html) -> [gamma spectroscopy](http://einstlab.web.fc2.com/Gamma/spectroscopy.html))
+        * [instructible](http://www.instructables.com/id/RadSense-An-Open-Rad-SolidState-Gamma-Detector/) ([alternate diode](http://www.instructables.com/id/Pocket-Photodiode-Geiger-Counter/))
 * Atmosphere & Particulate
     * [How to build test chamber for particle sensors](http://www.instructables.com/id/How-to-Build-a-Test-Chamber-for-Air-Particle-Senso/)
     * [Cheap open source PM sensor](http://www.instructables.com/id/How-to-Build-a-Portable-Accurate-Low-Cost-Open-Sou/)
+    * [Raindrop measurement techniques](http://www.mdpi.com/2073-4441/8/1/29/htm#B82-water-08-00029)
+    * [Python Disdrometer lib](https://github.com/josephhardinee/PyDisdrometer)
+    * [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
+    * [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
+    * [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
 
-* [Rain and Light sensor](https://www.melexis.com/en/product/MLX75308/Rainlight-Sensor-Interface-Rain-Light-Measurement) - can determine amount of rain optically
 * [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
 * [Chirp sonar gesture sensor](http://www.eenewsanalog.com/news/chirp-launches-sonar-tof-gesture-ic) ([more infos](http://www.chirpmicro.com/technology.html)) - like Google Soli, but using ultrasonic
 * [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
 * [Signal conditioning circuit](http://www.instructables.com/id/Analog-Sensor-Signal-Conditioning-Circuit/)
 * [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
 * [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
-* [Sonic disdrometer](http://www.instructables.com/id/Audio-Sensor-to-Measure-Rain-Intensity/)
 * [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
 * [Environmental water monitoring](http://makezine.com/2012/03/29/environmental-monitoring-with-arduino-goes-to-the-gowanus-canal/)
 * [Detect illegal logging with cellphones](http://makezine.com/2014/07/25/turn-your-old-cell-phones-into-diy-environmental-listening-devices-to-stop-illegal-logging/)
 * [Wallabot](https://walabot.com/) - radar that can see through walls
 * [Open plane tracking db](https://www.adsbexchange.com/)
 * [Plane spotter](https://blog.squix.org/2016/07/esp8266-based-plane-spotter-how-to.html) ([more](https://blog.squix.org/2017/01/esp8266-planespotter-color.html) - useful stuff about wifi-based geoloc)
-* [Measure thickness of cloud via GPS](https://www.researchgate.net/post/Is_it_possible_to_measure_the_thickness_of_a_cloud_using_GPS)
 * [Bubble and ball spirit level vials](https://www.leveldevelopments.com/products/vials/) (also [circular](https://www.leveldevelopments.com/products/circular-levels/plastic-circular-vials/))
-* [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
-    * including [ionising radiation sensors](https://www.first-sensor.com/en/products/radiation-sensors/series-x-detectors-for-ionizing-radiation/) ([gamma detector](http://einstlab.web.fc2.com/Xdetector/detector.html) -> [gamma spectroscopy](http://einstlab.web.fc2.com/Gamma/spectroscopy.html))
-    * [instructible](http://www.instructables.com/id/RadSense-An-Open-Rad-SolidState-Gamma-Detector/) ([alternate diode](http://www.instructables.com/id/Pocket-Photodiode-Geiger-Counter/))
 * [eInk FPGA controller](https://hackaday.io/project/21168-fpga-eink-controller)
 * [Using Google Soli for Object Classification](http://sachi.cs.st-andrews.ac.uk/research/interaction/radarcat-exploits-googles-soli-radar-sensor-for-object-and-material-recognition/) - could it be used as a disdrometer?
 * [Plot.ly](https://plot.ly/) - a nice-looking wrapper for D3 charts
@@ -96,9 +98,7 @@ Just random interesting stuff found along the way...
 * [Sound compass](http://www.mdpi.com/1424-8220/14/2/1918/htm)
 * [Audio triangulation](http://ruralhacker.blogspot.co.uk/p/micloc.html) ([see also](https://shaneormonde.wordpress.com/2013/11/10/sound-triangulation-using-cheap-microphones/), and [also](https://pdfs.semanticscholar.org/0f79/3447da28f5fbc694a71212a0a9f864345aa4.pdf))
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
-* [Raindrop measurement techniques](http://www.mdpi.com/2073-4441/8/1/29/htm#B82-water-08-00029)
 * [Open Sensor Hub](https://opensensorhub.org/)
-* [Python Disdrometer lib](https://github.com/josephhardinee/PyDisdrometer)
 * [MEMS microphones](http://www.st.com/content/st_com/en/product-selector.html) - select MEMS & Sensors on left
 * [I2C over long wires](http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/) using [differential](https://hackaday.com/2017/03/31/an-introduction-to-differential-i%C2%B2c/)
 * [Laser scanning microscope](http://hackaday.com/2017/02/15/speakers-make-a-laser-scanning-microscope/)
