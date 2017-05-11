@@ -62,5 +62,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * Make sensor visible at night
     * Useful for forest trails - sensors indicate path
     * Looks cool
+    * [Yellow -> Green](http://www.faberdashery.co.uk/products-page/print-materials/glowbug-yellow/)
 * Reflective:
     * High visibility at night if you shine a torch on it
+    * [Galaxy blue](http://www.faberdashery.co.uk/products-page/print-materials/galaxy-blue/) - probably not that reflective, but still interesting
