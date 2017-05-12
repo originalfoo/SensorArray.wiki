@@ -67,6 +67,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * Potentially darken sensor casing at night?
     * Looks cool
     * [Pink -> Blue](http://www.faberdashery.co.uk/products-page/print-materials/aurora/)
+    * [White -> Purple](http://www.iprint-3d.com/index.php/store-products/pla-color-changing/color-change-by-light-natural-to-purple-pla-3d-filament.html) - PLA/ABS - very fast, distinct colour change
 * Thermal color change:
     * Visible indication of adverse temperature
     * Potentially darken sensor casing at night? (see _Grey -> White_ below)
