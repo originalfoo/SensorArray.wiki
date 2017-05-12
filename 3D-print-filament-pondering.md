@@ -2,25 +2,32 @@
 
 Materials that act something like a mobile phone cover - sturdy, grippy, bounces on impact. Not sure these will be required for sensor array, but there's another project I'm working on that will definitely need something like this.
 
-Candidates:
+Material: [anything flexible](https://www.matterhackers.com/3d-printer-filament-compare#material-flexible), maybe also some nylons.
 
-* Material: [anything flexible](https://www.matterhackers.com/3d-printer-filament-compare#material-flexible), maybe also some nylons
-* 3D Prima 10376 Taulman PCTPE Filament - examples:
-    * [Amazon](https://www.amazon.co.uk/dp/B00PNR95YC/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=9NU2OY6GLEZB&coliid=IOHSG9MOFQ9QC)
+Candidates:
+* [3D Prima 10376 Taulman PCTPE Filament](https://www.amazon.co.uk/dp/B00PNR95YC/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=9NU2OY6GLEZB&coliid=IOHSG9MOFQ9QC)
 
 # External casing
 
 Needs to survive wide range of outdoor conditions, UK, rain, heat, etc.
 
+Materials: 
+
+Candidates:
+* [FilamentOne ASA](https://www.matterhackers.com/store/3d-printer-filament/filamentone-metallic-grey-asa-filament-175) - several colours available
+
 # Top lens
 
 Optically clear lens for top of sensor pod. In particular, it should allow UV to get in.
 
-* [Clear Shield](http://turnermedtech.com/clearshield.html) - not a filament, but worth considering
+Materials: Anything see-through for prototyping, but for production probably need proper optical glass/plastic.
+
+Candidates:
+* [Clear Shield](http://turnermedtech.com/clearshield.html) - CNC cuttable plastic; filters x-ray
 
 # Gas chromatograph
 
-Specific chemically inert materials are required for the gas chromatograph.
+Specific chemically inert materials are required for all airflow aspects of the gas chromatograph. Also need hydrophobic membrane to keep moisture out.
 
 * Material: PTFE
 
@@ -30,11 +37,13 @@ If sensors or components are affected by background EM radiation, they'll need s
 
 * Materials: Metallic or specialist
 * Could use metal lids similar to LattePanda and LoPy?
+* Note: Metallic filament = nozzle wear; probably needs dedicated wider nozzle if using these
 * [GMASS](https://turnermedtech.com/product-information.html) - Bismuth, Tungsten - also, great colours
-    * Note: Causes nozzle wear; probably needs dedicated wider nozzle if using these
     * [Bismuth - red](https://www.matterhackers.com/store/3d-printer-filament/gmass-bismuth-abs-dark-red-filament-1.75mm)
     * [Bismuth - blue](https://www.toybuilderlabs.com/products/gmass-high-density-abs-175-2700?variant=1215158252)
     * [Tungsten - black](https://www.toybuilderlabs.com/products/gmass-high-density-abs-175-4000?variant=1213790012)
+* [Bronze, Copper](http://gizmodorks.com/3d-printing-metal-filled-filament/)
+* [Steel, Brass, Bronze, Copper](http://colorfabb.com/specials)
 
 # Module bands
 
@@ -47,7 +56,10 @@ Bands that can be placed around the joins between sensor modules for both practi
 * Basic colour bands:
     * Can be used to differentiate sensors, or colour code forest trails, etc.
     * Most aren't UV-proof and will fade in time - what could they be used for afterwards?
-    * Colours would need to be bold to stand out [example](http://www.faberdashery.co.uk/products-page/print-materials/rainbow-fun-pack/)
+    * Colours would need to be bold to stand out, [example](http://www.faberdashery.co.uk/products-page/print-materials/rainbow-fun-pack/)
+    * Florescent colours would work even better:
+        * [Green, Blue, Orange, Yellow, Red Ruby](http://gizmodorks.com/pla-3d-printer-filament/)
+        * [Pink, Green](http://colorfabb.com/pla-pha) - PLA/PHA - lots of other normal colours here too
 * UV color change:
     * Visible indicator for presence of UV radiation
     * Use to indicate sensor is not designed for indoor-use?
@@ -56,13 +68,32 @@ Bands that can be placed around the joins between sensor modules for both practi
     * [Pink -> Blue](http://www.faberdashery.co.uk/products-page/print-materials/aurora/)
 * Thermal color change:
     * Visible indication of adverse temperature
-    * Potentially darken sensor casing at night?
+    * Potentially darken sensor casing at night? (see _Grey -> White_ below)
     * Looks cool
+    * [Grey -> 35&deg;C -> White](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Grey-to-White-ABS-PLA-/201076648320?var=&hash=item2ed11a2980:m:mcWLOdijju9udOVTLVLyNXA) - PLA/ABS
+    * [Dark Green -> 35&deg;C -> Light Green](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Dark-to-Light-Green-ABS-PLA-/191143470786?var=&hash=item2c8109e6c2:m:mSb25is5nTwYfQWnqz_zy2w) PLA/ABS
+    * [Purple -> 35&deg;C -> Pinkish-orange](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Purple-to-Orangey-Pink-ABS-PLA-/191143461688?var=&hash=item2c8109c338:m:mBBEnWFac7uNantMqiK1wTA) - PLA/ABS
+    * [Blue -> 35&deg;C -> White](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Blue-to-White-ABS-PLA-/191455030290?var=&hash=item2c939bec12:m:mPEJpG4uv8sdi0QvoXJpTgQ) - PLA/ABS
+    * Note: Colour change filament likely made by [GizmoDorks](http://gizmodorks.com/pla-3d-printer-filament/), who state colour change temp is 31&deg;C, also, see [video](https://www.youtube.com/watch?v=bzbAGmYSezY)
 * Glow in the dark:
     * Make sensor visible at night
     * Useful for forest trails - sensors indicate path
     * Looks cool
-    * [Yellow -> Green](http://www.faberdashery.co.uk/products-page/print-materials/glowbug-yellow/)
+    * [Yellow -> Green](http://www.faberdashery.co.uk/products-page/print-materials/glowbug-yellow/) - PLA
+    * [Grey -> Blue](https://www.matterhackers.com/store/3d-printer-filament/blue-glow-in-the-dark-pla-filament-175mm) - PLA/ABS available
+    * [Cream -> Green](https://www.matterhackers.com/store/3d-printer-filament/colorfabb-glowfill-1.75mm) - it's mix of PLA+PHA
+    * [Cream -> Green](https://www.matterhackers.com/store/3d-printer-filament/glow-in-the-dark-pro-series-pla-filament-1.75mm) - Pro-Series PLA
+    * [Whiteish -> Green](https://www.matterhackers.com/store/3d-printer-filament/175mm-pla-filament-glow-1-kg) - PLA/ABS available
+    * [Whitish -> Green](https://www.matterhackers.com/store/3d-printer-filament/ninjaflex-glow-in-the-dark-tpe-3d-printing-filament-1.75mm) - flexible TPE
+    * [Purple, Red, Blue, Green, Yellow](http://www.ebay.co.uk/itm/Glow-in-the-Dark-3D-Printer-Filament-ABS-3-0mm-1Kg-for-RepRap-MarkerBot-Leapfrog-/311495625090?var=&hash=item4886960982) - ABS or PLA, same colour in day as night, many vendors selling same product; always seems to be out of stock
+    * [Blue, Green 1, Green 2, Orange, Red, Yellow](http://www.ebay.co.uk/itm/3D-Printer-Pen-GLOW-IN-THE-DARK-Filament-PLA-1-75mm-1KG-Various-Colour-UK-/222288660468?var=521125609914&hash=item33c16fc7f4:g:vigAAOSwUEVYCbGv) - PLA, UK seller
 * Reflective:
     * High visibility at night if you shine a torch on it
-    * [Galaxy blue](http://www.faberdashery.co.uk/products-page/print-materials/galaxy-blue/) - probably not that reflective, but still interesting
+    * [REFLECT-o-LAY](https://www.matterhackers.com/store/3d-printer-filament/reflect-o-lay-reflective-filament-1.75mm) - _very_ reflective
+    * [Galaxy blue](http://www.faberdashery.co.uk/products-page/print-materials/galaxy-blue/) - probably not that reflective, might be good to get kids interested in tech tho?
+
+# Dissolving filaments
+
+* HIPS: use D-limonene
+* ABS: use Acetone
+* PVA: use Water
