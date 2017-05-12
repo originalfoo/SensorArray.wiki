@@ -67,16 +67,23 @@ Bands that can be placed around the joins between sensor modules for both practi
     * Potentially darken sensor casing at night?
     * Looks cool
     * [Pink -> Blue](http://www.faberdashery.co.uk/products-page/print-materials/aurora/)
-    * [White -> Purple](http://www.iprint-3d.com/index.php/store-products/pla-color-changing/color-change-by-light-natural-to-purple-pla-3d-filament.html) - PLA/ABS - very fast, distinct colour change
+    * [White -> Blue](http://shop.3dfilaprint.com/reprapper-tech-pla-175mm-white-to-blue-ultra-violet-reactive-filament-568-p.asp) - PLA/ABS - very fast colour change
+    * [White -> Purple](http://shop.3dfilaprint.com/reprapper-tech-pla-175mm-white-to-purple-ultra-violet-reactive-filament-569-p.asp) ([amazon](https://www.amazon.com/HATCHBOX-PLA-1KG1-75-UVPUR-Changing-Filament-Dimensional/dp/B06WWJ9ZC3))- PLA/ABS - very fast colour change, more contrast than the white -> blue
+    * [Purple -> Natural](https://www.intservo.com/products/esun-color-change-filament-1-75mm-purple-0-5kg-spool)
+    * [Red -> Natural](https://www.intservo.com/products/esun-color-change-filament-1-75mm-purple-0-5kg-spool)
 * Thermal color change:
     * Visible indication of adverse temperature
     * Potentially darken sensor casing at night? (see _Grey -> White_ below)
     * Looks cool
-    * [Grey -> 35&deg;C -> White](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Grey-to-White-ABS-PLA-/201076648320?var=&hash=item2ed11a2980:m:mcWLOdijju9udOVTLVLyNXA) - PLA/ABS
-    * [Dark Green -> 35&deg;C -> Light Green](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Dark-to-Light-Green-ABS-PLA-/191143470786?var=&hash=item2c8109e6c2:m:mSb25is5nTwYfQWnqz_zy2w) PLA/ABS
-    * [Purple -> 35&deg;C -> Pinkish-orange](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Purple-to-Orangey-Pink-ABS-PLA-/191143461688?var=&hash=item2c8109c338:m:mBBEnWFac7uNantMqiK1wTA) - PLA/ABS
-    * [Blue -> 35&deg;C -> White](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Blue-to-White-ABS-PLA-/191455030290?var=&hash=item2c939bec12:m:mPEJpG4uv8sdi0QvoXJpTgQ) - PLA/ABS
-    * Note: Colour change filament likely made by [GizmoDorks](http://gizmodorks.com/pla-3d-printer-filament/), who state colour change temp is 31&deg;C, also, see [video](https://www.youtube.com/watch?v=bzbAGmYSezY)
+    * [Grey -> White](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Grey-to-White-ABS-PLA-/201076648320?var=&hash=item2ed11a2980:m:mcWLOdijju9udOVTLVLyNXA) - PLA/ABS
+    * [Dark Green -> Light Green](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Dark-to-Light-Green-ABS-PLA-/191143470786?var=&hash=item2c8109e6c2:m:mSb25is5nTwYfQWnqz_zy2w) PLA/ABS
+    * [Purple -> Pinkish-orange](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Purple-to-Orangey-Pink-ABS-PLA-/191143461688?var=&hash=item2c8109c338:m:mBBEnWFac7uNantMqiK1wTA) - PLA/ABS
+    * [Blue -> White](http://www.ebay.co.uk/itm/3D-Printer-Magic-Heat-Colour-Change-Filament-Blue-to-White-ABS-PLA-/191455030290?var=&hash=item2c939bec12:m:mPEJpG4uv8sdi0QvoXJpTgQ) - PLA/ABS
+    * Note: Colour change filament above likely made by [GizmoDorks](http://gizmodorks.com/pla-3d-printer-filament/), who state colour change temp is 31&deg;C, also, see [video](https://www.youtube.com/watch?v=bzbAGmYSezY)
+    * [Green -> Yellow](http://shop.3dfilaprint.com/reprapper-tech-pla-175mm-blue-green-to-yellow-green-thermochanging-filament-566-p.asp)
+    * [Orange -> White](http://www.iprint-3d.com/index.php/store-products/pla-color-changing/color-change-by-temp-orange-red-to-natural-pla-3d-filament.html) - PLA/ABS
+    * [Blue -> White](http://www.iprint-3d.com/index.php/store-products/pla-color-changing/color-change-by-temp-blue-to-natural-abs-3d-filament.html) - PLA/ABS
+    * [White -> Blue](http://shop.3dfilaprint.com/reprapper-tech-pla-175mm-white-to-blue-ultra-violet-reactive-filament-568-p.asp)
 * Glow in the dark:
     * Make sensor visible at night
     * Useful for forest trails - sensors indicate path
