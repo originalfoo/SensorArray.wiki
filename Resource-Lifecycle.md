@@ -16,6 +16,10 @@ Things should be replicable - so anyone can create them, anyone can repair or mo
 
 Wherever possible, use/create open source components. For any components that aren't open source, inexpensive (where feasible) COTS components should be easy to source.
 
+## Replaceable
+
+Parts of the thing, even to component level where possible, should be easy to replace. If part of the thing breaks beyond repair, that part should be replaceable without needing to replace the entire thing.
+
 # Production
 
 The stuff required to make the thing.
@@ -38,7 +42,9 @@ Anything that's not renewable should be replenishable - otherwise it runs out.
 
 Replenish = humans have to do extra work to maintain stocks.
 
-# Usage
+# Active Lifecycle
+
+Prolong active lifecycle for as long as possible.
 
 ## Resistant
 
@@ -52,13 +58,9 @@ Open source and well documented design enables and encourages repair.
 
 Use widely available (or easily makeable, eg. 3D printing) components.
 
-## Replaceable
+# Decommissioning
 
-Parts of the thing, even to component level where possible, should be easy to replace. If part of the thing breaks beyond repair, that part should be replaceable without needing to replace the entire thing.
-
-# Prolong
-
-Prolong useful life of components; find ways to prevent them entering the output stage for as long as possible. Doing so helps with _Reduce_ goal.
+Prolong useful life of components; find ways to prevent them entering the disposal stage for as long as possible.
 
 ## Recover
 
@@ -68,23 +70,20 @@ Components should be easily recoverable. For example, it should be possible to d
 
 The component continues to be used as intended, just in some other thing. For example, a LED can be put in to something else and still used as a LED.
 
-* Extracting component from original thing should not damage it
-* Component must be well documented or widely known about
-* Suggest who might want the component (eg. makers)
-* Suggest where or how the component could be used
-
 ## Repurpose
 
 Find alternate uses for a component, particularly if it can't be used for its original purpose. For example, a bald tire can be used in earthship construction.
 
-## Retain
+# Disposal
+
+What happens to components to components which are no longer usable?
 
 ## Recycle
 
+> Recycling often involves large amounts of energy and chemicals and is thus not a silver bullet for processing waste materials.
+
 ## Refuse
 
-Waste. The act of dumping stuff. Avoid, but always assess what the impact will be. For example, a remote sensor might be abandoned or forgotten about which effectively makes it refuse.
+The act of dumping stuff. Avoid, but always assess what the impact will be. For example, a remote sensor might be abandoned or forgotten about which effectively makes it in situ refuse.
 
-Components should be:
-
-> Biodegradable... to what? The term is dangerous - just because something decomposes doesn't mean that the decomposed matter is good for the environment.
+> Biodegradable... to what? The term is often misleading - just because something decomposes doesn't mean that the decomposed matter is good for the environment.
