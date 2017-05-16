@@ -110,3 +110,7 @@ Bands that can be placed around the joins between sensor modules for both practi
 * HIPS: use D-limonene
 * ABS: use Acetone
 * PVA: use Water
+
+# Other
+
+* [Hardened Nozzles](http://www.3dxtech.com/a2-hardened-nozzles/)
