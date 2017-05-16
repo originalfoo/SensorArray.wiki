@@ -1,14 +1,8 @@
 ## Design
 
-### Required
-
-The thing should be useful - if not, don't make it. Eradicate useless chintz.
-
-Useful = Tangible benefit to people and planet.
-
 ### Regenerative
 
-The thing should encourage regeneration of people and planet. For example, a sensor system should help identify problems so that positive action can be taken to make things better.
+Things should encourage regeneration of people and planet. For example, a sensor system should help identify problems so that positive action can be taken to make things better.
 
 ### Replicable
 
