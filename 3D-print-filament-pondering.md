@@ -86,6 +86,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * [Blue -> White](http://www.iprint-3d.com/index.php/store-products/pla-color-changing/color-change-by-temp-blue-to-natural-abs-3d-filament.html) - PLA/ABS
     * [White -> Blue](http://shop.3dfilaprint.com/reprapper-tech-pla-175mm-white-to-blue-ultra-violet-reactive-filament-568-p.asp)
     * [Chameleon](http://store.3dprintingsystems.com/index.php?route=product/search&search=chameleon) - including one that glows in dark as well
+    * [Grey -> Clear](https://www.amazon.co.uk/dp/B01IBMVUYS/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=9NU2OY6GLEZB&coliid=I23RNBLC2A6LR1)
 * Glow in the dark:
     * Make sensor visible at night
     * Useful for forest trails - sensors indicate path
