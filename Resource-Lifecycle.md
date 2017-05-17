@@ -46,11 +46,15 @@ To damage. The thing should be built to last, where viable in relation to all th
 
 In general, once produced, the component should last as long as possible to minimise the need for repairs or replacements.
 
-### Repair / Refurbish
+### Repair
 
 Open source and well documented design enables and encourages repair.
 
-Use widely available (or easily makeable, eg. 3D printing) components.
+Use widely available (or easily makeable, eg. 3D printing) components where possible.
+
+### Refurbish
+
+Parts which cannot be repaired should be easily replaceable. For example, a complex SMD circuit which is difficult to repair could be easy replaced without needing to swap out the enclosure it's in.
 
 ## Decommissioning
 
