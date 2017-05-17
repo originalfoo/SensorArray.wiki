@@ -1,6 +1,6 @@
 QIDI Tech 1 dual extruder
 
 * PLA:
-    * Sample orange stuff @ 195-205
+    * Sample orange stuff @ 200
 * PVA:
-    * Formfutura 175AQSOPVA-TRNS @ 190-200
+    * Formfutura 175AQSOPVA-TRNS @ 190
