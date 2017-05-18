@@ -47,6 +47,7 @@ If sensors or components are affected by background EM radiation, they'll need s
 * [Aluminium](https://www.amazon.co.uk/HYY-Filament-374-H-446-H-MakerGear-Ultimaker/dp/B06XTN44QF/ref=sr_1_1?ie=UTF8&qid=1494901359&sr=8-1-spons&keywords=3d%2Bprinter%2Bwood%2Bfilament&th=1)
 * [Aluminium, Brass, Bronze, Copper, Gold]
 * [ESD Safe](http://www.3dxtech.com/esd-safe-filament/) - not really EM shielding but nowhere better to put it
+* [Conductive + ESD Safe](https://www.botfeeder.ca/shop/700g-filatron-e5-esd-conductive-filament-1-75mm/)
 
 # Module bands
 
@@ -104,6 +105,7 @@ Bands that can be placed around the joins between sensor modules for both practi
 * Reflective:
     * High visibility at night if you shine a torch on it
     * [REFLECT-o-LAY](https://www.matterhackers.com/store/3d-printer-filament/reflect-o-lay-reflective-filament-1.75mm) - _very_ reflective
+    * [reFilactive](https://www.indiegogo.com/projects/new-refilactive-reflective-filament-by-botfeeder--2#/) - not avail yet
     * [Galaxy blue](http://www.faberdashery.co.uk/products-page/print-materials/galaxy-blue/) - probably not that reflective, might be good to get kids interested in tech tho?
 
 # Dissolving filaments
