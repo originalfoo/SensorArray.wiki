@@ -45,7 +45,7 @@ If sensors or components are affected by background EM radiation, they'll need s
 * [Bronze, Copper](http://gizmodorks.com/3d-printing-metal-filled-filament/)
 * [Steel, Brass, Bronze, Copper](http://colorfabb.com/specials)
 * [Aluminium](https://www.amazon.co.uk/HYY-Filament-374-H-446-H-MakerGear-Ultimaker/dp/B06XTN44QF/ref=sr_1_1?ie=UTF8&qid=1494901359&sr=8-1-spons&keywords=3d%2Bprinter%2Bwood%2Bfilament&th=1)
-* [Aluminium, Brass, Bronze, Copper, Gold]
+* [Aluminium, Brass, Bronze, Copper, Gold](https://www.technologyoutlet.co.uk/products/technologyoutlet-premium-3d-printer-filament-metal)
 * [ESD Safe](http://www.3dxtech.com/esd-safe-filament/) - not really EM shielding but nowhere better to put it
 * [Conductive + ESD Safe](https://www.botfeeder.ca/shop/700g-filatron-e5-esd-conductive-filament-1-75mm/)
 
