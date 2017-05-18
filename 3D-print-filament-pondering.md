@@ -113,7 +113,7 @@ Bands that can be placed around the joins between sensor modules for both practi
 * HIPS: use D-limonene
 * ABS: use Acetone
 * PVA: use Water
-* PLA: use Ethyl Acetate - only partially dissolves
+* PLA: use Ethyl Acetate (partially dissolves), or Weld-On #5 (fully dissolves)
 
 # Other
 
