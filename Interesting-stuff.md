@@ -3,7 +3,9 @@ Just random interesting stuff found along the way...
 * [Huge list of sensors with links](https://www.thethingsnetwork.org/forum/t/big-diy-sensor-topic/2600)
 * PCB & Fabrication
     * [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
-    * [PCB printing & assembly](https://www.pcbway.com/) - large scale & prototypes
+    * PCB printing & assembly:
+        * [PCBway](https://www.pcbway.com/)
+        * [CircuitHub](https://circuithub.com/)
 * Speakers & Microphones
     * [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
     * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
