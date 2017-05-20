@@ -14,7 +14,15 @@ Needs to survive wide range of outdoor conditions, UK, rain, heat, etc.
 Materials: 
 
 Candidates:
-* [FilamentOne ASA](https://www.matterhackers.com/store/3d-printer-filament/filamentone-metallic-grey-asa-filament-175) - several colours available
+* Anything [ASA](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/#asa) based (UV stable):
+    * [FilamentOne ASA](https://www.matterhackers.com/store/3d-printer-filament/filamentone-metallic-grey-asa-filament-175) - several colours available
+* Anything [TPC](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/#tpc) based (UV stable):
+    * ?
+
+# High temperature
+
+* Anything [TPC](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/#tpc) based - withstands up to 150&deg;C
+* Anything [PC](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/#pc) based - withstands up to 116&deg;C
 
 # Top lens
 
