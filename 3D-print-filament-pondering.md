@@ -80,6 +80,7 @@ Bands that can be placed around the joins between sensor modules for both practi
         * [Matte HTPLA](https://www.proto-pasta.com/collections/high-performance-htpla) is a very nice colour and texture ([cheap Uk supplier](https://www.hawk3dproto.co.uk/propasta-matte-fiber-htpla-3d-printer-filament.html))
         * [MatteForge](https://www.hawk3dproto.co.uk/propasta-matte-fiber-htpla-3d-printer-filament.html) - kickstarter
         * [ProMatte](https://store.typeamachines.com/products/promatte?variant=16301855876)
+    * [Marble effect](https://www.amazon.com/ZIRO-Printer-Filament-1-75mm-Marble/dp/B01IIAC2MW/ref=sr_1_32)
 * UV color change:
     * Visible indicator for presence of UV radiation
     * Use to indicate sensor is not designed for indoor-use?
@@ -118,6 +119,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * [Whitish -> Green](https://www.matterhackers.com/store/3d-printer-filament/ninjaflex-glow-in-the-dark-tpe-3d-printing-filament-1.75mm) - flexible TPE
     * [Purple, Red, Blue, Green, Yellow](http://www.ebay.co.uk/itm/Glow-in-the-Dark-3D-Printer-Filament-ABS-3-0mm-1Kg-for-RepRap-MarkerBot-Leapfrog-/311495625090?var=&hash=item4886960982) - ABS or PLA, same colour in day as night, many vendors selling same product; always seems to be out of stock
     * [Blue, Green 1, Green 2, Orange, Red, Yellow](http://www.ebay.co.uk/itm/3D-Printer-Pen-GLOW-IN-THE-DARK-Filament-PLA-1-75mm-1KG-Various-Colour-UK-/222288660468?var=521125609914&hash=item33c16fc7f4:g:vigAAOSwUEVYCbGv) - PLA, UK seller
+    * [Light Blue -> Green](https://www.amazon.com/MeltInk3d-Glow-Aqua-Blue-Filament/dp/B01DOBVMBW/ref=pd_sbs_328_4)
 * Reflective:
     * High visibility at night if you shine a torch on it
     * [REFLECT-o-LAY](https://www.matterhackers.com/store/3d-printer-filament/reflect-o-lay-reflective-filament-1.75mm) - _very_ reflective
