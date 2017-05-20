@@ -69,6 +69,7 @@ Bands that can be placed around the joins between sensor modules for both practi
         * [Pink, Green](http://colorfabb.com/pla-pha) - PLA/PHA - lots of other normal colours here too
     * Could use [wood](http://www.spannerhands.co.uk/wood-56-c.asp) filaments for natural look
     * [Matte HTPLA](https://www.proto-pasta.com/collections/high-performance-htpla) is a very nice colour and texture ([cheap Uk supplier](https://www.hawk3dproto.co.uk/propasta-matte-fiber-htpla-3d-printer-filament.html))
+    * [MatteForge](https://www.hawk3dproto.co.uk/propasta-matte-fiber-htpla-3d-printer-filament.html) - kickstarter
 * UV color change:
     * Visible indicator for presence of UV radiation
     * Use to indicate sensor is not designed for indoor-use?
