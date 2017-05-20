@@ -128,3 +128,4 @@ Bands that can be placed around the joins between sensor modules for both practi
 
 * [Hardened Nozzles](http://www.3dxtech.com/a2-hardened-nozzles/)
 * [Various environmentally friendly filaments](http://www.3dfuel.com/materials/)
+* [Filament reviews & comparisons](http://thrinter.com/category/filament/)
