@@ -23,6 +23,7 @@ Candidates:
 
 * Anything [TPC](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/#tpc) based - withstands up to 150&deg;C
 * Anything [PC](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/#pc) based - withstands up to 116&deg;C
+* [HT PLA](https://www.amazon.com/Proto-pasta-HTP21705-CF-Temperature-Carbon-Fiber/dp/B01BDL4DSY/ref=sr_1_2) - after annealing, can withstand up to 140&deg;C
 
 # Top lens
 
