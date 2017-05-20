@@ -65,6 +65,7 @@ Bands that can be placed around the joins between sensor modules for both practi
         * [Green, Blue, Orange, Yellow, Red Ruby](http://gizmodorks.com/pla-3d-printer-filament/)
         * [Pink, Green](http://colorfabb.com/pla-pha) - PLA/PHA - lots of other normal colours here too
     * Could use [wood](http://www.spannerhands.co.uk/wood-56-c.asp) filaments for natural look
+    * [Matte HTPLA](https://www.proto-pasta.com/collections/high-performance-htpla) is a very nice colour and texture
 * UV color change:
     * Visible indicator for presence of UV radiation
     * Use to indicate sensor is not designed for indoor-use?
@@ -106,6 +107,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * High visibility at night if you shine a torch on it
     * [REFLECT-o-LAY](https://www.matterhackers.com/store/3d-printer-filament/reflect-o-lay-reflective-filament-1.75mm) - _very_ reflective
     * [reFilactive](https://www.indiegogo.com/projects/new-refilactive-reflective-filament-by-botfeeder--2#/) - not avail yet
+    * [Glitter flake](https://www.proto-pasta.com/collections/new-releases-favorites/products/glitter-flake-htpla-stardust)
     * [Galaxy blue](http://www.faberdashery.co.uk/products-page/print-materials/galaxy-blue/) - probably not that reflective, might be good to get kids interested in tech tho?
 
 # Dissolving filaments
