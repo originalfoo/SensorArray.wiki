@@ -108,6 +108,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * [Chameleon](http://store.3dprintingsystems.com/index.php?route=product/search&search=chameleon) - including one that glows in dark as well
     * [Grey -> Clear](https://www.amazon.co.uk/dp/B01IBMVUYS/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=9NU2OY6GLEZB&coliid=I23RNBLC2A6LR1)
     * [Dark Pink -> White](https://www.donnapolymer.com/uncommon-3d-printer-filament)
+    * [Deep Pink -> Neutral](https://www.amazon.com/MG-Chemicals-Filament-Thermochromic-Changing/dp/B01M1O72SC/ref=sr_1_704)
 * Glow in the dark:
     * Make sensor visible at night
     * Useful for forest trails - sensors indicate path
