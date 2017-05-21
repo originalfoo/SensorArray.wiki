@@ -79,7 +79,7 @@ Bands that can be placed around the joins between sensor modules for both practi
     * Could use [wood](http://www.spannerhands.co.uk/wood-56-c.asp) filaments for natural look
     * Matte:
         * [Matte HTPLA](https://www.proto-pasta.com/collections/high-performance-htpla) is a very nice colour and texture ([cheap Uk supplier](https://www.hawk3dproto.co.uk/propasta-matte-fiber-htpla-3d-printer-filament.html))
-        * [MatteForge](https://www.hawk3dproto.co.uk/propasta-matte-fiber-htpla-3d-printer-filament.html) - kickstarter
+        * [MatteForge](https://www.kickstarter.com/projects/steelmans/matteforge-3d-print-filament) - kickstarter
         * [ProMatte](https://store.typeamachines.com/products/promatte?variant=16301855876)
     * [Marble effect](https://www.amazon.com/ZIRO-Printer-Filament-1-75mm-Marble/dp/B01IIAC2MW/ref=sr_1_32)
     * Multicolour: [rainbow](https://www.amazon.com/WYZworks-Printer-Filament-Thermoplastic-Polylactic/dp/B00KGKW81S/ref=sr_1_154), [pastel](https://www.amazon.com/Multi-Color-Gradient-Printing-Filament/dp/B01E9G2HYW/ref=pd_sbs_328_1), [smooth gradient](https://www.amazon.com/STAR-Alchement-Gradient-Filament-filament/dp/B01CNFUH6Q/ref=sr_1_759)
