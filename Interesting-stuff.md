@@ -124,3 +124,4 @@ Just random interesting stuff found along the way...
 * [Pulse Oximeter](http://hackaday.com/2017/03/11/pulse-oximeter-is-a-lot-of-work/)
 * [Parallel port / USB converter](http://hackaday.com/2017/05/05/converting-parallel-port-cncs-to-usb/)
 * [Omron Mains Switches](http://www.omron.com/ecb/products/pdf/en-a8gs.pdf) - manual on/off, but also can be turned off via 5V pulse
+* [Probe pins](http://components.omron.eu/Products/Connectors/Probe--Pins--)
