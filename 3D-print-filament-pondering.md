@@ -136,6 +136,7 @@ Bands that can be placed around the joins between sensor modules for both practi
 * ABS: use Acetone
 * PVA: use Water
 * PLA: use Ethyl Acetate (partially dissolves), or Weld-On #5 (fully dissolves)
+* PEEK: use conc. Sulphuric Acid
 
 # Other
 
