@@ -133,7 +133,7 @@ Bands that can be placed around the joins between sensor modules for both practi
 # Dissolving filaments
 
 * HIPS: use D-limonene
-* ABS: use Acetone
+* ABS: use Acetone, Esters or Ketones
 * PVA: use Water
 * PLA: use Ethyl Acetate (partially dissolves), or Weld-On #5 (fully dissolves)
 * PEEK: use conc. Sulphuric Acid
