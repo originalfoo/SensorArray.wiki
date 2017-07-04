@@ -15,6 +15,10 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 
 ### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
 
+### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
+
+* Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
+
 # Derived Metrics
 
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
