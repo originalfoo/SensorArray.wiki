@@ -73,6 +73,8 @@ Just random interesting stuff found along the way...
     * [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
     * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
     * [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
+* Water quality
+    * [List of sensors](https://docs.google.com/spreadsheets/d/1UwjRqU8kHTwEcnDdO2Zxkr8zkFkaGfyePJ-cdnxJzw0/edit#gid=0) - [via](https://groups.google.com/forum/#!topic/plots-waterquality/fE0wrFDDPbs)
 
 * [Biodegradable polymorph mouldable thermoplastic](https://www.coolcomponents.co.uk/en/polymorph-mouldable-plastic-250g.html?gclid=CLGi5avL49MCFQW3GwodD6EDcA)
 * [MEMS waterproof pressure sensor](http://www.alps.com/prod/info/E/HTML/Sensor/Piezo/HSPPA_WP/HSPPA_WP_list.html)
