@@ -5,6 +5,16 @@
 * Measures water vapour in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
+### [Anemometer](https://en.wikipedia.org/wiki/Anemometer)
+
+* Measures wind speed and direction
+* Probably use 3 or 4 barometers to detect air pressure on different sides of sensor array
+* Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
+
+### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
+
+* Measures solar radiation
+
 # Uncategorised
 
 Not yet sure if these metrics will come direct from sensors or just be derived from other metrics.
