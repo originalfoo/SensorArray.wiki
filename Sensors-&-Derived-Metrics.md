@@ -1,19 +1,49 @@
 # Sensors
 
-### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
-
-* Measures water vapour in atmosphere
-* Sensor requires access to atmosphere (ie. no hydrophobic membrane)
-
 ### [Anemometer](https://en.wikipedia.org/wiki/Anemometer)
 
 * Measures wind speed and direction
 * Probably use 3 or 4 barometers to detect air pressure on different sides of sensor array
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
 
+### [Bolometer](https://en.wikipedia.org/wiki/Bolometer)
+
+* Measures incident EM radiation
+* Variants can be used to measure microwave radiation
+* See also: Radiometer
+
+### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
+
+* Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
+* See also: Pluviometer
+
+### Dosimeter
+
+* Measures alpha, beta, gamma radiation
+
+### Heliophotometer
+
+* Spectrometer that points at sun
+* Determines amount of optically active aerosol particles and gaseous constituents in atmosphere
+* Planned construction of pyranometer might negate need for this
+
+### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
+
+* Measures water vapour in atmosphere
+* Sensor requires access to atmosphere (ie. no hydrophobic membrane)
+
+### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
+
+* Also known as: Ombrometer, Udometer, Rain guage
+* Measures precipitation intensity by weight
+* Plan to use something akin to pythagoras cup
+
 ### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
 
 * Measures solar radiation
+* Likely components would result in wider range of wavelengths examined (Solar Spectral Flux Radiometer)
+* Could also be used to measure [bright sunshine hours](http://www.weatherstations.co.uk/imsun_sensor.htm) (using spectrometer to determine when sun is bright rather than detecting shadows; take reading every 36 seconds) - sunshine hours is good reference against historical record
+* Also determine global solar intensity
 
 ### [Pyrgeometer](https://en.wikipedia.org/wiki/Pyrgeometer)
 
@@ -38,10 +68,6 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Dew point](https://en.wikipedia.org/wiki/Dew_point)
 
 * Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
-
-### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
-
-* Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
 
 ### [Wet-bulb temperature](https://en.wikipedia.org/wiki/Wet-bulb_temperature)
 
