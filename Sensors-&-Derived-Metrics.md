@@ -15,11 +15,30 @@
 
 * Measures solar radiation
 
+### [Pyrgeometer](https://en.wikipedia.org/wiki/Pyrgeometer)
+
+### [Pyrheliometer](https://en.wikipedia.org/wiki/Pyrheliometer)
+
+### [Radiometer](https://en.wikipedia.org/wiki/Radiometer)
+
 # Uncategorised
 
 Not yet sure if these metrics will come direct from sensors or just be derived from other metrics.
 
+### [Atmometer](https://en.wikipedia.org/wiki/Atmometer)
+
+* Measures rate of evaporation to atmosphere
+* Useful to determine how much watering is needed for crops
+
+### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
+
+* Measures height of cloud base
+
 ### [Dew point](https://en.wikipedia.org/wiki/Dew_point)
+
+### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
+
+* Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
 
 ### [Wet-bulb temperature](https://en.wikipedia.org/wiki/Wet-bulb_temperature)
 
@@ -29,7 +48,15 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 
 * Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
 
+### [Nephelometer](https://en.wikipedia.org/wiki/Nephelometer)
+
+* Determine amount of particulate suspended in the air
+
 # Derived Metrics
+
+### [Barograph](https://en.wikipedia.org/wiki/Barograph)
+
+* A graph showing barometer readings over time
 
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
 
