@@ -1,6 +1,11 @@
 Just random interesting stuff found along the way...
 
 * [Huge list of sensors with links](https://www.thethingsnetwork.org/forum/t/big-diy-sensor-topic/2600)
+* Hydrophobic sprays and filters
+    * [Rain-X](http://www.rainx.co.uk/)
+    * [Ultra-Ever-Dry](http://www.spillcontainment.com/products/ever-dry) - note: [see xylene/acetone warning here](https://arstechnica.com/gadgets/2013/03/the-internet-demanded-partially-scientific-testing-of-ultraeverdry-in-hd/)
+    * [Nasiol](https://www.nasiol.com/)
+    * [NeverWet](http://www.neverwet.com/)
 * PCB & Fabrication
     * [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
     * PCB printing & assembly:
