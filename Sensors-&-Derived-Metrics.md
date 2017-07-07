@@ -33,8 +33,11 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
 
 * Measures height of cloud base
+* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
 
 ### [Dew point](https://en.wikipedia.org/wiki/Dew_point)
+
+* Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
 
 ### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
 
@@ -61,6 +64,10 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
 
 * Useful for detecting risk of forest fires
+
+### Heliophotometer
+
+* Determines duration of sunlight
 
 ### [Wind Chill Index](https://en.wikipedia.org/wiki/Wind_chill)
 
