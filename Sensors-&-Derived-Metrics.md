@@ -8,6 +8,7 @@
 * Probably use 3 or 4 barometers to detect air pressure on different sides of sensor array
     * Would be better to use ultrasonic or microwave for better harsh weather survival
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
+* If possible, also detect vertical wind speed for [Eddy covariance flux](https://en.wikipedia.org/wiki/Eddy_covariance) which can be used for Atmometer calculations
 
 ### [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
 
