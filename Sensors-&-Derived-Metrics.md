@@ -115,7 +115,7 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Scintillometer](https://en.wikipedia.org/wiki/Scintillometer)
 
 * Measures changes in refractive index of the atmosphere (Cn2)
-* With additional sensors can calculate sensible heat flux
+* With additional sensors can calculate sensible heat flux and latent heat flux (evapotranspiration)
 
 # Derived Metrics
 
