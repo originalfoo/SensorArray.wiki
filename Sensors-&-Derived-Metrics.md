@@ -30,7 +30,7 @@
 * Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
 * See also: Pluviometer
 
-### Dosimeter
+### [Dosimeter](https://en.wikipedia.org/wiki/Dosimeter)
 
 * Measures alpha, beta, gamma radiation
 
