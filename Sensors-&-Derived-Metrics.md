@@ -115,6 +115,7 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Atmometer](https://en.wikipedia.org/wiki/Atmometer)
 
 * Measures rate of evaporation to atmosphere
+* Can be [estimated mathematically](https://en.wikipedia.org/wiki/Evapotranspiration#Estimating_evapotranspiration)
 * Useful to determine how much watering is needed for crops
 
 ### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
