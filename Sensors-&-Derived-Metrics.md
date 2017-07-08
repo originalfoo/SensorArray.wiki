@@ -2,6 +2,10 @@
 
 ### Accelerometer (3-axis)
 
+### Altimeter
+
+* Deduce from barometer or GPS?
+
 ### [Anemometer](https://en.wikipedia.org/wiki/Anemometer)
 
 * Measures wind speed and direction
