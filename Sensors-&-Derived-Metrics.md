@@ -10,6 +10,7 @@
 
 * Determines location of the sun and points instruments at it
 * Will require moving parts unless better solution can be found :/
+* Will likely need [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
 * Required for: Heliophotometer, Heliospectrometer / Spectrophotometer, Pyrheliometer and Pyranometer
 
 ### Barometer
