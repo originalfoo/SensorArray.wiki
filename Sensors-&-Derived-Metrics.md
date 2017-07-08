@@ -1,12 +1,16 @@
 # Sensors
 
-### [Albedometer]()
-
 ### [Anemometer](https://en.wikipedia.org/wiki/Anemometer)
 
 * Measures wind speed and direction
 * Probably use 3 or 4 barometers to detect air pressure on different sides of sensor array
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
+
+### [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
+
+* Determines location of the sun and points instruments at it
+* Will require moving parts unless better solution can be found :/
+* Required for: Heliophotometer, Heliospectrometer / Spectrophotometer, Pyrheliometer and Pyranometer
 
 ### Barometer
 
@@ -32,14 +36,16 @@
 
 * Determines duration and intensity of sunlight
 * [bright sunshine hours](http://www.weatherstations.co.uk/imsun_sensor.htm) - test every 36 seconds for specific criteria (using spectrometer to determine when sun is bright rather than detecting shadows; take reading every 36 seconds) - useful reference against historical record
+    * Sunshine duration is defined by WMO as the time during which the direct solar radiation exceeds the level of 120 W/m².
 * Global solar intensity
 * Could be derived from Pyranometer and/or Heliospectrometer
 
-### Heliospectrometer
+### Heliospectrometer / Spectrophotometer
 
 * Spectrometer that points at sun
 * Determines amount of optically active aerosol particles and gaseous constituents in atmosphere
-* Planned construction of pyranometer might negate need for this
+* Ideally also monitor PAR - Photosynthetic Active Radiation
+* Will likely incorporate Pyranometer
 
 ### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
 
@@ -60,9 +66,20 @@
 
 ### [Pyrgeometer](https://en.wikipedia.org/wiki/Pyrgeometer)
 
+* Like a Pyranometer, but ground facing
+* Must ensure sunlight at sunrise and sunset doesn't interfere with it
+* See also: Abledometer
+
 ### [Pyrheliometer](https://en.wikipedia.org/wiki/Pyrheliometer)
 
+* Measures direct beam solar irradiance
+* Points directly at sun
+* Likely part of the Heliospectrometer
+
 ### [Radiometer](https://en.wikipedia.org/wiki/Radiometer)
+
+* Probably several in addition to those mentioned above:
+    * UV radiometer
 
 # Uncategorised
 
@@ -95,6 +112,11 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 * Determine amount of particulate suspended in the air
 
 # Derived Metrics
+
+### [Albedometer](https://www.esr.org/outreach/glossary/albedo.html)
+
+* Determines albedo by comparing values between the Pyranometer and Pyrgeometer
+* Must ensure that solar radiation does not affect the Pyrgeometer during sunset and sunrise
 
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
 
