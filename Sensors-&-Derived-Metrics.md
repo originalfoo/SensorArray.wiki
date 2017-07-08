@@ -16,9 +16,10 @@
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
 * If possible, also detect vertical wind speed - to determine [Eddy covariance flux](https://en.wikipedia.org/wiki/Eddy_covariance), which can be used for Atmometer calculations
 
-### [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
+### Heliotropic Platter
 
-* Determines location of the sun and points instruments at it
+* [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
+* Determines location of the sun and points instruments at it, like sunflowers face the sun
 * Will require moving parts unless better solution can be found :/
 * Will likely need [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
 * Required for: Heliophotometer, Heliospectrometer / Spectrophotometer, Pyrheliometer and Pyranometer
