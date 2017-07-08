@@ -14,7 +14,7 @@
 * Will likely need [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
 * Required for: Heliophotometer, Heliospectrometer / Spectrophotometer, Pyrheliometer and Pyranometer
 
-### Barometer
+### [Barometer](https://en.wikipedia.org/wiki/Barometer)
 
 * Measures atmospheric pressure
 * Also investigate QNH = atmospheric pressure adjusted to sea level
