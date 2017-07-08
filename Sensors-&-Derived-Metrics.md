@@ -112,6 +112,11 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 
 * Determine amount of particulate suspended in the air
 
+### [Scintillometer](https://en.wikipedia.org/wiki/Scintillometer)
+
+* Measures changes in refractive index of the atmosphere (Cn2)
+* With additional sensors can calculate sensible heat flux
+
 # Derived Metrics
 
 ### [Albedometer](https://www.esr.org/outreach/glossary/albedo.html)
