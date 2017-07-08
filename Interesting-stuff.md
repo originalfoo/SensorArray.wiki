@@ -132,3 +132,4 @@ Just random interesting stuff found along the way...
 * [Parallel port / USB converter](http://hackaday.com/2017/05/05/converting-parallel-port-cncs-to-usb/)
 * [Omron Mains Switches](http://www.omron.com/ecb/products/pdf/en-a8gs.pdf) - manual on/off, but also can be turned off via 5V pulse
 * [Probe pins](http://components.omron.eu/Products/Connectors/Probe--Pins--)
+* Using an Arduino as a gateway to program an ATTiny - [vid](https://www.youtube.com/watch?v=30rPt802n1k), [blog](http://makezine.com/2011/10/10/how-to-shrinkify-your-arduino-projects/)
