@@ -4,6 +4,7 @@
 
 * Measures wind speed and direction
 * Probably use 3 or 4 barometers to detect air pressure on different sides of sensor array
+    * Would be better to use ultrasonic or microwave for better harsh weather survival
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
 
 ### [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
