@@ -4,6 +4,10 @@
 
 * Likely a BNO055
 
+### Aircraft Tracker
+
+* ADS-B/MLAT signal reader, likely via SDR
+
 ### Altimeter
 
 * Deduce from barometer or GPS?
