@@ -122,6 +122,8 @@
 * Could use a [Geophone](https://www.sparkfun.com/products/11744)
 * Probably want this as separate add-on module (BLE or LoRa?)
 
+### [Sky Glow Photometer](http://makezine.com/projects/surveying-light-pollution/)
+
 ### Spectrophotometer
 
 * Determines composition of target substance - there will be two of them:
@@ -129,6 +131,8 @@
         * Just re-use the heliospectrophotometer with an IR light source next to it?
     * Gas (air) - a sensor inside array that inspects air flowing through the sensor
 * Need to work out how to calibrate
+
+### [Twilight Photometer](http://makezine.com/projects/twilight-photometer/)
 
 # Uncategorised
 
