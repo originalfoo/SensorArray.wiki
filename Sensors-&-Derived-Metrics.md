@@ -16,14 +16,6 @@
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
 * If possible, also detect vertical wind speed - to determine [Eddy covariance flux](https://en.wikipedia.org/wiki/Eddy_covariance), which can be used for Atmometer calculations
 
-### Heliotropic Platter
-
-* [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
-* Determines location of the sun and points instruments at it, like sunflowers face the sun
-* Will require moving parts unless better solution can be found :/
-* Will likely need [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
-* Required for: Heliophotometer, Heliospectrometer / Spectrophotometer, Pyrheliometer and Pyranometer
-
 ### [Barometer](https://en.wikipedia.org/wiki/Barometer)
 
 * Measures atmospheric pressure
@@ -65,12 +57,20 @@
 * Global solar intensity
 * Could be derived from Pyranometer and/or Heliospectrometer
 
-### Heliospectrophotometer / Spectrophotometer
+### Heliospectrophotometer
 
 * Spectrometer that points at sun
 * Determines amount of optically active aerosol particles and gaseous constituents in atmosphere
 * Ideally also monitor PAR - Photosynthetic Active Radiation
 * Will likely incorporate Pyranometer
+
+### Heliotrope 
+
+* [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
+* Determines location of the sun and points instruments at it, like sunflowers face the sun
+* Will require moving parts unless better solution can be found :/
+* Will likely need [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
+* Required for: Heliophotometer, Heliospectrometer, Pyrheliometer and Pyranometer
 
 ### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
 
