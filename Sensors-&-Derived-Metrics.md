@@ -42,7 +42,7 @@
 ### Heliophotometer
 
 * Determines duration and intensity of sunlight
-* [bright sunshine hours](http://www.weatherstations.co.uk/imsun_sensor.htm) - test every 36 seconds for specific criteria (using spectrometer to determine when sun is bright rather than detecting shadows; take reading every 36 seconds) - useful reference against historical record
+* [bright sunshine hours](http://www.weatherstations.co.uk/imsun_sensor.htm) - test every 36 seconds for specific criteria:
     * Sunshine duration is defined by WMO as the time during which the direct solar radiation exceeds the level of 120 W/m².
 * Global solar intensity
 * Could be derived from Pyranometer and/or Heliospectrometer
