@@ -1,5 +1,7 @@
 # Sensors
 
+### Accelerometer (3-axis)
+
 ### [Anemometer](https://en.wikipedia.org/wiki/Anemometer)
 
 * Measures wind speed and direction
@@ -39,6 +41,10 @@
 * Measures [acoustic noise exposure](https://en.wikipedia.org/wiki/Health_effects_from_noise) over time
 * A specialised [sound level meter](https://en.wikipedia.org/wiki/Sound_level_meter)
 
+### Geomagnetometer (3-axis)
+
+### Gyroscope (3-axis)
+
 ### Heliophotometer
 
 * Determines duration and intensity of sunlight
@@ -47,7 +53,7 @@
 * Global solar intensity
 * Could be derived from Pyranometer and/or Heliospectrometer
 
-### Heliospectrometer / Spectrophotometer
+### Heliospectrophotometer / Spectrophotometer
 
 * Spectrometer that points at sun
 * Determines amount of optically active aerosol particles and gaseous constituents in atmosphere
@@ -56,7 +62,7 @@
 
 ### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
 
-* Measures water vapour in atmosphere
+* Measures water vapour (humidity) in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
 ### Optical Fire Detector (Pyraphotometer?)
@@ -92,13 +98,14 @@
 ### [Radiometer](https://en.wikipedia.org/wiki/Radiometer)
 
 * Probably several in addition to those mentioned above:
-    * UV radiometer
+    * UV radiometer - both sky facing and ground facing (eg. in winter UV reflected off snow)
 
 ### Spectrophotometer
 
 * Determines composition of target substance - there will be two of them:
-   * Liquids/Solids - a sensor at top of array that can be pointed (when handheld) at target substance
-   * Gas (air) - a sensor inside array that inspects air flowing through the sensor
+    * Liquids/Solids - a sensor at top of array that can be pointed (when handheld) at target substance
+        * Just re-use the heliospectrophotometer with an IR light source next to it?
+    * Gas (air) - a sensor inside array that inspects air flowing through the sensor
 * Need to work out how to calibrate
 
 # Uncategorised
