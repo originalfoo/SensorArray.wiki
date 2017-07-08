@@ -30,9 +30,14 @@
 * Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
 * See also: Pluviometer
 
-### [Dosimeter](https://en.wikipedia.org/wiki/Dosimeter)
+### [Dosimeter (Radiation)](https://en.wikipedia.org/wiki/Dosimeter)
 
 * Measures alpha, beta, gamma radiation
+
+### [Dosimeter (Acoustic)](https://en.wikipedia.org/wiki/Noise_dosimeter)
+
+* Measures [acoustic noise exposure](https://en.wikipedia.org/wiki/Health_effects_from_noise) over time
+* A specialised [sound level meter](https://en.wikipedia.org/wiki/Sound_level_meter)
 
 ### Heliophotometer
 
