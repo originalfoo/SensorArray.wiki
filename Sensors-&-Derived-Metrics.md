@@ -2,6 +2,8 @@
 
 ### Accelerometer (3-axis)
 
+* Likely a BNO055
+
 ### Altimeter
 
 * Deduce from barometer or GPS?
@@ -48,7 +50,11 @@
 
 ### Geomagnetometer (3-axis)
 
+* Likely a BNO055
+
 ### Gyroscope (3-axis)
+
+* Likely a BNO055
 
 ### Heliophotometer
 
@@ -104,6 +110,12 @@
 
 * Probably several in addition to those mentioned above:
     * UV radiometer - both sky facing and ground facing (eg. in winter UV reflected off snow)
+
+### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
+
+* Measures earth movements (eg. earthquakes)
+* Could use a [Geophone](https://www.sparkfun.com/products/11744)
+* Probably want this as separate add-on module (BLE or LoRa?)
 
 ### Spectrophotometer
 
