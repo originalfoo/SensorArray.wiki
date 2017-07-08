@@ -1,10 +1,17 @@
 # Sensors
 
+### [Albedometer]()
+
 ### [Anemometer](https://en.wikipedia.org/wiki/Anemometer)
 
 * Measures wind speed and direction
 * Probably use 3 or 4 barometers to detect air pressure on different sides of sensor array
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
+
+### Barometer
+
+* Measures atmospheric pressure
+* Also investigate QNH = atmospheric pressure adjusted to sea level
 
 ### [Bolometer](https://en.wikipedia.org/wiki/Bolometer)
 
@@ -22,6 +29,13 @@
 * Measures alpha, beta, gamma radiation
 
 ### Heliophotometer
+
+* Determines duration and intensity of sunlight
+* [bright sunshine hours](http://www.weatherstations.co.uk/imsun_sensor.htm) - test every 36 seconds for specific criteria (using spectrometer to determine when sun is bright rather than detecting shadows; take reading every 36 seconds) - useful reference against historical record
+* Global solar intensity
+* Could be derived from Pyranometer and/or Heliospectrometer
+
+### Heliospectrometer
 
 * Spectrometer that points at sun
 * Determines amount of optically active aerosol particles and gaseous constituents in atmosphere
@@ -42,8 +56,7 @@
 
 * Measures solar radiation
 * Likely components would result in wider range of wavelengths examined (Solar Spectral Flux Radiometer)
-* Could also be used to measure [bright sunshine hours](http://www.weatherstations.co.uk/imsun_sensor.htm) (using spectrometer to determine when sun is bright rather than detecting shadows; take reading every 36 seconds) - sunshine hours is good reference against historical record
-* Also determine global solar intensity
+* See also: Heliophotometer, Heliospectrometer
 
 ### [Pyrgeometer](https://en.wikipedia.org/wiki/Pyrgeometer)
 
@@ -83,17 +96,9 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 
 # Derived Metrics
 
-### [Barograph](https://en.wikipedia.org/wiki/Barograph)
-
-* A graph showing barometer readings over time
-
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
 
 * Useful for detecting risk of forest fires
-
-### Heliophotometer
-
-* Determines duration of sunlight
 
 ### [Wind Chill Index](https://en.wikipedia.org/wiki/Wind_chill)
 
