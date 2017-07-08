@@ -59,6 +59,12 @@
 * Measures water vapour in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
+### Optical Fire Detector (Pyraphotometer?)
+
+* A photometer specifically tuned to light frequencies and heuristics of fire
+* Can optically detect fire up to (unknown) range, quicker than particulate sensors
+* Some false-positive issues
+
 ### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
 
 * Also known as: Ombrometer, Udometer, Rain guage
@@ -87,6 +93,13 @@
 
 * Probably several in addition to those mentioned above:
     * UV radiometer
+
+### Spectrophotometer
+
+* Determines composition of target substance - there will be two of them:
+   * Liquids/Solids - a sensor at top of array that can be pointed (when handheld) at target substance
+   * Gas (air) - a sensor inside array that inspects air flowing through the sensor
+* Need to work out how to calibrate
 
 # Uncategorised
 
@@ -128,6 +141,7 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Albedometer](https://www.esr.org/outreach/glossary/albedo.html)
 
 * Determines albedo by comparing values between the Pyranometer and Pyrgeometer
+    * Could potentially make life easier by just having two dedicated thermopile sensors?
 * Must ensure that solar radiation does not affect the Pyrgeometer during sunset and sunrise
 
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
