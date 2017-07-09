@@ -81,9 +81,9 @@
 * Measures water vapour (humidity) in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
-### Optical Fire Detector (Pyraphotometer?)
+### Flame Detector (Flagrophotometer or Flammaphotometer?)
 
-* A photometer specifically tuned to light frequencies and heuristics of fire
+* A photometer specifically tuned to light frequencies and heuristics of flames
 * Can optically detect fire up to (unknown) range, quicker than particulate sensors
 * Some false-positive issues
 
