@@ -36,14 +36,11 @@
 * Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
 * See also: Pluviometer
 
-### [Dosimeter (Radiation)](https://en.wikipedia.org/wiki/Dosimeter)
+### Flame Detector (Flagrophotometer or Flammaphotometer?)
 
-* Measures alpha, beta, gamma radiation
-
-### [Dosimeter (Acoustic)](https://en.wikipedia.org/wiki/Noise_dosimeter)
-
-* Measures [acoustic noise exposure](https://en.wikipedia.org/wiki/Health_effects_from_noise) over time
-* A specialised [sound level meter](https://en.wikipedia.org/wiki/Sound_level_meter)
+* A photometer specifically tuned to light frequencies and heuristics of flames
+* Can optically detect fire up to (unknown) range, quicker than particulate sensors
+* Some false-positive issues
 
 ### Geomagnetometer (3-axis)
 
@@ -81,12 +78,6 @@
 * Measures water vapour (humidity) in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
-### Flame Detector (Flagrophotometer or Flammaphotometer?)
-
-* A photometer specifically tuned to light frequencies and heuristics of flames
-* Can optically detect fire up to (unknown) range, quicker than particulate sensors
-* Some false-positive issues
-
 ### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
 
 * Also known as: Ombrometer, Udometer, Rain guage
@@ -111,10 +102,30 @@
 * Points directly at sun
 * Likely part of the Heliospectrometer
 
-### [Radiometer](https://en.wikipedia.org/wiki/Radiometer)
+### Radiometers
 
-* Probably several in addition to those mentioned above:
-    * UV radiometer - both sky facing and ground facing (eg. in winter UV reflected off snow)
+In addition to the other radiometers listed elsewhere on this page...
+
+##### [Acoustic](https://en.wikipedia.org/wiki/Noise_dosimeter):
+
+* Measures acoustic [noise pollution](https://en.wikipedia.org/wiki/Health_effects_from_noise)
+* A specialised [sound level meter](https://en.wikipedia.org/wiki/Sound_level_meter)
+
+##### [Ionising Radiation](https://en.wikipedia.org/wiki/Dosimeter):
+
+* Measures alpha, beta, gamma radiation
+
+##### Lightning:
+
+* Detects approximate direction and range of CG/GC lightning strikes
+* Unreliable for detecting IC/CC lightning
+* Must not be EM shielded
+* Could also incorporate optical detection of lightning flash?
+
+##### UV:
+
+* Measures UVA and UVB
+* Likely need sky and ground facing sensors
 
 ### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
 
