@@ -91,7 +91,7 @@
 
 * Also known as: Ombrometer, Udometer, Rain guage
 * Measures precipitation intensity by weight
-* Plan to use something akin to pythagoras cup
+* Plan to use something akin to [Pythagoras cup] (which is is actually a [Tantalus cup](http://makezine.com/projects/build-tantalus-cup-hidden-siphon-prank-friends/)).
 
 ### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
 
