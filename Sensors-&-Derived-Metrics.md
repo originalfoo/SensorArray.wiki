@@ -114,6 +114,7 @@ In addition to the other radiometers listed elsewhere on this page...
 ##### [Ionising Radiation](https://en.wikipedia.org/wiki/Dosimeter):
 
 * Measures alpha, beta, gamma radiation
+* Note: Upper UV is also ionising
 
 ##### Lightning:
 
