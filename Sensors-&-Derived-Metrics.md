@@ -233,5 +233,6 @@ Not sure if initial version will have these as they are difficult to implement a
 ### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
 
 * Measures earth movements (eg. earthquakes)
-* Could use a [Geophone](https://www.sparkfun.com/products/11744)
-* Probably want this as separate add-on module (BLE or LoRa?)
+* Ideally requires a [Geophone](https://www.sparkfun.com/products/11744)
+* Probably want this as separate add-on module?
+    * Use accelerometer as rudimentary seismometer if not present?
