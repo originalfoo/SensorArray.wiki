@@ -221,12 +221,14 @@ Not sure if initial version will have these as they are difficult to implement a
 ### [Nephelometer](https://en.wikipedia.org/wiki/Nephelometer)
 
 * Determine amount of particulate suspended in the air
+* Would need special (often large in size and power consumption) sensor for PM10 and PM2.5
+* Could potentially use TOF camera for larger particles?
 
 ### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
 
 * Also known as: Ombrometer, Udometer, Rain guage
 * Measures precipitation intensity by weight
-* Plan to use something akin to [Pythagoras cup] (which is is actually a [Tantalus cup](http://makezine.com/projects/build-tantalus-cup-hidden-siphon-prank-friends/)).
+* Could use something akin to Pythagoras cup (which is is actually a [Tantalus cup](http://makezine.com/projects/build-tantalus-cup-hidden-siphon-prank-friends/)), or determine based on readings from disdrometer?
 
 ### [Scintillometer](https://en.wikipedia.org/wiki/Scintillometer)
 
