@@ -182,8 +182,13 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 
 * Determines dew point
 * Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
+    * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
+    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
 
 ### [Wet-bulb temperature](https://en.wikipedia.org/wiki/Wet-bulb_temperature)
+
+* Can be [calculated](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
+    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
 
 ### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
 
