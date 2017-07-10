@@ -171,6 +171,8 @@ In addition to the other radiometers listed elsewhere on this page...
 
 ### [Twilight Photometer](http://makezine.com/projects/twilight-photometer/)
 
+* Measures particulate at different layers of atmosphere just above earth shadow
+
 # Uncategorised
 
 Not yet sure if these metrics will come direct from sensors or just be derived from other metrics.
