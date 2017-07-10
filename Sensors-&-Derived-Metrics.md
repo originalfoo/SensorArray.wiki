@@ -40,7 +40,7 @@
 
 * Measures ionising radiation; see "Radiometer - Ionising Radiation" later on this page
 
-### Flame Detector (Flagrophotometer or Flammaphotometer?)
+### Flagrometer
 
 * A photometer specifically tuned to light frequencies and heuristics of flames
 * Can optically detect fire up to (unknown) range, quicker than particulate sensors
