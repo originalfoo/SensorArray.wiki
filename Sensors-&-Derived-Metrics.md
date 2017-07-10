@@ -66,7 +66,7 @@
 * Global solar intensity
 * Could be derived from Pyranometer and/or Heliospectrometer
 
-### Heliospectrophotometer
+### Heliospectrometer
 
 * Spectrometer that points at sun
 * Determines amount of optically active aerosol particles and gaseous constituents in atmosphere
