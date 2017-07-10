@@ -36,6 +36,10 @@
 * Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
 * See also: Pluviometer
 
+### [Dosimeter](https://en.wikipedia.org/wiki/Dosimeter)
+
+* Measures ionising radiation; see "Radiometer - Ionising Radiation" later on this page
+
 ### Flame Detector (Flagrophotometer or Flammaphotometer?)
 
 * A photometer specifically tuned to light frequencies and heuristics of flames
