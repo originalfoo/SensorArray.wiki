@@ -50,6 +50,10 @@
 
 * Likely a BNO055
 
+### GPS
+
+* Likely a MTK3339 v3 or above
+
 ### Gyroscope (3-axis)
 
 * Likely a BNO055
