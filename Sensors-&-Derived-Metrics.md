@@ -230,6 +230,7 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 
 * Can be [calculated](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
     * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
+* [Info about WBT](http://www.weather.gov/tsa/wbgt)
 
 ### [Wind Chill Index](https://en.wikipedia.org/wiki/Wind_chill)
 
