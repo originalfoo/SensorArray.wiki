@@ -4,6 +4,12 @@
 
 * Likely a BNO055
 
+### [Albedometer](https://www.esr.org/outreach/glossary/albedo.html)
+
+* Determines albedo by comparing values between the Pyranometer and Pyrgeometer
+    * Could potentially make life easier by just having two dedicated thermopile sensors?
+* Must ensure that solar radiation does not affect the Pyrgeometer during sunset and sunrise
+
 ### Altimeter
 
 * Deduce from barometer or GPS?
@@ -16,6 +22,12 @@
 * Will probably need housing behind hydrophobic membranes, or use IP67 MEMS chips
 * If possible, also detect vertical wind speed - to determine [Eddy covariance flux](https://en.wikipedia.org/wiki/Eddy_covariance), which can be used for Atmometer calculations
 
+### [Atmometer](https://en.wikipedia.org/wiki/Atmometer)
+
+* Measures rate of evaporation to atmosphere
+* Can be [estimated mathematically](https://en.wikipedia.org/wiki/Evapotranspiration#Estimating_evapotranspiration)
+* Useful to determine how much watering is needed for crops
+
 ### [Barometer](https://en.wikipedia.org/wiki/Barometer)
 
 * Measures atmospheric pressure
@@ -27,20 +39,42 @@
 * Variants can be used to measure microwave radiation
 * See also: Radiometer
 
-### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
+### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
 
-* Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
-* See also: Pluviometer
+* Measures height of cloud base
+* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
+    * [cloud base from dew point & temp](https://www.easycalculation.com/weather/cloud-base.php)
+    * [cloud alt & temp from dew point & temp](https://www.easycalculation.com/weather/cloud.php)
 
 ### [Dosimeter](https://en.wikipedia.org/wiki/Dosimeter)
 
-* Measures ionising radiation; see "Radiometer - Ionising Radiation" later on this page
+* Measures ionising radiation
+    * alpha; sensor must be exposed to external environment
+    * beta; sensor must not be obstructed by metals
+    * gamma; sensor must not be obstructed by dense materials
+    * muons; doesn't matter where sensor is
+* Note: Upper UV wavelengths are also ionising, see UV radiometer below
+
+### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
+
+* `Tdb`, can be measured using a normal thermometer freely exposed to the air but shielded from radiation and moisture.
 
 ### Flagrometer
 
 * A photometer specifically tuned to light frequencies and heuristics of flames
 * Can optically detect fire up to (unknown) range, quicker than particulate sensors
 * Some false-positive issues
+
+### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
+
+* Useful for detecting risk of forest fires
+
+### Fulmenometer
+
+* Detects approximate direction and range of CG/GC lightning strikes
+* Unreliable for detecting IC/CC lightning
+* Must not be EM shielded
+* Maybe also do optical lightning flash check?
 
 ### GPS
 
@@ -49,6 +83,10 @@
 ### Gyroscope (3-axis)
 
 * Likely a BNO055
+
+### [Heat Index](https://en.wikipedia.org/wiki/Heat_index)
+
+* [Calculate](https://www.easycalculation.com/weather/Heat-index.php)
 
 ### Heliophotometer
 
@@ -83,11 +121,10 @@
 
 * Likely a BNO055
 
-### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
+### [Mixing Ratio](https://en.wikipedia.org/wiki/Humidity#Specific_humidity)
 
-* Also known as: Ombrometer, Udometer, Rain guage
-* Measures precipitation intensity by weight
-* Plan to use something akin to [Pythagoras cup] (which is is actually a [Tantalus cup](http://makezine.com/projects/build-tantalus-cup-hidden-siphon-prank-friends/)).
+* ~Specific Humidity
+* Calculate [saturated & actual](https://www.easycalculation.com/weather/mixing-ratio.php)
 
 ### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
 
@@ -107,54 +144,19 @@
 * Points directly at sun
 * Likely part of the Heliospectrometer
 
-### Radiometers
+### [Rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
 
-In addition to the other radiometers listed elsewhere on this page...
+* Determines dew point
+* Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
+    * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
+    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
 
-##### [Acoustic](https://en.wikipedia.org/wiki/Noise_dosimeter):
+### [Sky Glow Photometer](http://makezine.com/projects/surveying-light-pollution/)
+
+### [Sonorometer](https://en.wikipedia.org/wiki/Noise_dosimeter)
 
 * Measures acoustic [noise pollution](https://en.wikipedia.org/wiki/Health_effects_from_noise)
 * A specialised [sound level meter](https://en.wikipedia.org/wiki/Sound_level_meter)
-
-##### [Ionising Radiation](https://en.wikipedia.org/wiki/Dosimeter):
-
-* Measures ionising radiation
-    * alpha; sensor must be exposed to external environment
-    * beta; sensor must not be obstructed by metals
-    * gamma; sensor must not be obstructed by dense materials
-    * muons; doesn't matter where sensor is
-* Note: Upper UV wavelengths are also ionising, see UV radiometer below
-
-##### Lightning:
-
-* Detects approximate direction and range of CG/GC lightning strikes
-* Unreliable for detecting IC/CC lightning
-* Must not be EM shielded
-* Could also incorporate optical detection of lightning flash?
-
-##### UV:
-
-* Measures UVA and UVB
-* Likely need sky and ground facing sensors
-
-### [SDR](https://www.rs-online.com/designspark/10-things-you-can-do-with-software-defined-radio) (Software Defined Radio)
-
-* Probably do this as later upgrade or addon?
-    * will need FPGA
-    * will chew power and generate lots of heat
-    * will need lots of active telemetry
-* General radio spectrum scanning
-* Aircraft tracker: Mode-S / ADS-B / MLAT signal reader
-* Ship tracker: AIS
-* Are there simpler ways to do aircraft and ship tracking?
-
-### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
-
-* Measures earth movements (eg. earthquakes)
-* Could use a [Geophone](https://www.sparkfun.com/products/11744)
-* Probably want this as separate add-on module (BLE or LoRa?)
-
-### [Sky Glow Photometer](http://makezine.com/projects/surveying-light-pollution/)
 
 ### Spectrophotometer
 
@@ -173,67 +175,10 @@ In addition to the other radiometers listed elsewhere on this page...
 
 * Measures particulate at different layers of atmosphere just above earth shadow
 
-# Uncategorised
+### UV Radiometer
 
-Not yet sure if these metrics will come direct from sensors or just be derived from other metrics.
-
-### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
-
-* Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
-
-### [Nephelometer](https://en.wikipedia.org/wiki/Nephelometer)
-
-* Determine amount of particulate suspended in the air
-
-### [Scintillometer](https://en.wikipedia.org/wiki/Scintillometer)
-
-* Measures changes in refractive index of the atmosphere (Cn2)
-* With additional sensors can calculate sensible heat flux and latent heat flux (evapotranspiration)
-
-# Derived Metrics
-
-### [Albedometer](https://www.esr.org/outreach/glossary/albedo.html)
-
-* Determines albedo by comparing values between the Pyranometer and Pyrgeometer
-    * Could potentially make life easier by just having two dedicated thermopile sensors?
-* Must ensure that solar radiation does not affect the Pyrgeometer during sunset and sunrise
-
-### [Atmometer](https://en.wikipedia.org/wiki/Atmometer)
-
-* Measures rate of evaporation to atmosphere
-* Can be [estimated mathematically](https://en.wikipedia.org/wiki/Evapotranspiration#Estimating_evapotranspiration)
-* Useful to determine how much watering is needed for crops
-
-### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
-
-* Measures height of cloud base
-* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
-    * [cloud base from dew point & temp](https://www.easycalculation.com/weather/cloud-base.php)
-    * [cloud alt & temp from dew point & temp](https://www.easycalculation.com/weather/cloud.php)
-
-### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
-
-* `Tdb`, can be measured using a normal thermometer freely exposed to the air but shielded from radiation and moisture.
-
-### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
-
-* Useful for detecting risk of forest fires
-
-### [Heat Index](https://en.wikipedia.org/wiki/Heat_index)
-
-* [Calculate](https://www.easycalculation.com/weather/Heat-index.php)
-
-### [Mixing Ratio](https://en.wikipedia.org/wiki/Humidity#Specific_humidity)
-
-* ~Specific Humidity
-* Calculate [saturated & actual](https://www.easycalculation.com/weather/mixing-ratio.php)
-
-### [Rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
-
-* Determines dew point
-* Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
-    * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
-    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
+* Measures UVA and UVB
+* Likely need sky and ground facing sensors
 
 ### [Wet-bulb temperature](https://en.wikipedia.org/wiki/Wet-bulb_temperature)
 
@@ -244,3 +189,49 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Wind Chill Index](https://en.wikipedia.org/wiki/Wind_chill)
 
 * Useful for predicting frostbite risk
+
+
+# Still pondering
+
+Not sure if initial version will have these as they are difficult to implement and/or power...
+
+### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
+
+* Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
+* See also: Pluviometer
+
+### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
+
+* Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
+
+### [Nephelometer](https://en.wikipedia.org/wiki/Nephelometer)
+
+* Determine amount of particulate suspended in the air
+
+### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
+
+* Also known as: Ombrometer, Udometer, Rain guage
+* Measures precipitation intensity by weight
+* Plan to use something akin to [Pythagoras cup] (which is is actually a [Tantalus cup](http://makezine.com/projects/build-tantalus-cup-hidden-siphon-prank-friends/)).
+
+### [Scintillometer](https://en.wikipedia.org/wiki/Scintillometer)
+
+* Measures changes in refractive index of the atmosphere (Cn2)
+* With additional sensors can calculate sensible heat flux and latent heat flux (evapotranspiration)
+
+### [SDR](https://www.rs-online.com/designspark/10-things-you-can-do-with-software-defined-radio) (Software Defined Radio)
+
+* Probably do this as later upgrade or addon?
+    * will need FPGA
+    * will chew power and generate lots of heat
+    * will need lots of active telemetry
+* General radio spectrum scanning
+* Aircraft tracker: Mode-S / ADS-B / MLAT signal reader
+* Ship tracker: AIS
+* Are there simpler ways to do aircraft and ship tracking?
+
+### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
+
+* Measures earth movements (eg. earthquakes)
+* Could use a [Geophone](https://www.sparkfun.com/products/11744)
+* Probably want this as separate add-on module (BLE or LoRa?)
