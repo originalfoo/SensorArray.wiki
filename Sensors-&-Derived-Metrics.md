@@ -168,8 +168,6 @@ In addition to the other radiometers listed elsewhere on this page...
 
 Not yet sure if these metrics will come direct from sensors or just be derived from other metrics.
 
-### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
-
 ### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
 
 * Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
@@ -203,6 +201,10 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 * Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
     * [cloud base from dew point & temp](https://www.easycalculation.com/weather/cloud-base.php)
     * [cloud alt & temp from dew point & temp](https://www.easycalculation.com/weather/cloud.php)
+
+### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
+
+* `Tdb`, can be measured using a normal thermometer freely exposed to the air but shielded from radiation and moisture.
 
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
 
