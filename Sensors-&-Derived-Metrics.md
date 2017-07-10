@@ -46,10 +46,6 @@
 * Can optically detect fire up to (unknown) range, quicker than particulate sensors
 * Some false-positive issues
 
-### Geomagnetometer (3-axis)
-
-* Likely a BNO055
-
 ### GPS
 
 * Likely a MTK3339 v3 or above
@@ -85,6 +81,10 @@
 
 * Measures water vapour (humidity) in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
+
+### Magnetometer (3-axis)
+
+* Likely a BNO055
 
 ### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
 
