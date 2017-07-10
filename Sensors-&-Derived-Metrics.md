@@ -173,7 +173,7 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 * Measures height of cloud base
 * Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
 
-### [rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
+### [Rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
 
 * Determines dew point
 * Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
