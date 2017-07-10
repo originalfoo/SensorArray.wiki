@@ -113,8 +113,12 @@ In addition to the other radiometers listed elsewhere on this page...
 
 ##### [Ionising Radiation](https://en.wikipedia.org/wiki/Dosimeter):
 
-* Measures alpha, beta, gamma radiation
-* Note: Upper UV is also ionising
+* Measures ionising radiation
+    * alpha; sensor must be exposed to external environment
+    * beta; sensor must not be obstructed by metals
+    * gamma; sensor must not be obstructed by dense materials
+    * muons; doesn't matter where sensor is
+* Note: Upper UV wavelengths are also ionising, see UV radiometer below
 
 ##### Lightning:
 
