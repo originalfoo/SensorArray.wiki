@@ -176,7 +176,7 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
 ### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
 
 * Measures height of cloud base
-* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
+* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground), [alternate](https://www.easycalculation.com/weather/cloud.php)
 
 ### [Rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
 
