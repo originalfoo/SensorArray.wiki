@@ -4,10 +4,6 @@
 
 * Likely a BNO055
 
-### Aircraft Tracker
-
-* ADS-B/MLAT signal reader, likely via SDR
-
 ### Altimeter
 
 * Deduce from barometer or GPS?
@@ -140,6 +136,17 @@ In addition to the other radiometers listed elsewhere on this page...
 
 * Measures UVA and UVB
 * Likely need sky and ground facing sensors
+
+### [SDR](https://www.rs-online.com/designspark/10-things-you-can-do-with-software-defined-radio) (Software Defined Radio)
+
+* Probably do this as later upgrade or addon?
+    * will need FPGA
+    * will chew power and generate lots of heat
+    * will need lots of active telemetry
+* General radio spectrum scanning
+* Aircraft tracker: Mode-S / ADS-B / MLAT signal reader
+* Ship tracker: AIS
+* Are there simpler ways to do aircraft and ship tracking?
 
 ### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
 
