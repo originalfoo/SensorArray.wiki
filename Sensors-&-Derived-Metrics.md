@@ -1,5 +1,3 @@
-# Sensors
-
 ### Accelerometer (3-axis)
 
 * Likely a BNO055
