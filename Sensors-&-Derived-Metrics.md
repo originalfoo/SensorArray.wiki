@@ -156,6 +156,11 @@ In addition to the other radiometers listed elsewhere on this page...
     * Gas (air) - a sensor inside array that inspects air flowing through the sensor
 * Need to work out how to calibrate
 
+### Thermometer
+
+* Measures heat
+* There will be a whole bunch of these, often built in to other sensors
+
 ### [Twilight Photometer](http://makezine.com/projects/twilight-photometer/)
 
 # Uncategorised
