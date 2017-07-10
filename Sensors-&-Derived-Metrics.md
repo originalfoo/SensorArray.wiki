@@ -44,6 +44,18 @@
     * [cloud base from dew point & temp](https://www.easycalculation.com/weather/cloud-base.php)
     * [cloud alt & temp from dew point & temp](https://www.easycalculation.com/weather/cloud.php)
 
+### [Clinometer](https://en.wikipedia.org/wiki/Inclinometer)
+
+* Measures angle above/below horizon
+* Useful for initial setup, and also hand-held use
+* Uses the IMU
+
+### [Diluculumometer](http://makezine.com/projects/twilight-photometer/)
+
+* Operates during twilight (sunrise, sunset)
+* Measures particulate at different layers of atmosphere just above earth shadow
+* Can more info be gained via the spectrometer?
+
 ### [Dosimeter](https://en.wikipedia.org/wiki/Dosimeter)
 
 * Measures ionising radiation
@@ -124,6 +136,10 @@
 * ~Specific Humidity
 * Calculate [saturated & actual](https://www.easycalculation.com/weather/mixing-ratio.php)
 
+### [Nitorometer](http://makezine.com/projects/surveying-light-pollution/)
+
+* Measure light pollution at night
+
 ### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
 
 * Measures solar radiation
@@ -149,8 +165,6 @@
     * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
     * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
 
-### [Sky Glow Photometer](http://makezine.com/projects/surveying-light-pollution/)
-
 ### [Sonorometer](https://en.wikipedia.org/wiki/Noise_dosimeter)
 
 * Measures acoustic [noise pollution](https://en.wikipedia.org/wiki/Health_effects_from_noise)
@@ -164,14 +178,16 @@
     * Gas (air) - a sensor inside array that inspects air flowing through the sensor
 * Need to work out how to calibrate
 
+### [Theodolite](https://en.wikipedia.org/wiki/Theodolite)
+
+* Measures azimuth, horizon and elevation.
+* Useful when mounting sensor in fixed location, or hand-held mode
+* Uses IMU sensors
+
 ### Thermometer
 
 * Measures heat
 * There will be a whole bunch of these, often built in to other sensors
-
-### [Twilight Photometer](http://makezine.com/projects/twilight-photometer/)
-
-* Measures particulate at different layers of atmosphere just above earth shadow
 
 ### UV Radiometer
 
