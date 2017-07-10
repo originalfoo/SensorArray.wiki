@@ -218,6 +218,7 @@ Not sure if initial version will have these as they are difficult to implement a
 
 * Measures changes in refractive index of the atmosphere (Cn2)
 * With additional sensors can calculate sensible heat flux and latent heat flux (evapotranspiration)
+* Could potentially use TOF camera to remove need for remote receiver?
 
 ### [SDR](https://www.rs-online.com/designspark/10-things-you-can-do-with-software-defined-radio) (Software Defined Radio)
 
