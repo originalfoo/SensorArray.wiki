@@ -79,6 +79,7 @@
 
 ### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
 
+* Also known as psychrometer, humidity
 * Measures water vapour (humidity) in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
@@ -167,29 +168,6 @@ In addition to the other radiometers listed elsewhere on this page...
 
 Not yet sure if these metrics will come direct from sensors or just be derived from other metrics.
 
-### [Atmometer](https://en.wikipedia.org/wiki/Atmometer)
-
-* Measures rate of evaporation to atmosphere
-* Can be [estimated mathematically](https://en.wikipedia.org/wiki/Evapotranspiration#Estimating_evapotranspiration)
-* Useful to determine how much watering is needed for crops
-
-### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
-
-* Measures height of cloud base
-* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground), [alternate](https://www.easycalculation.com/weather/cloud.php)
-
-### [Rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
-
-* Determines dew point
-* Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
-    * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
-    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
-
-### [Wet-bulb temperature](https://en.wikipedia.org/wiki/Wet-bulb_temperature)
-
-* Can be [calculated](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
-    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
-
 ### [Dry-bulb temperature](https://en.wikipedia.org/wiki/Dry-bulb_temperature)
 
 ### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
@@ -213,9 +191,43 @@ Not yet sure if these metrics will come direct from sensors or just be derived f
     * Could potentially make life easier by just having two dedicated thermopile sensors?
 * Must ensure that solar radiation does not affect the Pyrgeometer during sunset and sunrise
 
+### [Atmometer](https://en.wikipedia.org/wiki/Atmometer)
+
+* Measures rate of evaporation to atmosphere
+* Can be [estimated mathematically](https://en.wikipedia.org/wiki/Evapotranspiration#Estimating_evapotranspiration)
+* Useful to determine how much watering is needed for crops
+
+### [Ceilometer](https://en.wikipedia.org/wiki/Ceilometer)
+
+* Measures height of cloud base
+* Can possibly be roughly [derived from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
+    * [cloud base from dew point & temp](https://www.easycalculation.com/weather/cloud-base.php)
+    * [cloud alt & temp from dew point & temp](https://www.easycalculation.com/weather/cloud.php)
+
 ### [Forest fire weather index](https://en.wikipedia.org/wiki/Forest_fire_weather_index)
 
 * Useful for detecting risk of forest fires
+
+### [Heat Index](https://en.wikipedia.org/wiki/Heat_index)
+
+* [Calculate](https://www.easycalculation.com/weather/Heat-index.php)
+
+### [Mixing Ratio](https://en.wikipedia.org/wiki/Humidity#Specific_humidity)
+
+* ~Specific Humidity
+* Calculate [saturated & actual](https://www.easycalculation.com/weather/mixing-ratio.php)
+
+### [Rospunctometer](https://en.wikipedia.org/wiki/Dew_point)
+
+* Determines dew point
+* Can be [derived from RH and temperature](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
+    * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
+    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
+
+### [Wet-bulb temperature](https://en.wikipedia.org/wiki/Wet-bulb_temperature)
+
+* Can be [calculated](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
+    * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
 
 ### [Wind Chill Index](https://en.wikipedia.org/wiki/Wind_chill)
 
