@@ -209,6 +209,13 @@
 
 Not sure if initial version will have these as they are difficult to implement and/or power...
 
+### Binocular Fisheye Cloud Photogrammetry
+
+* Can determine height and velocity of clouds using two fisheye cameras
+    * Cameras need to be >300m apart based on existing research = problem
+* Compares two fisheye sky images to determine altitude
+* Compares images after short delay to determine velocity
+
 ### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
 
 * Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
