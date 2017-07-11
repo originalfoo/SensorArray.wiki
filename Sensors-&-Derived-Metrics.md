@@ -50,7 +50,7 @@
 * Useful for initial setup, and also hand-held use
 * Uses the IMU
 
-### [Diluculumometer](http://makezine.com/projects/twilight-photometer/)
+### [Diluculumphotometer](http://makezine.com/projects/twilight-photometer/)
 
 * Operates during twilight (sunrise, sunset)
 * Measures particulate at different layers of atmosphere just above earth shadow
