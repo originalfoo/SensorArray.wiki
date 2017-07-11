@@ -218,7 +218,7 @@ Not sure if initial version will have these as they are difficult to implement a
 
 ### [Disdrometer](https://en.wikipedia.org/wiki/Disdrometer)
 
-* Measures drop size, distribution/spacing and velocity of hydrometers (rain, hail, etc).
+* Measures drop size, distribution/spacing and velocity of hydrometeors (rain, hail, etc).
 * See also: Pluviometer
 
 ### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
