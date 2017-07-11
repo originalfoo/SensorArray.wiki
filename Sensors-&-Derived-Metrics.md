@@ -254,9 +254,26 @@ Not sure if initial version will have these as they are difficult to implement a
 * Ship tracker: AIS
 * Are there simpler ways to do aircraft and ship tracking?
 
+> Note: Ground-based sensors listed below could potentially be merged in to one device to minimise power, processing and telemetry complexity
+
 ### [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
 
 * Measures earth movements (eg. earthquakes)
 * Ideally requires a [Geophone](https://www.sparkfun.com/products/11744)
 * Probably want this as separate add-on module?
     * Use accelerometer as rudimentary seismometer if not present?
+
+### Soil Atmometer
+
+* Add-on remote sensor
+* A tube with humidity/pressure/temp sensors to determine actual evaporation from soil
+
+### Soil moisture sensor
+
+* Add-on remote sensor
+* Measures soil moisture
+
+### Soil pH meter
+
+* Add-on remote sensor
+* Measure soil pH
