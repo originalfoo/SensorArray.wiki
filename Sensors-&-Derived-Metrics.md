@@ -115,10 +115,12 @@
 
 ### Heliotrope 
 
+* Movable platter of sensors that tracks the sun
+* Needs to be x and y axis movement, eg. to track [Analemma](https://en.wikipedia.org/wiki/Analemma)
 * [Azimuth (Sun) Tracker](https://en.wikipedia.org/wiki/Solar_tracker)
 * Determines location of the sun and points instruments at it, like sunflowers face the sun
 * Will require moving parts unless better solution can be found :/
-* Will likely need [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
+* May require [Monochromators](https://en.wikipedia.org/wiki/Monochromator)
 * Required for: Heliophotometer, Heliospectrometer, Pyrheliometer and Pyranometer
 
 ### [Hygrometer](https://en.wikipedia.org/wiki/Hygrometer)
