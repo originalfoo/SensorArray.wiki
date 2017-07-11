@@ -227,11 +227,18 @@ Not sure if initial version will have these as they are difficult to implement a
 
 * Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
 
+### [Microwave proximity sensor](https://www.dfrobot.com/product-1403.html)
+
+* Detects microwave-reflective objects up to 16 metres away
+* Works in harsh conditions, including zero visibility
+
 ### [Nephelometer](https://en.wikipedia.org/wiki/Nephelometer)
 
 * Determine amount of particulate suspended in the air
 * Would need special (often large in size and power consumption) sensor for PM10 and PM2.5
 * Could potentially use TOF camera for larger particles?
+* [PM Sensor](https://www.dfrobot.com/product-1272.html)
+* [Dust sensor](https://www.dfrobot.com/product-867.html)
 
 ### [Pluviometer](https://en.wikipedia.org/wiki/Rain_gauge)
 
@@ -279,3 +286,22 @@ Not sure if initial version will have these as they are difficult to implement a
 
 * Add-on remote sensor
 * Measure soil pH
+
+> Note: Following liquid sensors could be combined in to single unit?
+
+### [Liquid turbidity sensor](https://www.dfrobot.com/product-1394.html)
+
+* Measures particulate in liquids
+
+### Liquid pH sensor
+
+* Add-on remote sensor
+* Measure liquid pH
+
+### [Liquid flow sensor](https://www.dfrobot.com/product-1531.html)
+
+* Measures rate of flow of liquid
+
+### Liquid level sensor
+
+* Including [non-contact](https://www.dfrobot.com/product-1493.html)
