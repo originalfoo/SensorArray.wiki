@@ -55,6 +55,8 @@
 * Dosimeter (beta, gamma, muon)
 * Dry-bulb thermometer
 * Fulmenometer (VLF EM)
+    * might move this to ground facing
+    * it could be adversely affected by EMI noise from telemetry and associated wires)
 * Gas Spectrophotometer (or whatever it ends up being)
 * GPS
 * Nephelometer
