@@ -3,8 +3,6 @@
 * Anemometer
 * Bolometer - air quality or ground facing
 * Celiometer - calculate or implement Binocular Fisheye Cloud Photogrammetry
-* Dosimeter - alpha sensor will need to be ground facing, rest could be air quality?
-* Fulmenometer - either photonics or air quality
 * Sonorometer - either photonics or ground facing
 * Microwave proximity sensor - TBC
 * Pluviometer - TBC (depends on disdrometer)
@@ -17,6 +15,7 @@ Sky facing photonics & heliotrope.
     * TBC
 * Diluculumphotometer
     * likely on heliotropic platter
+* Fulmenometer (optical)
 * Heliophotometer
     * on heliotropic platter
 * Heliospectrometer
@@ -35,7 +34,9 @@ Sky facing photonics & heliotrope.
 Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be separated in to separate module if required.
 
 * CPU, RAM & Telemetry
+* Dosimeter (beta, gamma, muon)
 * Dry-bulb thermometer
+* Fulmenometer (EM)
 * Gas Spectrophotometer
 * GPS
 * Nephelometer
@@ -51,9 +52,12 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
 * Barometer
 * Disdrometer
     * TBC
+* Dosimeter (alpha)
 * Flagrometer
     * needs to be away from Stevenson Screen heat plume
     * possibly allow adjustment of sensor positions?
+* Fulmenometer (sonic)
+    * TBC
 * Hygrometer
 * Leaf Wetness
     * TBC
