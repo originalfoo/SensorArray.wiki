@@ -134,3 +134,7 @@ Just random interesting stuff found along the way...
 * [Probe pins](http://components.omron.eu/Products/Connectors/Probe--Pins--)
 * Using an Arduino as a gateway to program an ATTiny - [vid](https://www.youtube.com/watch?v=30rPt802n1k), [blog](http://makezine.com/2011/10/10/how-to-shrinkify-your-arduino-projects/)
 * God-mode [proximity sensors](http://www.st.com/en/imaging-and-photonics-solutions/proximity-sensors.html?querycriteria=productId=SC1934)
+* [MEMS mirror](http://www.hamamatsu.com/jp/en/product/category/3200/4017/S12237-03P/index.html)
+* [optics modules](http://www.hamamatsu.com/jp/en/product/category/3100/4012/4182/index.html)
+* [MEMS-FPI (Fabry-Perot Interferometer) tunable filter](http://www.hamamatsu.com/jp/en/product/category/3100/4018/index.html)
+* [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
