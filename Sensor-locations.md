@@ -15,9 +15,12 @@
 > **Sky-facing photonics & heliotropic platter**
 >  
 > Must be moisture-free to prevent optical dome from misting/freezing, ideally hermetically sealed. Possibly need some way to vent excess heat (over 75°C) - maybe a rubber sphincter like on ketchup bottles?
+>  
+> Note: While there's lots of sensors in this module, the actual number of components used to implement them will likely be far fewer. For example, components used for daytime sensing will also cater to the needs of twilight and nighttime sensing.
 
 * Binocular Fisheye Cloud Photogrammetry
     * TBC
+    * can this be implemented with single camera that gets moved to different positions via heliotropic platter?
 * Diluculumphotometer
     * likely on heliotropic platter
 * Emitters
