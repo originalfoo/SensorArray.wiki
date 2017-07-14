@@ -138,3 +138,5 @@ Just random interesting stuff found along the way...
 * [optics modules](http://www.hamamatsu.com/jp/en/product/category/3100/4012/4182/index.html)
 * [MEMS-FPI (Fabry-Perot Interferometer) tunable filter](http://www.hamamatsu.com/jp/en/product/category/3100/4018/index.html)
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
+* [mini spectrometers, etc](http://www.hamamatsu.com/jp/en/product/category/5001/index.html)
+* [hyperspectral CCD; 165 to 1100 nm](http://www.hamamatsu.com/jp/en/product/new/S12101/index.html)
