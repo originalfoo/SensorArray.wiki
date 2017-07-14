@@ -90,7 +90,7 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
 * Forest fire weather index
 * Heat Index
 * Mixing Ratio
-* Rospunctometer
+* Rospunctometer - from Hygrometer/Thermometer
 * Theodolite - from GPS/IMU
 * Wet-bulb temperature
 * Wind Chill Index
