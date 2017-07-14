@@ -3,9 +3,8 @@
 * Anemometer
 * Bolometer - air quality or ground facing
 * Celiometer - calculate or implement Binocular Fisheye Cloud Photogrammetry
-* Sonorometer - either photonics or ground facing
 * Microwave proximity sensor - TBC
-* Pluviometer - TBC (depends on disdrometer)
+* Pluviometer - TBC (pending decision on disdrometer implementation)
 
 # Photonics Module
 
@@ -15,6 +14,8 @@ Sky facing photonics & heliotrope.
     * TBC
 * Diluculumphotometer
     * likely on heliotropic platter
+* Emitters
+    * ring of IR / white LEDs
 * Fulmenometer (optical)
 * Heliophotometer
     * on heliotropic platter
@@ -26,6 +27,10 @@ Sky facing photonics & heliotrope.
     * likely on heliotropic platter
 * Pyrheliometer
     * on heliotropic platter
+* Rangefinder
+    * on heliotropic platter
+    * must be capable of scanning horizontal plane around sensor array
+    * must be capable of scanning area above sensor array
 * Thermometer
 * UV Radiometer (sky facing)
 
@@ -51,8 +56,11 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
     * needs to be away from heliotrope motors in photonics module
 * Barometer
 * Disdrometer
-    * TBC
+    * TBC - possibly a rear-facing IR TOF camera
 * Dosimeter (alpha)
+* Emitters
+    * neopixel ring
+    * rear-facing IR for disdrometer?
 * Flagrometer
     * needs to be away from Stevenson Screen heat plume
     * possibly allow adjustment of sensor positions?
@@ -65,19 +73,24 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
     * ensure no incident sunlight from sky during sunrise/sunset
 * Scintillometer
     * TBC
+* Sonorometer
+    * one or several mics? ideally ultrasound capable
+* Speaker/Sounder
+    * Likely piezoelectric buzzer
 * Thermometer & Thermopile
 * UV Radiometer (ground facing)
+    * ensure no incident sunlight from sky during sunrise/sunset
 
 # Calculated Metrics
 
 * Albedometer - derived from Pyranometer/Pyrgeometer
 * Altimeter - derived from GPS/IMU
 * Atmometer
-* Clinometer
+* Clinometer - from IMU
 * Forest fire weather index
 * Heat Index
 * Mixing Ratio
 * Rospunctometer
-* Theodolite
+* Theodolite - from GPS/IMU
 * Wet-bulb temperature
 * Wind Chill Index
