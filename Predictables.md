@@ -4,9 +4,7 @@ Small scripts that look for specific environmental conditions (both positive and
 
 In many cases they will be used to trigger opportunistic photography, but can also be used to trigger alarms, etc.
 
-No idea - yet - how to trigger them, or how to minimise amount of prerequisite checks if there are lots of them.
-
-They would likely need 
+No idea - yet - how to include them (they will be files on SD card?), how to trigger them, or how to minimise amount of prerequisite checks if there are lots of them. Will also need some way to despam.
 
 ## Examples
 
