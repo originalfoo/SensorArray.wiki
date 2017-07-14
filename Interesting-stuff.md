@@ -140,3 +140,4 @@ Just random interesting stuff found along the way...
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
 * [mini spectrometers, etc](http://www.hamamatsu.com/jp/en/product/category/5001/index.html)
 * [hyperspectral CCD; 165 to 1100 nm](http://www.hamamatsu.com/jp/en/product/new/S12101/index.html)
+* [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
