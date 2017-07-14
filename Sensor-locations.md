@@ -5,7 +5,7 @@
 * Anemometer
 * Celiometer - calculate, or implement Binocular Fisheye Cloud Photogrammetry?
 * Microwave proximity sensor - TBC (unlikely)
-* Pluviometer - TBC (pending decision on disdrometer implementation)
+* Pluviometer (quantitive) - TBC (pending decision on disdrometer implementation)
 * SIM/SD cards - how should these be accessed?
 * USB-C - likely needs to be accessible from ground facing module :/
 * Antennas - connectors likely to be at bottom of air quality module
@@ -29,6 +29,9 @@
     * on heliotropic platter
 * Nitorometer
     * on heliotropic platter
+* Pluviometer (qualitative)
+    * rainlight sensor detects rain and provides qualitative summary of amount
+    * _not_ on heliotropic platter
 * Pyranometer
     * likely on heliotropic platter
 * Pyrheliometer
