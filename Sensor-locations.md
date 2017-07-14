@@ -1,8 +1,8 @@
 # Unsorted
 
 * Anemometer
-* Celiometer - calculate, or implement Binocular Fisheye Cloud Photogrammetry
-* Microwave proximity sensor - TBC
+* Celiometer - calculate, or implement Binocular Fisheye Cloud Photogrammetry?
+* Microwave proximity sensor - TBC (unlikely)
 * Pluviometer - TBC (pending decision on disdrometer implementation)
 
 # Photonics Module
