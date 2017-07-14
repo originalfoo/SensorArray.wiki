@@ -1,8 +1,7 @@
 # Unsorted
 
 * Anemometer
-* Bolometer - air quality or ground facing
-* Celiometer - calculate or implement Binocular Fisheye Cloud Photogrammetry
+* Celiometer - calculate, or implement Binocular Fisheye Cloud Photogrammetry
 * Microwave proximity sensor - TBC
 * Pluviometer - TBC (pending decision on disdrometer implementation)
 
@@ -53,8 +52,11 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
 # Ground Facing Module
 
 * IMU - accelerometer, gyroscope, magnetometer
-    * needs to be away from heliotrope motors in photonics module
+    * affected by motors in photronics heliotrope
 * Barometer
+* Bolometer
+    * affected by motors in photronics heliotrope
+    * affected by EMI from processor and telemetry
 * Disdrometer
     * TBC - possibly a rear-facing IR TOF camera
 * Dosimeter (alpha)
