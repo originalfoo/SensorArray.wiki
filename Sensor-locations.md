@@ -1,13 +1,20 @@
 # Unsorted
 
+> Implementation details of these things still being determined.
+
 * Anemometer
 * Celiometer - calculate, or implement Binocular Fisheye Cloud Photogrammetry?
 * Microwave proximity sensor - TBC (unlikely)
 * Pluviometer - TBC (pending decision on disdrometer implementation)
+* SIM/SD cards - how should these be accessed?
+* USB-C - likely needs to be accessible from ground facing module :/
+* Antennas - connectors likely to be at bottom of air quality module
 
 # Photonics Module
 
-Sky facing photonics & heliotrope.
+> **Sky-facing photonics & heliotropic platter**
+>  
+> Must be moisture-free to prevent optical dome from misting/freezing, ideally hermetically sealed. Possibly need some way to vent excess heat (over 75°C) - maybe a rubber sphincter like on ketchup bottles?
 
 * Binocular Fisheye Cloud Photogrammetry
     * TBC
@@ -35,13 +42,17 @@ Sky facing photonics & heliotrope.
 
 # Air Quality Module
 
-Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be separated in to separate module if required.
+> **Gas & PM sensing, CPU, telemetry**
+>  
+> Must limit/prevent moisture to prevent internal optics from misting/freezing. Likely to require hydrophobic filters on air inlets.
+>  
+> Note: Processing & telemetry could be separated in to separate module if required.
 
 * CPU, RAM & Telemetry
 * Dosimeter (beta, gamma, muon)
 * Dry-bulb thermometer
-* Fulmenometer (EM)
-* Gas Spectrophotometer
+* Fulmenometer (VLF EM)
+* Gas Spectrophotometer (or whatever it ends up being)
 * GPS
 * Nephelometer
     * TBC
@@ -50,6 +61,8 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
 * Thermometer
 
 # Ground Facing Module
+
+> **Direct contact with atmosphere, low EMI**
 
 * IMU - accelerometer, gyroscope, magnetometer
     * affected by motors in photronics heliotrope
@@ -64,7 +77,7 @@ Gas & PM sensing, processing, telemetry. Note: Processing & telemetry could be s
     * neopixel ring
     * rear-facing IR for disdrometer?
 * Flagrometer
-    * needs to be away from Stevenson Screen heat plume
+    * needs to be away from Stevenson Screen heat plume?
     * possibly allow adjustment of sensor positions?
 * Fulmenometer (sonic)
     * TBC
