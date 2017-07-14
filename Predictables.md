@@ -1,6 +1,6 @@
 ## Overview
 
-Small scripts - essentially "trigges" - that look for specific environmental conditions (both positive and negative assertions) and, if found, run some code.
+Small scripts - essentially "triggers" - that look for specific environmental conditions (both positive and negative assertions) and, if found, run some code.
 
 In many cases they will be used to trigger opportunistic photography (list of good opportunities [on wikipedia](https://en.wikipedia.org/wiki/Optical_phenomena), there are others not mentioned like false sunrise, etc), but can also be used to trigger alarms, etc.
 
