@@ -142,6 +142,12 @@
 
 * Measure light pollution at night
 
+### [Oktameter](https://www.wikiwand.com/en/Okta)
+
+* Qualifies cloud cover
+* During daytime, thermopiles can be used
+* At night, a Seebeck TEG sandwiched between two metal plates could be used
+
 ### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
 
 * Measures solar radiation
