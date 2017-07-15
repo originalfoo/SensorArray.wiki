@@ -32,6 +32,8 @@
     * on heliotropic platter
 * Nitorometer
     * on heliotropic platter
+* Oktameter (thermopile)
+    * Will likely need 4+ sensors facing different quadrants of the sky
 * Pluviometer (qualitative)
     * rainlight sensor detects rain and provides qualitative summary of amount
     * _not_ on heliotropic platter
@@ -92,6 +94,10 @@
 * Hygrometer
 * Leaf Wetness
     * TBC
+* Oktameter (peltier-seebeck)
+    * Measures at night, TEG during day
+    * Could potentially double up as piezo disdrometer/pluviometer?
+    * Will need unobstructed view of sky and ground
 * Pyrgeometer
     * ensure no incident sunlight from sky during sunrise/sunset
 * Scintillometer
