@@ -16,7 +16,8 @@ To reduce power consumption, they, and the circuits associated with them, need t
     * for early warning (IC and CC) the 777.4nm light sensor needs to be regularly checked (every couple of milliseconds?) - can an IRQ be triggered?
     * sfefics also need continual monitoring, but hopefully handle via IRQ
     * infrasound (barometer) and magnetometer can potentially be enabled once a storm is detected (see also: bhangmeter)
-* GPS - in terms of 1PPS RTC accuracy for TOF timestamping
+* GPS
+    * 1PPS RTC accuracy for TOF timestamping
     * primarily used for for fulmenometer and/or bhangmeter
 * Gyroscope
     * see: magnetometer
