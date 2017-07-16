@@ -18,7 +18,9 @@
 >  
 > Note: While there's lots of sensors in this module, the actual number of components used to implement them will likely be far fewer. For example, components used for daytime sensing will also cater to the needs of twilight and nighttime sensing.
 
-* Binocular Fisheye Cloud Photogrammetry
+* Bhangmeter (optical)
+    * _probably not_ on heliotropic platter
+* Celiometer
     * TBC
     * can this be implemented with single camera that gets moved to different positions via heliotropic platter?
 * Diluculumphotometer
@@ -56,8 +58,11 @@
 >  
 > Note: Processing & telemetry could be separated in to separate module if required.
 
+* Bhangometer (ionising radiation)
+    * reuse dosimeter if it can be made to detect x-rays or separate x-ray burst sensor?
 * CPU, RAM & Telemetry
 * Dosimeter (beta, gamma, muon)
+    * upper UV ionising radiation detected by UV radiometer in photonics module
 * Dry-bulb thermometer
 * Fulmenometer (VLF EM)
     * might move this to ground facing
@@ -77,6 +82,10 @@
 * IMU - accelerometer, gyroscope, magnetometer
     * affected by motors in photronics heliotrope
 * Barometer
+    * doubles up as an infasound sensor
+* Bhangometer (infrasound and incident EM)
+    * infrasound = barometer
+    * incident em = bolometer
 * Bolometer
     * affected by motors in photronics heliotrope
     * affected by EMI from processor and telemetry
@@ -103,7 +112,9 @@
 * Scintillometer
     * TBC
 * Sonorometer
-    * one or several mics? ideally ultrasound capable
+    * one or several mics?
+    * ideally ultrasound capable
+    * barometer can be used for infrasound
 * Speaker/Sounder
     * Likely piezoelectric buzzer
 * Thermometer & Thermopile
