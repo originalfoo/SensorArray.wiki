@@ -2,6 +2,8 @@ The following sensors are likely going to need continual or regular monitoring i
 
 To reduce power consumption, they, and the circuits associated with them, need to be ultra low power (tens of microamps at most, but preferably nanoamps). For more complex heuristics, for example where a sensor is comprised of several components, it will be prudent to use one component as a trigger to wake the other components where possible.
 
+> Note: This list is incomplete.
+
 * Bhangmeter
 * Bolometer
 * Dosimeter (cosmic ray and x-ray)
@@ -14,4 +16,4 @@ To reduce power consumption, they, and the circuits associated with them, need t
 * Seismometer
 * Sonorometer
 * Telemetry - for incoming packets - urg!
-* UV radiometer?
+* UV radiometer (sky facing) - if it's used to trigger other sensors?
