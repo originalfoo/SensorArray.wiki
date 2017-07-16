@@ -149,7 +149,7 @@
 ### [Oktameter](https://www.wikiwand.com/en/Okta)
 
 * Qualifies cloud cover
-* During daytime, thermopiles can be used
+* During daytime, thermopiles can be used (apparently these work at night too?!)
 * At night, a Seebeck TEG sandwiched between two metal plates could be used
 
 ### [Pyranometer](https://en.wikipedia.org/wiki/Pyranometer)
