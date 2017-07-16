@@ -5,15 +5,40 @@ To reduce power consumption, they, and the circuits associated with them, need t
 > Note: This list is incomplete.
 
 * Bhangmeter
+    * initial events last milliseconds = pretty much continual sensing
+    * photonic (TBC), x-ray (dosimeter), infrasound (barometer) are all used to detect initial events
 * Bolometer
+    * depends what incident EM events we want to track
 * Dosimeter (cosmic ray and x-ray)
-* Fulmenometer (particularly the optics, EM and infrasound)
+    * cosmic rays are rare thus need more extensive monitoring of detectors
+    * x-ray needs monitoring for bhangmeter
+* Fulmenometer
+    * for early warning (IC and CC) the 777.4nm light sensor needs to be regularly checked (every couple of milliseconds?) - can an IRQ be triggered?
+    * sfefics also need continual monitoring, but hopefully handle via IRQ
+    * infrasound (barometer) and magnetometer can potentially be enabled once a storm is detected (see also: bhangmeter)
 * GPS - in terms of 1PPS RTC accuracy for TOF timestamping
-* Heliophotometer - every 36 seconds during daylight
+    * primarily used for for fulmenometer and/or bhangmeter
+* Gyroscope
+    * see: magnetometer
+* Heliophotometer
+    * every 36 seconds during daylight
 * Magnetometer
-* Pluviometer - rainlight sensor to detect onset of rain
-* SDR (if implemented)?
+    * need to determine what sort of things we want to detect
+* Pluviometer
+    * rainlight sensor to detect onset of rain; it triggers IRQ
+    * could potentially use rainlight sensor to trigger heliophotometer via IRQ?
+* SDR (if implemented)
+    * can heuristics be used to limit updates?
 * Seismometer
+    * fallback seismometer would use barometer (infrasound) and accelerometer on main sensor array
+    * could potentially have piezo vibration sensors trigger IRQ? (double up as power harvest)
+    * remote seismometers outside scope of this wiki page; but see telemetry below
 * Sonorometer
-* Telemetry - for incoming packets - urg!
-* UV radiometer (sky facing) - if it's used to trigger other sensors?
+* Telemetry
+    * needs to be active to detect incoming packets from remote sensors
+    * also to handle BLE connections (beacons for example)
+    * limit active listening to LoRa, BLE and XBee?
+    * ...user must activate them via config; off by default
+    * avoid active wifi/sigfox at all costs!
+* UV radiometer (sky facing)?
+    * only if it's used to trigger other sensors?
