@@ -31,6 +31,10 @@
 * Measures atmospheric pressure
 * Also investigate QNH = atmospheric pressure adjusted to sea level
 
+### [Bhangmeter](https://www.wikiwand.com/en/Bhangmeter)
+
+* Detects nuclear denotations (optical, x-ray, infrasound, etc)
+
 ### [Bolometer](https://en.wikipedia.org/wiki/Bolometer)
 
 * Measures incident EM radiation
