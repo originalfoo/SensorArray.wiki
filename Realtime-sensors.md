@@ -7,7 +7,7 @@ To reduce power consumption they, and the circuits associated with them, need to
 * Dosimeter (cosmic ray and x-ray)
 * Fulmenometer (particularly the optics, EM and infrasound)
 * GPS - in terms of 1PPS RTC accuracy for TOF timestamping
-* Heliophotometer
+* Heliophotometer - every 36 seconds during daylight
 * Magnetometer
 * Pluviometer - rainlight sensor to detect onset of rain
 * SDR (if implemented)?
