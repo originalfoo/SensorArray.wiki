@@ -27,6 +27,8 @@ To reduce power consumption, they, and the circuits associated with them, need t
 * Pluviometer
     * rainlight sensor to detect onset of rain; it triggers IRQ
     * could potentially use rainlight sensor to trigger heliophotometer via IRQ?
+* Rangefinder
+    * when sensor is in hand-held (continual when tilted downwards?) or drone mode (continual while active)
 * SDR (if implemented)
     * can heuristics be used to limit updates?
 * Seismometer
@@ -34,11 +36,12 @@ To reduce power consumption, they, and the circuits associated with them, need t
     * could potentially have piezo vibration sensors trigger IRQ? (double up as power harvest)
     * remote seismometers outside scope of this wiki page; but see telemetry below
 * Sonorometer
+    * primarily to detect thunder ...once per second?
 * Telemetry
     * needs to be active to detect incoming packets from remote sensors
     * also to handle BLE connections (beacons for example)
     * limit active listening to LoRa, BLE and XBee?
     * ...user must activate them via config; off by default
-    * avoid active wifi/sigfox at all costs!
+    * avoid active wifi/sigfox unless external power present
 * UV radiometer (sky facing)?
     * only if it's used to trigger other sensors?
