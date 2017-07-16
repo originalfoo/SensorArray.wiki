@@ -38,3 +38,24 @@ showers, etc.);
 * Atmospheric pressure;
 * Soil moisture.
 
+## [source](https://lightning.nsstc.nasa.gov/primer/primer4.html):
+
+Lightning safety
+
+The six most common dangerous activities associated with lightning strikes, in order, are:
+
+* Work or play in open fields.
+* Boating, fishing, and swimming.
+* Working on heavy farm or road equipment.
+* Playing golf.
+* Talking on the telephone.
+* Repairing or using electrical appliances.
+
+If caught in the open during a strike and the hair on your head or neck begins to stand on end (this really happens) go inside the nearest building. If no shelter is available, crouch down immediately in the lowest possible spot and roll up in a ball with feet on the ground. (DO NOT LIE DOWN.)
+
+Treatment:
+
+* Check breathing and pulse.
+* TREAT APPARENTLY DEAD FIRST.
+* Perform mouth-to-mouth resuscitation.
+* Apply cardiopulmonary resuscitation.
