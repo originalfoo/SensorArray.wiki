@@ -6,7 +6,7 @@ A static PCB ring ("outer rim") exists around the inside of the dome (or base?);
 
 The heliotrope consists of two motors (rotation and tilt) and a circular platter. The platter can be rotated full 360º and tilted between 0º (horizontal) and 90º (vertical). This allows the contained photonics to be pointed at the sun, horizon, etc.
 
-> If the platter could be titled more than 90º, the back of the platter (likely white) could be pointed at the sun during very hot days to reflect heat out of the photonics module.
+> If the platter could be titled more than 90º, the back of the platter (likely white) could be pointed at the sun during very hot days to reflect heat out of the photonics module. Wiring would be a PITA, although there are ways of handling such issues.
 
 ## Components
 
