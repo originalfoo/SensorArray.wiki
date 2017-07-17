@@ -39,12 +39,15 @@ Just random interesting stuff found along the way...
     * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
     * [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
     * [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip)
-* Cameras & Imaging
+    * God-mode [proximity sensors](http://www.st.com/en/imaging-and-photonics-solutions/proximity-sensors.html?querycriteria=productId=SC1934)
+* Cameras, Imaging, Spectrometer
     * [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
+    * [IMEC hyperspectral imaging](https://www.imec-int.com/en/hyperspectral-imaging)
     * [FIR sensor array](https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array)
     * [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
-* Spectrometer stuff:
     * [Mobile phone based spectrometer](http://www.sciencedirect.com/science/article/pii/S0925400516311911) - Hue values FTW
+    * [mini spectrometers, etc](http://www.hamamatsu.com/jp/en/product/category/5001/index.html)
+    * [hyperspectral CCD; 165 to 1100 nm](http://www.hamamatsu.com/jp/en/product/new/S12101/index.html)
     * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
     * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
     * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
@@ -133,11 +136,8 @@ Just random interesting stuff found along the way...
 * [Omron Mains Switches](http://www.omron.com/ecb/products/pdf/en-a8gs.pdf) - manual on/off, but also can be turned off via 5V pulse
 * [Probe pins](http://components.omron.eu/Products/Connectors/Probe--Pins--)
 * Using an Arduino as a gateway to program an ATTiny - [vid](https://www.youtube.com/watch?v=30rPt802n1k), [blog](http://makezine.com/2011/10/10/how-to-shrinkify-your-arduino-projects/)
-* God-mode [proximity sensors](http://www.st.com/en/imaging-and-photonics-solutions/proximity-sensors.html?querycriteria=productId=SC1934)
 * [MEMS mirror](http://www.hamamatsu.com/jp/en/product/category/3200/4017/S12237-03P/index.html)
 * [optics modules](http://www.hamamatsu.com/jp/en/product/category/3100/4012/4182/index.html)
 * [MEMS-FPI (Fabry-Perot Interferometer) tunable filter](http://www.hamamatsu.com/jp/en/product/category/3100/4018/index.html)
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
-* [mini spectrometers, etc](http://www.hamamatsu.com/jp/en/product/category/5001/index.html)
-* [hyperspectral CCD; 165 to 1100 nm](http://www.hamamatsu.com/jp/en/product/new/S12101/index.html)
 * [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
