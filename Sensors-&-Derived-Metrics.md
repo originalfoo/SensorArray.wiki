@@ -133,6 +133,11 @@
 * Measures water vapour (humidity) in atmosphere
 * Sensor requires access to atmosphere (ie. no hydrophobic membrane)
 
+### [Infragrammeter](https://infragram.org/)
+
+* Replaces red channel of normal photo with NIR
+* Shows plant growth easily ([video](https://www.youtube.com/watch?v=ZVbC3UxlX8c))
+
 ### Magnetometer (3-axis)
 
 * Likely a BNO055
