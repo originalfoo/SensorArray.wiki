@@ -32,6 +32,8 @@
     * on heliotropic platter
 * Heliospectrometer
     * on heliotropic platter
+* Infragrammeter
+    * on heliotropic platter
 * Nitorometer
     * on heliotropic platter
 * Oktameter (thermopile)
