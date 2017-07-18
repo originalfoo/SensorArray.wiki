@@ -49,6 +49,8 @@
     * on heliotropic platter
     * must be capable of scanning horizontal plane around sensor array
     * must be capable of scanning area above sensor array
+* Thermograph
+    * on heliotropic platter
 * Thermometer
 * UV Radiometer (sky facing)
 
