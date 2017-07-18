@@ -30,8 +30,10 @@ Heliotropic platter:
     * twilight - diluculumphotometer
     * heliophotometer -- potentially a separate sensor on outer rim?
     * heliospectrometer
+    * infragrammeter
     * nitorometer
     * pyranometer -- potentially a separate sensor on outer rim?
     * pyrheliometer -- might need collimator?
+    * thermograph
 * UV sensors (if not feasible on camera)
     * UV radiometer -- potentially a separate sensor on outer rim?
