@@ -36,6 +36,7 @@ Just random interesting stuff found along the way...
     * [Loads of SMD antennas](http://www.antenova-m2m.com/products/)
     * [Near Field Comms](https://www.melexis.com/en/products/communicate/nfc-sensors)
 * Distance & Mapping
+    * [Tiny radar sensors ~4m range](https://www.youtube.com/watch?v=9WiJJgIi3W0)
     * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
     * [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
     * [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip)
