@@ -59,6 +59,11 @@ Just random interesting stuff found along the way...
     * [Pyroelectric spectrometer](http://www.pyreos.com/line-array-components)
     * [Multi-purpose photodiode](http://www.eenewsanalog.com/news/pin-photodiode-5x4x09mm-smd-package)
     * [Twilight photometer](http://makezine.com/projects/twilight-photometer/) ([instructible](http://www.instructables.com/id/How-to-build-a-simple-Twilight-Photometer/))
+    * [MEMS-FPI (Fabry-Perot Interferometer) tunable filter](http://www.hamamatsu.com/jp/en/product/category/3100/4018/index.html)
+    * [Grid-EYE](http://www.mouser.co.uk/new/panasonic/panasonic-grid-eye-infrared-array-sensors/) - IR grid camera
+    * [CMUcam](http://www.cmucam.org/) - open source programmable cameras
+    * [Infragrams](http://infragram.org/) - track plant photosyntesis
+    * [Airborne VSWIR forest spectrometry](http://physicscentral.com/explore/action/imaging-forests.cfm)
 * Ionising Radiation Sensors
     * [400µA SMD radiation sensor](http://www.teviso.com/en/products/radiation-sensor-rd3024.htm), and [older version](http://www.teviso.com/en/products/radiation-sensor-rd2014.htm)
     * [RadBit](https://www.hackster.io/stuthedew/radbit-d8bf96)
@@ -116,11 +121,7 @@ Just random interesting stuff found along the way...
 * [Air column monitor](https://publiclab.org/wiki/air-column-monitor) - wind speed, particulate, VOCs etc
 * [Heated-wire anemometer](https://moderndevice.com/product/wind-sensor-rev-p/) ([update](https://moderndevice.com/product/wind-sensor-rev-p/))
 * [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
-* [Grid-EYE](http://www.mouser.co.uk/new/panasonic/panasonic-grid-eye-infrared-array-sensors/) - IR grid camera
 * [Calibrating sensors](https://learn.adafruit.com/calibrating-sensors)
-* [CMUcam](http://www.cmucam.org/) - open source programmable cameras
-* [Infragrams](http://infragram.org/) - track plant photosyntesis
-* [Airborne VSWIR forest spectrometry](http://physicscentral.com/explore/action/imaging-forests.cfm)
 * [Opensource Tricorder](http://www.tricorderproject.org/)
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
 * [Open Sensor Hub](https://opensensorhub.org/)
@@ -147,6 +148,5 @@ Just random interesting stuff found along the way...
 * Using an Arduino as a gateway to program an ATTiny - [vid](https://www.youtube.com/watch?v=30rPt802n1k), [blog](http://makezine.com/2011/10/10/how-to-shrinkify-your-arduino-projects/)
 * [MEMS mirror](http://www.hamamatsu.com/jp/en/product/category/3200/4017/S12237-03P/index.html)
 * [optics modules](http://www.hamamatsu.com/jp/en/product/category/3100/4012/4182/index.html)
-* [MEMS-FPI (Fabry-Perot Interferometer) tunable filter](http://www.hamamatsu.com/jp/en/product/category/3100/4018/index.html)
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
 * [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
