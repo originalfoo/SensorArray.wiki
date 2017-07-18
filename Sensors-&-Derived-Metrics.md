@@ -201,6 +201,10 @@
 * Useful when mounting sensor in fixed location, or hand-held mode
 * Uses IMU sensors
 
+### [Thermograph](https://www.wikiwand.com/en/Thermographic_camera)
+
+* Infrared images
+
 ### Thermometer
 
 * Measures heat
