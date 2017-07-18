@@ -53,7 +53,7 @@ Just random interesting stuff found along the way...
     * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
     * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
     * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
-    * [SPM64](https://www.espros.com/portfolio_item/spm64/) - 387 – 903 nm, 776 – 1064 nm
+    * [SPM64](https://www.espros.com/photonics/spm64/) - 387 – 903 nm, 776 – 1064 nm
     * [AS7262](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7262) - 430 to 670 nm (<£7)
     * [AS7263](http://ams.com/eng/Products/Spectral-Sensing/Multi-spectral-Sensing/AS7263) - 600 to 870 nm (<£7)
     * [Pyroelectric spectrometer](http://www.pyreos.com/line-array-components)
