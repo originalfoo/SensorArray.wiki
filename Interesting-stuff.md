@@ -86,11 +86,11 @@ Just random interesting stuff found along the way...
 * Water quality
     * [List of sensors](https://docs.google.com/spreadsheets/d/1UwjRqU8kHTwEcnDdO2Zxkr8zkFkaGfyePJ-cdnxJzw0/edit#gid=0) - [via](https://groups.google.com/forum/#!topic/plots-waterquality/fE0wrFDDPbs)
 * Stepper motors, rotary slip rings, etc.
-    * [Sanyo mini stepper motor](https://www.aliexpress.com/item/20PCS-New-Japan-Sanyo-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6mm-3/1650414322.html?spm=2114.search0104.3.228.EaNlsU)
-    * [Small stepper motor](https://www.aliexpress.com/item/20PCS-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6xH7mm-with-a-small-division/1648818572.html?spm=2114.search0104.3.71.EaNlsU) – [similar](https://www.aliexpress.com/item/NEW-10pcs-Japan-Nidec-Mini-stepper-motor-micro-stepper-motor-2-phase-4-wire-D6mm-stepping/1612405669.html?spm=2114.10010108.1000023.16.osnK7m)
-    * [Tiny stepper motor](https://www.aliexpress.com/item/The-newest-7MM-4-phase-2-wire-7mm-2-4-line-micro-screw-with-slipper-stepper/32445471313.html?spm=2114.search0104.3.201.FsGAYq)
-    * [NMB stepper motor](https://www.aliexpress.com/item/NEW-10pcs-NMB-3V-5V-DC-2-phase-4-wire-Micro-stepper-motor-step-angle-18/32312257155.html?spm=2114.search0104.3.1.y1htEm)
-
+    * [Sanyo mini stepper motor](https://www.aliexpress.com/item/20PCS-New-Japan-Sanyo-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6mm-3/1650414322.html)
+    * [Small stepper motor](https://www.aliexpress.com/item/20PCS-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6xH7mm-with-a-small-division/1648818572.html) – [similar](https://www.aliexpress.com/item/NEW-10pcs-Japan-Nidec-Mini-stepper-motor-micro-stepper-motor-2-phase-4-wire-D6mm-stepping/1612405669.html)
+    * [Tiny stepper motor](https://www.aliexpress.com/item/The-newest-7MM-4-phase-2-wire-7mm-2-4-line-micro-screw-with-slipper-stepper/32445471313.html)
+    * [NMB stepper motor](https://www.aliexpress.com/item/NEW-10pcs-NMB-3V-5V-DC-2-phase-4-wire-Micro-stepper-motor-step-angle-18/32312257155.html)
+    * [aperture motor](https://www.aliexpress.com/item/4-5MM-2-phase-4-wire-stepper-motor-for-digital-camera-62/32787232402.html)
 
 
 * [Biodegradable polymorph mouldable thermoplastic](https://www.coolcomponents.co.uk/en/polymorph-mouldable-plastic-250g.html?gclid=CLGi5avL49MCFQW3GwodD6EDcA)
