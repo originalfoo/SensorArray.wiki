@@ -230,6 +230,11 @@
 # Still pondering
 
 Not sure if initial version will have these as they are difficult to implement and/or power...
+### 24 GHz Radar
+
+* Like an omnidirectional PIR, but with radar, rage = ~4m
+* Can't "see" through glass
+* Useful for animal detection (but current options can't directionally locate)
 
 ### Binocular Fisheye Cloud Photogrammetry
 
@@ -246,6 +251,7 @@ Not sure if initial version will have these as they are difficult to implement a
 ### [Leaf Wetness](https://en.wikipedia.org/wiki/Leaf_wetness)
 
 * Sensors found so far are quite big (most the size and shape of a leaf, or bigger)
+* The whole concept of leaf wetness is borken. Instead of trying to make leaf-shaped sensors, there should be a standard (simple!) generic sensor (maybe with a few angles and textures) to measure evaporation, and then work out how that relates to different plants on a species by species basis.
 
 ### [Microwave proximity sensor](https://www.dfrobot.com/product-1403.html)
 
