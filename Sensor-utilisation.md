@@ -6,15 +6,17 @@ To reduce power consumption, they, and the circuits associated with them, need t
 
 * Bhangmeter
     * initial events last milliseconds = pretty much continual sensing
-    * photonic (TBC), x-ray (dosimeter), infrasound (barometer) are all used to detect initial events
+    * photonic (TBC), x-ray (dosimeter), infrasound (barometer/gyroscope) are all used to detect initial events
+    * soundmeter for other types of bang (thunder, etc) - see later.
 * Bolometer
     * depends what incident EM events we want to track
 * Dosimeter (cosmic ray and x-ray)
     * cosmic rays are rare thus need more extensive monitoring of detectors
     * x-ray needs monitoring for bhangmeter
 * Fulmenometer
-    * for early warning (IC and CC) the 777.4nm light sensor needs to be regularly checked (every couple of milliseconds?) - can an IRQ be triggered?
-    * sfefics also need continual monitoring, but hopefully handle via IRQ
+    * for early warning (IC and CC) the 777.4nm light sensor needs to be regularly checked (every couple of milliseconds?)
+    * sferics also need continual monitoring
+        * 💥 Use an [AMS AS3935](http://ams.com/eng/Products/Wireless-Connectivity/Wireless-Sensor-Connectivity/AS3935)
     * infrasound (barometer) and magnetometer can potentially be enabled once a storm is detected (see also: bhangmeter)
 * GPS
     * 1PPS RTC accuracy for TOF timestamping
