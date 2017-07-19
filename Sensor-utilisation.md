@@ -36,13 +36,15 @@ To reduce power consumption, they, and the circuits associated with them, need t
     * fallback seismometer would use barometer (infrasound) and accelerometer on main sensor array
     * could potentially have piezo vibration sensors trigger IRQ? (double up as power harvest)
     * remote seismometers outside scope of this wiki page; but see telemetry below
-* Sonorometer
-    * primarily to detect thunder ...once per second?
+* Soundmeter
+    * primarily to detect bangs, eg. thunder ...once per second?
+    * 💥 Use a [Vesper VM1010](http://vespermems.com/press/vesper-demonstrates-first-commercial-quiescent-sensing-mems-device-consumer-products/) as ultra-low power audio trigger to activate more advanced sensors
 * Telemetry
     * needs to be active to detect incoming packets from remote sensors
-    * also to handle BLE connections (beacons for example)
+    * also to handle BLE (beacons, mobile app, etc)
     * limit active listening to LoRa, BLE and XBee?
     * ...user must activate them via config; off by default
     * avoid active wifi/sigfox unless external power present
 * UV radiometer (sky facing)?
     * only if it's used to trigger other sensors?
+    * 💥 Use an [IDT ZOPT2201](https://www.idt.com/products/sensor-products/optical-sensors/zopt2201-digital-ambient-light-and-uv-energy-sensor) (UV+Ambient interrupts) and/or [ZOPT2202](https://www.idt.com/products/sensor-products/optical-sensors/zopt2202-digital-uva-uvb-light-sensor-ic) (only UV interrupt).
