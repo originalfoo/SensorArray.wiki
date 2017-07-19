@@ -14,6 +14,6 @@ This term is ambiguous, it could mean:
     * contains one or more components and/or detectors, and generally performs additional processing
     * eg: Fulmenometer processes optical, acoustic and electromagnetic data
 
-All provide metrics; either raw data and/or processed information. All can be singular or multiple. All are interrelated.
+All provide metrics; either raw data and/or processed information. All can be singular or multiple. All are interrelated. You opened a can of worms :)
 
 In general, when we say "Sensor", we are referring to the scientific instrument (as we've defined it above).
