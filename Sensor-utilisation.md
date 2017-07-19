@@ -5,11 +5,12 @@ To reduce power consumption, they, and the circuits associated with them, need t
 > Note: This list is incomplete.
 
 * Bhangmeter
-    * initial events last milliseconds = pretty much continual sensing
+    * initial events last milliseconds = always-on sensing
     * photonic (TBC), x-ray (dosimeter), infrasound (barometer/gyroscope) are all used to detect initial events
     * soundmeter for other types of bang (thunder, etc) - see later.
 * Bolometer
     * depends what incident EM events we want to track
+    * check every 5 mins?
 * Dosimeter (cosmic ray and x-ray)
     * cosmic rays are rare thus need more extensive monitoring of detectors
     * x-ray needs monitoring for bhangmeter
@@ -20,11 +21,15 @@ To reduce power consumption, they, and the circuits associated with them, need t
     * infrasound (barometer) and magnetometer can potentially be enabled once a storm is detected (see also: bhangmeter)
 * GPS
     * 1PPS RTC accuracy for TOF timestamping
-    * primarily used for for fulmenometer and/or bhangmeter
+    * primarily used for for fulmenometer/bhangmeter/soundmeter TOF
+    * fulmenometer could ignore initial sferics
+    * bhangmeter/soundmeter would still need very accurate timings though :/
 * Gyroscope
     * see: magnetometer
 * Heliophotometer
     * every 36 seconds during daylight
+    💥 Use an [IDT ZOPT2201](https://www.idt.com/products/sensor-products/optical-sensors/zopt2201-digital-ambient-light-and-uv-energy-sensor) (UV+Ambient interrupts)
+        * On IRQ, set the next thresholds = no need to check every 36 seconds :)
 * Magnetometer
     * need to determine what sort of things we want to detect
 * Pluviometer
