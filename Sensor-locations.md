@@ -115,7 +115,7 @@
     * ensure no incident sunlight from sky during sunrise/sunset
 * Scintillometer
     * TBC
-* Sonorometer
+* Soundmeter
     * one or several mics?
     * ideally ultrasound capable
     * barometer can be used for infrasound
