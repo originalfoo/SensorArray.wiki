@@ -12,6 +12,7 @@ Just random interesting stuff found along the way...
         * [PCBway](https://www.pcbway.com/)
         * [CircuitHub](https://circuithub.com/)
 * Speakers & Microphones
+    * [Mic that uses 3 µA in sleep mode](http://vespermems.com/press/vesper-demonstrates-first-commercial-quiescent-sensing-mems-device-consumer-products/) - could be really useful for audio trigger
     * [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
     * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
     * [IA-610 DSP MEMS microphone](http://www.eenewsanalog.com/news/mems-microphone-comes-open-dsp)
@@ -76,6 +77,8 @@ Just random interesting stuff found along the way...
     * [Loads of optical sensors](https://www.first-sensor.com/en/product-search/search-by-specs/index.html)
         * including [ionising radiation sensors](https://www.first-sensor.com/en/products/radiation-sensors/series-x-detectors-for-ionizing-radiation/) ([gamma detector](http://einstlab.web.fc2.com/Xdetector/detector.html) -> [gamma spectroscopy](http://einstlab.web.fc2.com/Gamma/spectroscopy.html))
         * [instructible](http://www.instructables.com/id/RadSense-An-Open-Rad-SolidState-Gamma-Detector/) ([alternate diode](http://www.instructables.com/id/Pocket-Photodiode-Geiger-Counter/))
+    * [Ambient light & UV sensor, with interrupts](https://www.idt.com/products/sensor-products/optical-sensors/zopt2201-digital-ambient-light-and-uv-energy-sensor)
+    * [god mode UVA/UVB sensor](https://www.idt.com/products/sensor-products/optical-sensors/zopt2202-digital-uva-uvb-light-sensor-ic) - very accurate, low power, UVA/UVB separately measured
 * Atmosphere & Particulate
     * [How to build test chamber for particle sensors](http://www.instructables.com/id/How-to-Build-a-Test-Chamber-for-Air-Particle-Senso/)
     * [Cheap open source PM sensor](http://www.instructables.com/id/How-to-Build-a-Portable-Accurate-Low-Cost-Open-Sou/)
@@ -153,3 +156,4 @@ Just random interesting stuff found along the way...
 * [optics modules](http://www.hamamatsu.com/jp/en/product/category/3100/4012/4182/index.html)
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
 * [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
+* [In-development gas sensor differentiates between VOCs](https://www.idt.com/video/uv-sensor-and-gas-sensor-demonstration-idt)
