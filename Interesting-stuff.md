@@ -95,7 +95,9 @@ Just random interesting stuff found along the way...
     * [Small stepper motor](https://www.aliexpress.com/item/20PCS-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6xH7mm-with-a-small-division/1648818572.html) – [similar](https://www.aliexpress.com/item/NEW-10pcs-Japan-Nidec-Mini-stepper-motor-micro-stepper-motor-2-phase-4-wire-D6mm-stepping/1612405669.html)
     * [Tiny stepper motor](https://www.aliexpress.com/item/The-newest-7MM-4-phase-2-wire-7mm-2-4-line-micro-screw-with-slipper-stepper/32445471313.html) – [another](https://www.aliexpress.com/item/200pcs-4-3mm-6mm-micro-DC-output-two-phase-stepper-motor-1-3mm-Division-pole-cameras/32790485322.html)
     * [NMB stepper motor](https://www.aliexpress.com/item/NEW-10pcs-NMB-3V-5V-DC-2-phase-4-wire-Micro-stepper-motor-step-angle-18/32312257155.html)
-    * [aperture motor](https://www.aliexpress.com/item/4-5MM-2-phase-4-wire-stepper-motor-for-digital-camera-62/32787232402.html)
+    * [5cm slider stepper motor](https://www.aliexpress.com/item/NEW-2pcs-Nidec-3V-6V-DC-2-phase-4-wire-Micro-stepper-motor-with-slider-dia15MM/32344180566.html)
+    * [1cm slider stepper motor](https://www.aliexpress.com/item/Hot-sale-20PCS-Nidec-3-5V-DC-4-Wire-2-Phase-stepper-motor-Dia-6mm-micro/32536011210.html)
+    * [aperture motor](https://www.aliexpress.com/item/4-5MM-2-phase-4-wire-stepper-motor-for-digital-camera-62/32787232402.html) - [another](https://www.aliexpress.com/item/New-Super-4MM-Digital-Camera-Stepper-Motor-With-Adjust-Aperture/32787105704.html)
 
 
 * [Biodegradable polymorph mouldable thermoplastic](https://www.coolcomponents.co.uk/en/polymorph-mouldable-plastic-250g.html?gclid=CLGi5avL49MCFQW3GwodD6EDcA)
