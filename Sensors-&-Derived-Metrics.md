@@ -183,7 +183,7 @@
     * [Alternative calculation](https://www.weather.gov/media/epz/wxcalc/wetBulbTdFromRh.pdf) (PDF)
     * [Code](https://www.easycalculation.com/weather/dewpoint-wetbulb-calculator.php)
 
-### [Sonorometer](https://en.wikipedia.org/wiki/Noise_dosimeter)
+### [Soundmeter](https://en.wikipedia.org/wiki/Noise_dosimeter)
 
 * Measures acoustic [noise pollution](https://en.wikipedia.org/wiki/Health_effects_from_noise)
 * A specialised [sound level meter](https://en.wikipedia.org/wiki/Sound_level_meter)
