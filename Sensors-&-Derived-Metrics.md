@@ -34,6 +34,7 @@
 ### [Bhangmeter](https://www.wikiwand.com/en/Bhangmeter)
 
 * Detects nuclear denotations (optical, x-ray, infrasound, etc)
+* We extend concept to detect anything that makes a bang (car backfire, lightning, gunshot...)
 
 ### [Bolometer](https://en.wikipedia.org/wiki/Bolometer)
 
