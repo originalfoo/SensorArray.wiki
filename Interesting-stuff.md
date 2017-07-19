@@ -68,7 +68,7 @@ Just random interesting stuff found along the way...
 * Ionising Radiation Sensors
     * [400µA SMD radiation sensor](http://www.teviso.com/en/products/radiation-sensor-rd3024.htm), and [older version](http://www.teviso.com/en/products/radiation-sensor-rd2014.htm)
     * [RadBit](https://www.hackster.io/stuthedew/radbit-d8bf96)
-    * D411S-20-D0010-V5.4 - Domino Neutron Detector 5.4
+    * [D411S-20-D0010](http://radectech.com/products/rdt-domino) - Neutron Detector
     * [UVA UVB light sensor MEMS](http://www.mouser.de/pdfdocs/veml60751.pdf)
     * [X-ray sensor](http://amptek.com/products/c-series-low-energy-x-ray-windows/)
     * [Kearny Fallout Meter](http://www.oism.org/nwss/s73p938.htm)
