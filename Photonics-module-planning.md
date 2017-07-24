@@ -1,11 +1,16 @@
 ## Casing
 
+Must be hermetically sealed with space for silica gel bag.
+
 * Optically transparent dome
     * Hydrophobic coating on outside
 * White ASA plastic sheath (affix dome to base)
-    * Might have some slots cut in it for sensors on outer rim
+    * Rubber seal at bottom, presses down on dome lip
+    * Some slots cut in it for sensors on outer rim
     * Might have some solar cells?
 * White ASA plastic base
+    * Rubber seal at top, dome lip rests on it
+    * Wires need routing through bottom to module below; must be hermetically sealed
 
 ## PCBs
 
@@ -15,6 +20,7 @@
     * Solar cells and some sensors on top
     * Circuitry for camera underneath (and possibly some additional solar cells if possible)
 * Camera board - hyperspectral camera (and possibly FPGA on reverse?)
+* Heliotrope controller - controls stepper motors
 
 ## Mechanical
 
