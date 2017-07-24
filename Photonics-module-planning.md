@@ -1,12 +1,34 @@
-## Overview
+## Casing
 
-The module casing consists of an optically transparent dome (plastic or glass?) and a (white?) plastic base.
+* Optically transparent dome
+    * Hydrophobic coating on outside
+* White ASA plastic sheath (affix dome to base)
+    * Might have some slots cut in it for sensors on outer rim
+    * Might have some solar cells?
+* White ASA plastic base
 
-A static PCB ring ("outer rim") exists around the inside of the dome (or base?); it contains static electronic components and, likely, mounted motor for the heliotrope rotation.
+## PCBs
 
-The heliotrope consists of two motors (rotation and tilt) and a circular platter. The platter can be rotated full 360º and tilted between 0º (horizontal) and 90º (vertical). This allows the contained photonics to be pointed at the sun, horizon, etc.
+* Outer rim - a ring around the inside of the dome
+    * Contains fixed-position sensors (which must be long-term UV stable)
+* Heliotropic platter - circular disc that sits on top of heliotrope
+    * Solar cells and some sensors on top
+    * Circuitry for camera underneath (and possibly some additional solar cells if possible)
+* Camera board - hyperspectral camera (and possibly FPGA on reverse?)
 
-> If the platter could be titled more than 90º, the back of the platter (likely white) could be pointed at the sun during very hot days to reflect heat out of the photonics module. Wiring would be a PITA, although there are ways of handling such issues.
+## Mechanical
+
+The heliotrope consists of three motors (pan, tilt, pedestal) to rotate the platter that is fixed on top of it:
+
+* Pan: 360º – maybe little more?
+    * Must not continually rotate; prevent wires over-twisting
+* Tilt: -45º to +90º
+    * -45º to 0º – angle main solar cells at sky
+    * 0º – resting position; horizontal
+    * 0º to 90º – for camera work
+* Pedestal: 0mm to ??mm
+    * 0mm – platter level with outer rim; camera in rest position; protects from longterm UV
+    * ??mm - camera has clear view of horizon
 
 ## Components
 
