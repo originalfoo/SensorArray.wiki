@@ -161,3 +161,4 @@ Just random interesting stuff found along the way...
 * [SMT RF Filters](http://www.avx.com/products/rfmicrowave/filters/)
 * [ESD protection](http://www.avx.com/products/ceramic-capacitors/surface-mount/esd-safe-mlc-chips/)
 * [Tiny solenoids (fluid pumps)](https://www.first-sensor.com/en/products/other-products/miniature-solenoid-valves/), [more](https://www.first-sensor.com/en/products/other-products/highly-media-resistant-solenoid-valves/), [miniature pumps](https://www.first-sensor.com/en/products/other-products/miniature-diaphragm-pumps/)
+* [Optical O2 sensor, calibrated](https://www.first-sensor.com/en/products/other-products/oxygen-sensors/xyo/)
