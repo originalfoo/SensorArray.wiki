@@ -157,3 +157,6 @@ Just random interesting stuff found along the way...
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
 * [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
 * [In-development gas sensor differentiates between VOCs](https://www.idt.com/video/uv-sensor-and-gas-sensor-demonstration-idt)
+* [Connectors](http://www.avx.com/products/connectors/)
+* [SMT RF Filters](http://www.avx.com/products/rfmicrowave/filters/)
+* [ESD protection](http://www.avx.com/products/ceramic-capacitors/surface-mount/esd-safe-mlc-chips/)
