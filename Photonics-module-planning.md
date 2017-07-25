@@ -17,6 +17,7 @@ Must be hermetically sealed with space for silica gel bag.
 * Outer rim - a ring around the inside of the dome
     * Contains fixed-position sensors (which must be long-term UV stable)
 * Heliotropic platter - circular disc that sits on top of heliotrope
+    * Possibly aluminium
     * Solar cells and some sensors on top
     * Circuitry for camera underneath (and possibly some additional solar cells if possible)
 * Camera board - hyperspectral camera (and possibly FPGA on reverse?)
@@ -40,19 +41,24 @@ The heliotrope consists of three motors (pan, tilt, pedestal) to rotate the plat
 
 Outer rim:
 
-* pyro sensors x 4 (or more?)
+* pyro sensors
     * fire detection (flagrometer) -- note: might be moved to ground-facing module
+* other sensors
     * lightning detection (fulmenometer)
     * detonation detection (bhangmeter)
     * could detection (oktameter)
 * Rainlight sensor
-    * qualitative light & rain (pluviometer)
-* IR LEDs x ?
+* Ambient/UV
+* UVA/UVB
+* LEDs: IR, Vis
 * Rangefinder -- might need to go on heliotropic platter
-* White LEDs x ?
-* UV LEDs x ?
 
 Heliotropic platter:
+
+* Top - 2-4 x solar cells
+* Bottom - ?
+
+Camera board:
 
 * Hyperspectral camera
     * twilight - diluculumphotometer
@@ -63,5 +69,9 @@ Heliotropic platter:
     * pyranometer -- potentially a separate sensor on outer rim?
     * pyrheliometer -- might need collimator?
     * thermograph
-* UV sensors (if not feasible on camera)
-    * UV radiometer -- potentially a separate sensor on outer rim?
+
+Heliotrope controller:
+
+ * Might be merged in to platter?
+ * 3+ Stepper motor controllers (at least 12 wires)
+ * Probably want optical feedback for micro-adjustments whilst solar harvesting
