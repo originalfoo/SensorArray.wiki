@@ -44,6 +44,10 @@ The heliotrope consists of three motors (pan, tilt, pedestal) to rotate the plat
     * 0mm – platter level with outer rim; camera in rest position; protects from longterm UV
     * ??mm - camera has clear view of horizon
 
+If optional lenses are implemented, additional motors will be required for those.
+
+If zoom feature is implemented, one tiny motor will be required for that.
+
 ## Components
 
 Outer rim:
