@@ -23,6 +23,13 @@ Must be hermetically sealed with space for silica gel bag.
 * Camera board - hyperspectral camera (and possibly FPGA on reverse?)
 * Heliotrope controller - controls stepper motors
 
+## Harvesting
+
+* Solar cells on heliotropic platter
+* Potentially solar cells on plastic sheath
+* Potentially any inactive LEDs and sensors
+* Potentially peltier/seebeck device (if required for cooling module, when not in use)
+
 ## Mechanical
 
 The heliotrope consists of three motors (pan, tilt, pedestal) to rotate the platter that is fixed on top of it:
