@@ -21,7 +21,7 @@ Must be hermetically sealed with space for silica gel bag.
     * Solar cells and some sensors on top
     * Circuitry for camera underneath (and possibly some additional solar cells if possible)
 * Camera board - hyperspectral camera (and possibly FPGA on reverse?)
-* Heliotrope controller - controls stepper motors
+* Heliotrope controller - controls stepper motors; might be merge in to platter
 
 ## Harvesting
 
