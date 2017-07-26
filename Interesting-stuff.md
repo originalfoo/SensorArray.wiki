@@ -41,9 +41,12 @@ Just random interesting stuff found along the way...
     * [Tiny radar sensors ~4m range](https://www.youtube.com/watch?v=9WiJJgIi3W0)
     * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
     * [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
-    * [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip)
+    * [Time of Flight Sensor](https://www.melexis.com/en/product/MLX75023/Automotive-QVGA-Time-of-Flight-Sensor) and [processor](https://www.melexis.com/en/product/MLX75123/ToF-Companion-Chip) ([€3490 according to this](http://www.systemplus.fr/reverse-costing-reports/melexis-time-of-flight-imager-for-automotive-applications/))
+    * [Similar from TI](http://www.systemplus.fr/reverse-costing-reports/texas-instruments-time-of-flight-image-sensor-for-industrial-applications/) (same sort of price)
     * God-mode [proximity sensors](http://www.st.com/en/imaging-and-photonics-solutions/proximity-sensors.html?querycriteria=productId=SC1934)
+    * [Computer vision obstacle avoid camera for drones](https://www.youtube.com/watch?v=pAI_ZJOD7zQ)
 * Cameras, Imaging, Spectrometer
+    * [Insane multicamera for phones](https://light.co/)
     * [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
     * [IMEC hyperspectral imaging](https://www.imec-int.com/en/hyperspectral-imaging)
     * [FIR sensor array](https://www.melexis.com/en/product/MLX90640/Far-Infrared-Thermal-Sensor-Array)
@@ -52,6 +55,7 @@ Just random interesting stuff found along the way...
     * [mini spectrometers, etc](http://www.hamamatsu.com/jp/en/product/category/5001/index.html)
     * [hyperspectral CCD; 165 to 1100 nm](http://www.hamamatsu.com/jp/en/product/new/S12101/index.html)
     * [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
+    * [PARC hyperspectral](http://www.parc.com/publication/3576/hyperspectral-imaging-technology.html)
     * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
     * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
     * [SPM64](https://www.espros.com/photonics/spm64/) - 387 – 903 nm, 776 – 1064 nm
@@ -79,6 +83,7 @@ Just random interesting stuff found along the way...
         * [instructible](http://www.instructables.com/id/RadSense-An-Open-Rad-SolidState-Gamma-Detector/) ([alternate diode](http://www.instructables.com/id/Pocket-Photodiode-Geiger-Counter/))
     * [Ambient light & UV sensor, with interrupts](https://www.idt.com/products/sensor-products/optical-sensors/zopt2201-digital-ambient-light-and-uv-energy-sensor)
     * [god mode UVA/UVB sensor](https://www.idt.com/products/sensor-products/optical-sensors/zopt2202-digital-uva-uvb-light-sensor-ic) - very accurate, low power, UVA/UVB separately measured
+    * [SWIR from Princeton IR](http://www.princetonirtech.com/products/pirt1280a1-12)
 * Atmosphere & Particulate
     * [How to build test chamber for particle sensors](http://www.instructables.com/id/How-to-Build-a-Test-Chamber-for-Air-Particle-Senso/)
     * [Cheap open source PM sensor](http://www.instructables.com/id/How-to-Build-a-Portable-Accurate-Low-Cost-Open-Sou/)
