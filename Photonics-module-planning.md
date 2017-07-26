@@ -4,6 +4,7 @@ Must be hermetically sealed with space for silica gel bag.
 
 * Optically transparent dome
     * Hydrophobic coating on outside
+    * Must be lightweight (for drone use) but strong enough to withstand hailstone or similar impacts
 * White ASA plastic sheath (affix dome to base)
     * Rubber seal at bottom, presses down on dome lip
     * Some slots cut in it for sensors on outer rim
