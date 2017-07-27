@@ -137,6 +137,7 @@
 ### [Infragrammeter](https://infragram.org/)
 
 * Replaces red channel of normal photo with NIR
+    * Why not replace green channel? That way, the greener a plant, the more growth. ;)
 * Shows plant growth easily ([video](https://www.youtube.com/watch?v=ZVbC3UxlX8c))
 
 ### Magnetometer (3-axis)
