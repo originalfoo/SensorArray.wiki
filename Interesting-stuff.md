@@ -85,9 +85,11 @@ Just random interesting stuff found along the way...
 * [Infragrams](http://infragram.org/) - track plant photosyntesis
 * [SWIR from Princeton IR](http://www.princetonirtech.com/products/pirt1280a1-12)
 * [Airborne VSWIR forest spectrometry](http://physicscentral.com/explore/action/imaging-forests.cfm)
+* [TCS3200-DB Color Sensor](https://www.antratek.com/tcs3200-color-sensor) - overly expensive, but mainly listing here because it has a collimating lens which might merit further investigation
 
 ## Ionising Radiation Sensors
 
+* [OS radiation sensor](https://apollo.open-resource.org/lab:pigi) - very interesting ion trace chart
 * [400µA SMD radiation sensor](http://www.teviso.com/en/products/radiation-sensor-rd3024.htm), and [older version](http://www.teviso.com/en/products/radiation-sensor-rd2014.htm)
 * [RadBit](https://www.hackster.io/stuthedew/radbit-d8bf96)
 * [D411S-20-D0010](http://radectech.com/products/rdt-domino) - Neutron Detector
