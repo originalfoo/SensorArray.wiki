@@ -35,6 +35,7 @@ Just random interesting stuff found along the way...
 * [PV harvester on a chip](http://www.sol-chip.com/product.asp) - note: apartheid regime
 * [Murata super-cap type things](https://hackaday.io/project/20523-sun-self-sustained-ultralow-power-node/log/56428-comparing-supercapacitor-with-small-energy-devices-from-murata)
 * [Power a motor from an LED!](http://hackaday.com/2017/03/21/tiny-electric-motor-runs-on-power-from-an-led/)
+* [Solar MPPT](http://hackaday.com/2017/03/17/are-you-down-with-mppt-yeah-you-know-me/)
 
 ## Communications
 
@@ -118,10 +119,21 @@ Just random interesting stuff found along the way...
 * [Calculate cloud base from dew point](http://www.answers.com/Q/How_to_calculate_cloud_size_and_height_from_the_ground)
 * [Calculate dew point](http://iridl.ldeo.columbia.edu/dochelp/QA/Basic/dewpoint.html)
 * [Cloud photogrammetry](http://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/beekmans16acp.pdf), [another](http://romps.berkeley.edu/2011/velocity/11velocity.pdf), [forecasting](http://www.mdpi.com/2071-1050/9/4/482)
+* [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
+* [DustDuino](https://publiclab.org/wiki/dustduino) - air particulate
+* [Air column monitor](https://publiclab.org/wiki/air-column-monitor) - wind speed, particulate, VOCs etc
+* [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
+* [In-development gas sensor differentiates between VOCs](https://www.idt.com/video/uv-sensor-and-gas-sensor-demonstration-idt)
 
-## Water quality
+## Water
 
 * [List of sensors](https://docs.google.com/spreadsheets/d/1UwjRqU8kHTwEcnDdO2Zxkr8zkFkaGfyePJ-cdnxJzw0/edit#gid=0) - [via](https://groups.google.com/forum/#!topic/plots-waterquality/fE0wrFDDPbs)
+* [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
+* [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
+* [Environmental water monitoring](http://makezine.com/2012/03/29/environmental-monitoring-with-arduino-goes-to-the-gowanus-canal/)
+* [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
+* [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
+* [Water-saving irrigation system](http://hackaday.com/2015/12/11/vinduino-full-irrigation-with-25-less-water/)
 
 ## Stepper motors, rotary slip rings, etc.
 
@@ -142,9 +154,6 @@ Just random interesting stuff found along the way...
 * [Seismic sensor](http://www.eenewsanalog.com/news/seismic-sensor-only-98x109mm-draws-90-microa-standby)
 * [Signal conditioning circuit](http://www.instructables.com/id/Analog-Sensor-Signal-Conditioning-Circuit/)
 * [Calibrating magnetometers](http://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/)
-* [Water usage sensor](http://www.instructables.com/id/Save-The-World-One-Drop-At-A-Time/) - includes mesh networking
-* [Determine type of liquid using pressure sensor](http://www.instructables.com/id/Inline-Digital-Hydrometer/)
-* [Environmental water monitoring](http://makezine.com/2012/03/29/environmental-monitoring-with-arduino-goes-to-the-gowanus-canal/)
 * [Detect illegal logging with cellphones](http://makezine.com/2014/07/25/turn-your-old-cell-phones-into-diy-environmental-listening-devices-to-stop-illegal-logging/)
 * [Wallabot](https://walabot.com/) - radar that can see through walls
 * [Open plane tracking db](https://www.adsbexchange.com/)
@@ -153,12 +162,7 @@ Just random interesting stuff found along the way...
 * [eInk FPGA controller](https://hackaday.io/project/21168-fpga-eink-controller)
 * [Using Google Soli for Object Classification](http://sachi.cs.st-andrews.ac.uk/research/interaction/radarcat-exploits-googles-soli-radar-sensor-for-object-and-material-recognition/) - could it be used as a disdrometer?
 * [Plot.ly](https://plot.ly/) - a nice-looking wrapper for D3 charts
-* [Riffle](https://publiclab.org/wiki/conductivity_sensing) - open source water sensors
-* [Particle sensing notes](https://publiclab.org/wiki/particle-sensing)
-* [DustDuino](https://publiclab.org/wiki/dustduino) - air particulate
-* [Air column monitor](https://publiclab.org/wiki/air-column-monitor) - wind speed, particulate, VOCs etc
 * [Heated-wire anemometer](https://moderndevice.com/product/wind-sensor-rev-p/) ([update](https://moderndevice.com/product/wind-sensor-rev-p/))
-* [Non-contact water detector works through walls](https://www.aliexpress.com/store/product/Water-Level-Switch-Contactless-Liquid-Level-Detector-Outer-Adhering-Type-Level-Sensor-PNP-Output-Interface-Model/410640_32623722632.html) (XKC-Y25-T12V)
 * [Calibrating sensors](https://learn.adafruit.com/calibrating-sensors)
 * [Opensource Tricorder](http://www.tricorderproject.org/)
 * [Weather instruments](http://skywatch.colorado.edu/instrument.html)
@@ -167,7 +171,6 @@ Just random interesting stuff found along the way...
 * [Laser scanning microscope](http://hackaday.com/2017/02/15/speakers-make-a-laser-scanning-microscope/)
 * [I2C address changer](http://hackaday.com/2017/02/17/ltc4316-is-the-i2c-babelfish/)
 * [Backscatter radio soil sensor network](http://hackaday.com/2017/03/03/using-backscatter-radio-for-a-soil-sensor-network/)
-* [Water-saving irrigation system](http://hackaday.com/2015/12/11/vinduino-full-irrigation-with-25-less-water/)
 * [Nice wall-mounted weather display](http://hackaday.com/2017/03/04/see-the-weather-at-a-glance-with-this-wifi-wall-mounted-display/)
 * [Wake on PIR](http://hackaday.com/2017/03/05/wake-up-the-cat-came-back/)
 * [Save ESP8266 RAM with PROGMEM](http://hackaday.com/2017/03/10/save-esp8266-ram-with-progmem/)
@@ -178,7 +181,6 @@ Just random interesting stuff found along the way...
 * [Aliasing sensor signals](http://hackaday.com/2017/03/23/say-it-with-me-aliasing/)
 * [Negative resistance Tunnel diodes](http://hackaday.com/2017/03/21/negative-resistance-it-shouldnt-make-sense/)
 * [Photo tachometer](http://hackaday.com/2017/03/17/how-to-use-a-photo-tachometer/)
-* [Solar MPPT](http://hackaday.com/2017/03/17/are-you-down-with-mppt-yeah-you-know-me/)
 * [Pulse Oximeter](http://hackaday.com/2017/03/11/pulse-oximeter-is-a-lot-of-work/)
 * [Parallel port / USB converter](http://hackaday.com/2017/05/05/converting-parallel-port-cncs-to-usb/)
 * [Omron Mains Switches](http://www.omron.com/ecb/products/pdf/en-a8gs.pdf) - manual on/off, but also can be turned off via 5V pulse
@@ -187,8 +189,6 @@ Just random interesting stuff found along the way...
 * [MEMS mirror](http://www.hamamatsu.com/jp/en/product/category/3200/4017/S12237-03P/index.html)
 * [optics modules](http://www.hamamatsu.com/jp/en/product/category/3100/4012/4182/index.html)
 * [proximity, colour, pixel](http://www.hamamatsu.com/jp/en/product/category/3100/4006/4177/index.html)
-* [IR1011](http://www.akm.com/akm/en/product/datasheet1/?partno=IR1011), [AK9710](http://www.akm.com/akm/en/product/detail/0060/) CO2
-* [In-development gas sensor differentiates between VOCs](https://www.idt.com/video/uv-sensor-and-gas-sensor-demonstration-idt)
 * [Connectors](http://www.avx.com/products/connectors/)
 * [SMT RF Filters](http://www.avx.com/products/rfmicrowave/filters/)
 * [ESD protection](http://www.avx.com/products/ceramic-capacitors/surface-mount/esd-safe-mlc-chips/)
