@@ -1,3 +1,9 @@
+## Risks
+
+* Hyperspectral camera could be prohibitively expensive
+* Heliotrope could be unreliable
+* Hermetic sealing means there's no easy way to vent excess heat
+
 ## Casing
 
 Must be hermetically sealed with space for silica gel bag.
