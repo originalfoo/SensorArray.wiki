@@ -50,6 +50,7 @@ Just random interesting stuff found along the way...
 
 ## Distance & Mapping
 
+* [Sonar](http://www.robot-electronics.co.uk/products/sensors/ultrasonics/srf485wpr.html)
 * [Tiny radar sensors ~4m range](https://www.youtube.com/watch?v=9WiJJgIi3W0)
 * [Leaflet velocity overlay](https://github.com/danwild/leaflet-velocity)
 * [Drone LIDAR 20m](http://www.eenewsanalog.com/news/85x85x45mm-lidar-module-targets-drones)
