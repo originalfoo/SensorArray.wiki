@@ -27,8 +27,10 @@ Must be hermetically sealed with space for silica gel bag.
 * Heliotropic platter - circular disc that sits on top of heliotrope
     * Possibly aluminium
     * Solar cells and some sensors on top
-    * Circuitry for camera underneath (and possibly some additional solar cells if possible)
-* Camera board - hyperspectral camera (and possibly FPGA on reverse?)
+    * Circuitry for camera underneath + more solar cells
+* Camera board
+    * hyperspectral camera
+    * possibly FPGA on reverse?)
 * Heliotrope controller - controls stepper motors; might be merge in to platter
 
 ## Harvesting
@@ -58,39 +60,53 @@ If zoom feature is implemented, one tiny motor will be required for that.
 
 ## Components
 
-Outer rim:
+Outer rim top:
 
-* pyro sensors
-    * fire detection (flagrometer) -- note: might be moved to ground-facing module
-* other sensors
-    * lightning detection (fulmenometer)
-    * detonation detection (bhangmeter)
-    * could detection (oktameter)
+* fire detection (flagrometer)
+* lightning detection (fulmenometer)
+* detonation detection (bhangmeter)
+* could detection (oktameter)
 * Rainlight sensor
 * Ambient/UV
 * UVA/UVB
 * LEDs: IR, Vis
-* Rangefinder -- might need to go on heliotropic platter
 
-Heliotropic platter:
+Outer rim bottom:
 
-* Top - 2-4 x solar cells
-* Bottom - ?
+* Micro UX2 connector
 
-Camera board:
+Heliotropic platter top:
+
+* 2-4 x solar cells
+* 3 x directional light sensors? (to allow auto-adjust when solar harvesting)
+* pyranometer (GHI)
+
+Heliotropic platter bottom:
+
+* Connector for camera board
+* Possibly heliotrope controller (see later)?
+* Possibly interim energy storage?
+
+Camera board front:
 
 * Hyperspectral camera
-    * twilight - diluculumphotometer
+    * diluculumphotometer (twilight photometer)
     * heliophotometer -- potentially a separate sensor on outer rim?
     * heliospectrometer
     * infragrammeter
     * nitorometer
-    * pyranometer -- potentially a separate sensor on outer rim?
-    * pyrheliometer -- might need collimator?
     * thermograph
+    * sunphotometer / Solar Spectral Flux Radiometer
+* pyrheliometer (DNI with collimator)
+* Rangefinder
+
+Camera board back:
+
+* Possibly FPGA?
+* Connector socket?
 
 Heliotrope controller:
 
- * Might be merged in to platter?
+ * Might be merged in to platter (bottom side)?
  * 3+ Stepper motor controllers (at least 12 wires)
  * Probably want optical feedback for micro-adjustments whilst solar harvesting
