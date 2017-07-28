@@ -1,6 +1,6 @@
 Welcome to the SensorArray wiki!
 
-* [[Sensors & Derived Metrics]]
-    * [[Sensor Locations]]
+* [[Instruments]]
+    * [[Instrument Locations]]
 
 More in the sidebar.
