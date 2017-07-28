@@ -2,6 +2,7 @@
 
 * Hyperspectral camera could be prohibitively expensive
 * Heliotrope could be unreliable
+* Heliotrope motors might consume far too much power
 * Hermetic sealing means there's no easy way to vent excess heat
 
 ## Casing
