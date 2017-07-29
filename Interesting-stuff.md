@@ -1,6 +1,6 @@
 Just random interesting stuff found along the way...
 
-* [Huge list of sensors with links](https://www.thethingsnetwork.org/forum/t/big-diy-sensor-topic/2600)
+* [Huge list of sensors with links](https://www.thethingsnetwork.org/forum/t/big-diy-sensor-topic/2600), [another fairly good resource](http://www.isweek.com/wholesale/sensors-transmitters_11)
 
 ## Hydrophobic sprays and filters
 
