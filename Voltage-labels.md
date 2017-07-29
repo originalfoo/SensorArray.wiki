@@ -77,8 +77,12 @@ For more detailed info, see [wikipedia](https://www.wikiwand.com/en/IC_power-sup
 
 ## 3V3, VBATT, VUSB, etc?
 
-* `3V3` = 3V supply
+* `3V3` = 3.3V supply
 * `GND` = common, ground
 * `VBATT` = supply from a battery
 * `VUSB` = supply to/from USB; in our case it's always from USB
 * `VREF` = reference voltage
+
+## Energy harvesting
+
+TBC
