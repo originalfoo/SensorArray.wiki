@@ -197,3 +197,4 @@ Just random interesting stuff found along the way...
 * [Tiny solenoids (fluid pumps)](https://www.first-sensor.com/en/products/other-products/miniature-solenoid-valves/), [more](https://www.first-sensor.com/en/products/other-products/highly-media-resistant-solenoid-valves/), [miniature pumps](https://www.first-sensor.com/en/products/other-products/miniature-diaphragm-pumps/)
 * [Tiny MP3 player from SD card](https://www.banggood.com/DFPlayer-Mini-MP3-Player-Module-For-Arduino-p-969191.html?rmmds=category)
 * [Decent HCI switches, buttons, joysticks](http://www.apem.com/uk/16-boutons-poussoirs), [more, including some insane sliders](http://www.ledswitches.co.uk/panel-mount-switches/metal-switches.html), [vast array of switches](http://www.ckswitches.com/products/switches/)
+* [Karnaugh Map Simplification](https://www.allaboutcircuits.com/technical-articles/karnaugh-map-boolean-algebraic-simplification-technique/) - one of the few useful things I learnt at college!
