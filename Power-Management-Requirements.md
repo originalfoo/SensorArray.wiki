@@ -2,11 +2,17 @@
 
 * Harvesting:
     * Solar cells
+        * SPV1040
+        * SPV1050
     * Seebeck TEGs
+        * SPV1050
     * Piezo elements
     * LEDs
 * External:
     * USB-C and USB-PD
+        * [STUSB4710](http://www.st.com/content/st_com/en/products/interfaces-and-transceivers/usb/usb-type-c-and-power-delivery/stusb4710.html)
+    * PoE
+        * PM8800A
     * Battery
 
 ## Internal storage
@@ -21,3 +27,7 @@ When external power is available, it should be used in preference to internal st
 * Ability to enable/disable circuit branches ideally via I2C
 * Method for handing brownouts and blackouts
 * Prioritisation, scheduling/triggering of sensor events
+
+## Other stuff
+
+* STEF033 - eFuse
