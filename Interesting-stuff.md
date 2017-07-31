@@ -74,8 +74,11 @@ Just random interesting stuff found along the way...
 * [Hi-res thermal imaging sensors](https://www.ulis-ir.com/catalog/thermal-image-sensor.html)
 * [Mobile phone based spectrometer](http://www.sciencedirect.com/science/article/pii/S0925400516311911) - Hue values FTW
 * [mini spectrometers, etc](http://www.hamamatsu.com/jp/en/product/category/5001/index.html)
+* [dev: hyperspectral; UV/VIS/IR](https://compoundsemiconductor.net/article/101863/Researchers_Combine_Quantum_Dots_Grapheme_And_CMOS_To) – likely to be inexpensive
+* [hyperspectral; various](http://www.headwallphotonics.com/hyperspectral) – headwall
 * [hyperspectral CCD; 165 to 1100 nm](http://www.hamamatsu.com/jp/en/product/new/S12101/index.html)
-* [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) - note: apartheid regime
+* [Hyperspectral MEMS camera](http://www.unispectral.com/how-it-works/) – note: apartheid regime
+* [hyperspectral; 400 to 1000 nm](https://surfaceoptics.com/products/hyperspectral-imaging/soc710-portable-hyperspectral-camera/) - surface optics
 * [PARC hyperspectral](http://www.parc.com/publication/3576/hyperspectral-imaging-technology.html)
 * [C12666MA](https://www.hamamatsu.com/us/en/C12666MA.html) - 340 to 780 nm (~$300)
 * [C12880MA](https://www.hamamatsu.com/us/en/C12880MA.html) - 340 to 850 nm (~$300)
