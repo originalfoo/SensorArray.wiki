@@ -18,8 +18,10 @@ Just random interesting stuff found along the way...
     * [PCBway](https://www.pcbway.com/)
     * [CircuitHub](https://circuithub.com/)
 
-## Speakers & Microphones
+## Speakers, Microphones, Audio
 
+* [Speech synthesis](http://www.lapis-semi.com/en/semicon/speech/index.html)
+* [Tiny MP3 player from SD card](https://www.banggood.com/DFPlayer-Mini-MP3-Player-Module-For-Arduino-p-969191.html?rmmds=category)
 * [Mic that uses 3 µA in sleep mode](http://vespermems.com/press/vesper-demonstrates-first-commercial-quiescent-sensing-mems-device-consumer-products/) - could be really useful for audio trigger
 * [Various speakers](http://www.cui.com/products/product/searchbypartialmatch?partnumber=cds)
 * [MEMS microspeakers](http://www.usound.com/technology.html) - potential use for siren feature
@@ -195,6 +197,5 @@ Just random interesting stuff found along the way...
 * [SMT RF Filters](http://www.avx.com/products/rfmicrowave/filters/)
 * [ESD protection](http://www.avx.com/products/ceramic-capacitors/surface-mount/esd-safe-mlc-chips/)
 * [Tiny solenoids (fluid pumps)](https://www.first-sensor.com/en/products/other-products/miniature-solenoid-valves/), [more](https://www.first-sensor.com/en/products/other-products/highly-media-resistant-solenoid-valves/), [miniature pumps](https://www.first-sensor.com/en/products/other-products/miniature-diaphragm-pumps/)
-* [Tiny MP3 player from SD card](https://www.banggood.com/DFPlayer-Mini-MP3-Player-Module-For-Arduino-p-969191.html?rmmds=category)
 * [Decent HCI switches, buttons, joysticks](http://www.apem.com/uk/16-boutons-poussoirs), [more, including some insane sliders](http://www.ledswitches.co.uk/panel-mount-switches/metal-switches.html), [vast array of switches](http://www.ckswitches.com/products/switches/)
 * [Karnaugh Map Simplification](https://www.allaboutcircuits.com/technical-articles/karnaugh-map-boolean-algebraic-simplification-technique/) - one of the few useful things I learnt at college!
