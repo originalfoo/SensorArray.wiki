@@ -66,6 +66,7 @@ Just random interesting stuff found along the way...
 
 ## Cameras, Imaging, Spectrometer
 
+* [IR array](http://www.lapis-semi.com/en/semicon/sensor/ir-sensor.html)
 * [Insane multicamera for phones](https://light.co/)
 * [Basics of Thermal Imaging](http://www.instructables.com/id/Basics-of-Thermal-Imaging/)
 * [IMEC hyperspectral imaging](https://www.imec-int.com/en/hyperspectral-imaging)
