@@ -14,6 +14,7 @@ Just random interesting stuff found along the way...
 ## PCB & Fabrication
 
 * [OSH PCB printing](https://oshpark.com/) - upload design, anyone can get them printed
+* [pcbs.io](https://pcbs.io/) - similar to OSH above
 * PCB printing & assembly:
     * [PCBway](https://www.pcbway.com/)
     * [CircuitHub](https://circuithub.com/)
