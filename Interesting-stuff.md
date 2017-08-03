@@ -147,6 +147,7 @@ Just random interesting stuff found along the way...
 
 ## Stepper motors, rotary slip rings, etc.
 
+* [Hitec nano servo](https://www.sparkfun.com/products/11882), and [with built-in driver circuit](https://www.sparkfun.com/products/14210)
 * [Sanyo mini stepper motor](https://www.aliexpress.com/item/20PCS-New-Japan-Sanyo-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6mm-3/1650414322.html)
 * [Small stepper motor](https://www.aliexpress.com/item/20PCS-4-Wire-2-Phase-Mimi-stepper-motor-micro-stepper-motor-D6xH7mm-with-a-small-division/1648818572.html) – [similar](https://www.aliexpress.com/item/NEW-10pcs-Japan-Nidec-Mini-stepper-motor-micro-stepper-motor-2-phase-4-wire-D6mm-stepping/1612405669.html)
 * [Tiny stepper motor](https://www.aliexpress.com/item/The-newest-7MM-4-phase-2-wire-7mm-2-4-line-micro-screw-with-slipper-stepper/32445471313.html) – [another](https://www.aliexpress.com/item/200pcs-4-3mm-6mm-micro-DC-output-two-phase-stepper-motor-1-3mm-Division-pole-cameras/32790485322.html)
@@ -205,3 +206,4 @@ Just random interesting stuff found along the way...
 * [Tiny solenoids (fluid pumps)](https://www.first-sensor.com/en/products/other-products/miniature-solenoid-valves/), [more](https://www.first-sensor.com/en/products/other-products/highly-media-resistant-solenoid-valves/), [miniature pumps](https://www.first-sensor.com/en/products/other-products/miniature-diaphragm-pumps/)
 * [Decent HCI switches, buttons, joysticks](http://www.apem.com/uk/16-boutons-poussoirs), [more, including some insane sliders](http://www.ledswitches.co.uk/panel-mount-switches/metal-switches.html), [vast array of switches](http://www.ckswitches.com/products/switches/)
 * [Karnaugh Map Simplification](https://www.allaboutcircuits.com/technical-articles/karnaugh-map-boolean-algebraic-simplification-technique/) - one of the few useful things I learnt at college!
+* [Robot stuff](http://www.robotshop.com/uk/)
