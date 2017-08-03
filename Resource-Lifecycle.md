@@ -76,6 +76,10 @@ Find alternate uses for a component, particularly if it can't be used for its or
 
 What happens to components to components which are no longer usable?
 
+### Retain
+
+Try storing the thing until it can be reused, repaired, or more adequately recycled.
+
 ### Recycle
 
 > Recycling often involves large amounts of energy and chemicals and is thus not a silver bullet for processing waste materials.
