@@ -207,4 +207,4 @@ Just random interesting stuff found along the way...
 * [Decent HCI switches, buttons, joysticks](http://www.apem.com/uk/16-boutons-poussoirs), [more, including some insane sliders](http://www.ledswitches.co.uk/panel-mount-switches/metal-switches.html), [vast array of switches](http://www.ckswitches.com/products/switches/)
 * [Karnaugh Map Simplification](https://www.allaboutcircuits.com/technical-articles/karnaugh-map-boolean-algebraic-simplification-technique/) - one of the few useful things I learnt at college!
 * [Robot stuff](http://www.robotshop.com/uk/)
-* [Browser-based tensor flow](https://tenso.rs/)
+* [Browser-based tensor flow](https://tenso.rs/), [infos](https://hackaday.com/2017/08/04/neural-nets-in-the-browser-why-not/)
