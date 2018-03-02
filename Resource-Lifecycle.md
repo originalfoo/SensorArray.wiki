@@ -74,7 +74,7 @@ Find alternate uses for a component, particularly if it can't be used for its or
 
 ## Disposal
 
-What happens to components to components which are no longer usable?
+What happens to components which are no longer usable?
 
 ### Retain
 
