@@ -84,8 +84,10 @@ Try storing the thing until it can be reused, repaired, or more adequately recyc
 
 > Recycling often involves large amounts of energy and chemicals and is thus not a silver bullet for processing waste materials.
 
-### Refuse
+### Refuse / Rot
 
 The act of dumping stuff. Avoid, but always assess what the impact will be. For example, a remote sensor might be abandoned or forgotten about which effectively makes it in situ refuse.
 
-> Biodegradable... to what? The term is often misleading - just because something decomposes doesn't mean that the decomposed matter is good for the environment.
+> Biodegradable... to what? The term is often misleading - just because something decomposes doesn't mean that the decomposed matter is good for the environment. Plastic biodegrades in to plastic microparticulate which is even worse as there's no viable way to extract that from environment.
+
+Ideal: Make stuff compostable, so nature rots it in to something non-harmful.
