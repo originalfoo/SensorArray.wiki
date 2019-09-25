@@ -84,7 +84,7 @@
 > **Direct contact with atmosphere, low EMI**
 
 * IMU - accelerometer, gyroscope, magnetometer
-    * affected by motors in photronics heliotrope
+    * affected by motors in photonics heliotrope
 * Barometer
     * doubles up as an infasound sensor
 * Bhangometer (infrasound and incident EM)
